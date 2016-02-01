@@ -3,6 +3,7 @@
 * método
 * atributo
 * objeto
+* instancia
 ```
 using System;
 
