@@ -64,4 +64,19 @@ static void SumaCinco(ref int numero)
 }
 ```
 ### out
+out permite que el parámetro no esté inicializado antes de pasarlo a la función. También nos obliga a asignarle algún valor antes de dejar la función.
+```
+static void Main(string[] args)
+{
+    int numero = 20;
+    SumaCinco(numero);
+    Console.WriteLine(numero);
+    Console.ReadKey();
+}
+
+static void SumaCinco(out int numero)
+{
+    numero = numero + 5;
+}
+```
 ### params
