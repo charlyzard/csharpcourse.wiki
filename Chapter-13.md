@@ -1,4 +1,5 @@
 # Propiedades
+Permiten controlar el acceso a las variables de la clase
 ```
 private string color;
 
