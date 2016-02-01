@@ -100,3 +100,4 @@ static void SaludaPersonas(int unParametroQueNoUso, params string[] nombres)
         Console.WriteLine("Bo que pasa, " + nombre);
 }
 ```
+## Sobrecargar funciones
