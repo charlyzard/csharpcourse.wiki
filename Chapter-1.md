@@ -1,6 +1,6 @@
 # Capítulo 1
 
-## Hello World!
+## Hola mundo!
 
 ```
 using System;
@@ -12,7 +12,7 @@ namespace ConsoleApplication1
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, world!");
+            Console.WriteLine("Hola mundo!");
             Console.ReadLine();
         }
     }
