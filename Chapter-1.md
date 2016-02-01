@@ -1,4 +1,4 @@
-# Chapter 1
+# Capítulo 1
 
 ## Hello World!
 
@@ -19,4 +19,4 @@ namespace ConsoleApplication1
 }
 ```
 
-## Explanation
+## Explicación
