@@ -27,3 +27,8 @@ using System;
 using System.Collections.Generic;
 using System.Text;
 ```
+### Espacios de nombres
+
+```
+namespace ConsoleApplication1
+```
