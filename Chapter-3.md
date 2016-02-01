@@ -10,13 +10,13 @@ Ver en la wikipedia: [Variables](https://es.wikipedia.org/wiki/C_Sharp#Variables
 ```
 int number1, number2;
 
-Console.WriteLine("Please enter a number:");
+Console.WriteLine("Por favor, introduzca un número:");
 number1 = int.Parse(Console.ReadLine());
 
-Console.WriteLine("Thank you. One more:");
+Console.WriteLine("Gracias. Otro más:");
 number2 = int.Parse(Console.ReadLine());
 
-Console.WriteLine("Adding the two numbers: " + (number1 + number2));
+Console.WriteLine("La suma de los dos números: " + (number1 + number2));
 
 Console.ReadLine();
 ```
