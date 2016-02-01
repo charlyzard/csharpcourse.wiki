@@ -14,3 +14,27 @@ Habría que llamarla directamente sobre la clase:
 ```
 Console.WriteLine("The area is: " + Rectangulo.CalculaArea(5, 4));
 ```
+## Mezclar miembros estáticos y no estáticos
+Es posible mezclar los dos tipos de miembros
+```
+public class Rectangulo
+{
+    private int ancho, alto;
+
+    public Rectangulo(int ancho, int alto)
+    {
+        this.ancho = ancho;
+        this.alto = alto;
+    }
+
+    public void ImprimeArea()
+    {
+        Console.WriteLine("Área : " + Rectangle.CalculateArea(this.ancho, this.alto));
+    }
+
+    public static int CalculaArea(int ancho, int alto)
+    {
+        return ancho * alto;
+    }
+}
+```
