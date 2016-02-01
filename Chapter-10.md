@@ -101,3 +101,20 @@ static void SaludaPersonas(int unParametroQueNoUso, params string[] nombres)
 }
 ```
 ## Sobrecargar funciones
+class Matemagicas
+{
+    public static int Suma(int numero1, int numero2)
+    {
+        return Suma(numero1, numero2, 0);
+    }
+
+    public static int Suma(int numero1, int numero2, int numero3)
+    {
+        return Suma(numero1, numero2, numero3, 0);
+    }
+
+    public static int Suma(int numero1, int numero2, int numero3, int numero4)
+    {
+        return numero1 + numero2 + numero3 + numero4;
+    }
+}
