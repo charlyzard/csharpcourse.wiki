@@ -39,3 +39,10 @@ public Coche(string param1, string param2) : this(param1)
 ```
 
 # Destructor
+Es llamado por el recolector de basura.
+```
+~Coche() 
+{
+    Console.WriteLine("Me derrito...");
+}
+```
