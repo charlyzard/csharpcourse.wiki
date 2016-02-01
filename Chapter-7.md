@@ -27,3 +27,5 @@ namespace ConsoleApplication1
     }
 }
 ```
+
+explicar bloques y ámbitos
