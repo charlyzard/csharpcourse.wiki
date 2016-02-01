@@ -46,3 +46,11 @@ también se puede iterar con cualquiera de los bucles vistos anteriormente
 for(int i = 0; i < nombres.Length; i++)
     Console.WriteLine("Elemento número " + i + ": " + nombres[i]);
 ```
+## Poblar un array
+```
+int[] numeros = new int[5] { 4, 3, 8, 0, 5 };
+```
+más corto aún:
+```
+int[] numeros = { 4, 3, 8, 0, 5 };
+```
