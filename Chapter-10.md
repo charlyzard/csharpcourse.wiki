@@ -82,7 +82,10 @@ static void SumaCinco(out int numero)
 ### params
 ```
 static void SaludaPersonas(string[] nombres) { }
+// Se llamaría así:
+SaludaPersonas(new string[] { "Paco", "Pepe", "Toni" });
 ```
+permite pasar cero parámetros
 ```
 static void Main(string[] args)
 {
