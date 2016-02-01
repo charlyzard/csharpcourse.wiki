@@ -7,16 +7,42 @@ Ver en la wikipedia: [Variables](https://es.wikipedia.org/wiki/C_Sharp#Variables
 ```
 <visibilidad> <tipo de datos> <nombre> = <valor>; 
 ```
+
 ```
-int number1, number2;
+using System;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string nombre = "Antonio";
+            string apellido = "García";
+
+            Console.WriteLine("Nombre: " + nombre + " " + apellido);
+
+            Console.WriteLine("Introduzca un nombre de pila:");
+            nombre = Console.ReadLine();
+
+            Console.WriteLine("Nuevo nombre: " + nombre + " " + apellido);
+
+            Console.ReadLine();
+        }
+    }
+}
+```
+
+```
+int numero1, numero2;
 
 Console.WriteLine("Por favor, introduzca un número:");
-number1 = int.Parse(Console.ReadLine());
+numero1 = int.Parse(Console.ReadLine());
 
 Console.WriteLine("Gracias. Otro más:");
-number2 = int.Parse(Console.ReadLine());
+numero2 = int.Parse(Console.ReadLine());
 
-Console.WriteLine("La suma de los dos números: " + (number1 + number2));
+Console.WriteLine("La suma de los dos números: " + (numero1 + numero2));
 
 Console.ReadLine();
 ```
