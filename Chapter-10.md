@@ -18,3 +18,7 @@ public int SumaDosNumeros(int numero1, int numero2)
     return resultado;
 }
 ```
+```
+int result = AddNumbers(10, 5);
+Console.WriteLine(result);
+```
