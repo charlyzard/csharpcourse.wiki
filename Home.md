@@ -13,7 +13,7 @@ Welcome to the csharpcourse wiki!
 * [Capítulo 8: Switch](Chapter 8)
 * [Capítulo 9: Bucles](Chapter 9)
 * [Capítulo 10: Funciones](Chapter 10)
-* [Capítulo 11](Chapter 11)
+* [Capítulo 11: Arrays](Chapter 11)
 * [Capítulo 12](Chapter 12)
 * [Capítulo 13](Chapter 13)
 * [Capítulo 14](Chapter 14)
