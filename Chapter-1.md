@@ -22,6 +22,7 @@ namespace ConsoleApplication1
 ## Explicación
 
 ### Palabras clave: using
+**using** es una palabra clave. Las palabras clave son propias de cada lenguaje y no pueden usarse para nombrar a nuestras creaciones.
 ```
 using System;
 using System.Collections.Generic;
