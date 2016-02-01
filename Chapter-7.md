@@ -15,10 +15,10 @@ namespace ConsoleApplication1
             numero = int.Parse(Console.ReadLine());
 
             if(numero > 10)
-                Console.WriteLine("Hey! The number should be 10 or less!");
+                Console.WriteLine("Hey! Dije que menor o igual a 10!");
             else
                 if(numero < 0)
-                    Console.WriteLine("Hey! The number should be 0 or more!");
+                    Console.WriteLine("Hey! Nunca positifo! Dije que mayor o igual a 0!");
                 else
                     Console.WriteLine("Good job!");
 
