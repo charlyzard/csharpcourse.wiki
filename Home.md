@@ -19,7 +19,7 @@ Welcome to the csharpcourse wiki!
 * [Capítulo 14: Constructores y destructor](Chapter 14)
 * [Capítulo 15: Visibilidad](Chapter 15)
 * [Capítulo 16: Miembros estáticos](Chapter 16)
-* [Capítulo 17](Chapter 17)
+* [Capítulo 17: Herencia](Chapter 17)
 * [Capítulo 18](Chapter 18)
 * [Capítulo 19](Chapter 19)
 * [Capítulo 16](Chapter 16)
