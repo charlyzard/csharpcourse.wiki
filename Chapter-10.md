@@ -80,3 +80,17 @@ static void SumaCinco(out int numero)
 }
 ```
 ### params
+```
+static void Main(string[] args)
+{
+    SaludaPersonas(0);
+    SaludaPersonas(25, "John", "Jane", "Tarzan");
+    Console.ReadKey();
+}
+
+static void SaludaPersonas(int unParametroQueNoUso, params string[] nombres)
+{
+    foreach(string nombre in nombres)
+        Console.WriteLine("Bo que pasa, " + nombre);
+}
+```
