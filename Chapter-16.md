@@ -10,8 +10,7 @@ public static class Rectangulo
     }
 }
 ```
-
-
+Habría que llamarla directamente sobre la clase:
 ```
 Console.WriteLine("The area is: " + Rectangulo.CalculaArea(5, 4));
 ```
