@@ -81,6 +81,9 @@ static void SumaCinco(out int numero)
 ```
 ### params
 ```
+static void SaludaPersonas(string[] nombres) { }
+```
+```
 static void Main(string[] args)
 {
     SaludaPersonas(0);
