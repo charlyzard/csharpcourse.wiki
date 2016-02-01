@@ -4,8 +4,8 @@ Welcome to the csharpcourse wiki!
 # Table of contents
 
 * [Capítulo 1: Hola mundo](Chapter 1)
-* [Capítulo 2](Chapter 2)
-* [Capítulo 3](Chapter 3)
+* [Capítulo 2: Tipos de datos](Chapter 2)
+* [Capítulo 3: Variables](Chapter 3)
 * [Capítulo 4](Chapter 4)
 * [Capítulo 5](Chapter 5)
 * [Capítulo 6](Chapter 6)
