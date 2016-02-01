@@ -31,3 +31,10 @@ namespace ConsoleApplication1
 explicar bloques y ámbitos
 
 En la wikipedia: [Instrucciones de control](https://es.wikipedia.org/wiki/C_Sharp#Instrucciones_de_control)
+
+```
+if((number <= 10) && (number >= 0))
+    Console.WriteLine("Todo es fabuloso!");
+else
+    Console.WriteLine("Hey! El número debería ser 0 o más y 10 o menos!");
+```
