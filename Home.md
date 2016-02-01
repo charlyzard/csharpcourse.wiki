@@ -11,5 +11,5 @@ Welcome to the csharpcourse wiki!
 * [Capítulo 6: Operadores](Chapter 6)
 * [Capítulo 7: If-else](Chapter 7)
 * [Capítulo 8: Switch](Chapter 8)
-* [Capítulo 9](Chapter 9)
+* [Capítulo 9: Bucles](Chapter 9)
 * [Capítulo 10](Chapter 10)
