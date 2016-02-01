@@ -32,3 +32,8 @@ using System.Text;
 ```
 namespace ConsoleApplication1
 ```
+
+### Todo son clases
+```
+class Program
+```
