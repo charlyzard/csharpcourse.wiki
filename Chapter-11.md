@@ -54,3 +54,26 @@ más corto aún:
 ```
 int[] numeros = { 4, 3, 8, 0, 5 };
 ```
+## Ordenar un array
+```
+using System;
+using System.Collections;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int[] numeros = { 4, 3, 8, 0, 5 };
+
+            Array.Sort(numeros);
+
+            foreach(int i in numeros)
+                Console.WriteLine(i);
+
+            Console.ReadLine();
+        }
+    }
+}
+```
