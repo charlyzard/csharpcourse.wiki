@@ -35,5 +35,33 @@ public int SumaDosNumeros(int numero1, int numero2)
 ```
 ## Parámetros especiales
 ### ref
+```
+static void Main(string[] args)
+{
+    int numero = 20;
+    SumaCinco(numero);
+    Console.WriteLine(numero);
+    Console.ReadKey();
+}
+
+static void SumaCinco(int numero)
+{
+    numero = numero + 5;
+}
+```
+```
+static void Main(string[] args)
+{
+    int numero = 20;
+    SumaCinco(numero);
+    Console.WriteLine(numero);
+    Console.ReadKey();
+}
+
+static void SumaCinco(ref int numero)
+{
+    numero = numero + 5;
+}
+```
 ### out
 ### params
