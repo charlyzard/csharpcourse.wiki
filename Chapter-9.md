@@ -51,3 +51,27 @@ namespace ConsoleApplication1
     }
 }
 ```
+## foreach
+```
+using System;
+using System.Collections;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {            
+            ArrayList lista = new ArrayList();
+            lista.Add("Antonio Garcia");
+            lista.Add("Lucas Grijander");
+            lista.Add("Pepe Botella");
+            
+            foreach(string nombre in lista)
+                Console.WriteLine(nombre);
+
+            Console.ReadLine();
+        }
+    }
+}
+```
