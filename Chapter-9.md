@@ -23,3 +23,11 @@ namespace ConsoleApplication1
     }
 }
 ```
+## do-while
+```
+do
+{
+    Console.WriteLine(numero);
+    numero = numero + 1;
+} while(number < 5);
+```
