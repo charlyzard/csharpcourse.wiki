@@ -1,6 +1,6 @@
-# Capítulo 2
+= Capítulo 2 =
 
-## Tipos de datos
+== Tipos de datos ==
 
 {| class="wikitable" border="1"
 ! colspan=5 | Tipo de datos de enteros
