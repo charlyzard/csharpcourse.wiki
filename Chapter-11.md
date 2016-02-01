@@ -28,12 +28,12 @@ namespace ConsoleApplication1
     {
         static void Main(string[] args)
         {
-            string[] names = new string[2];
+            string[] nombres = new string[2];
 
-            names[0] = "John Doe";
-            names[1] = "Jane Doe";
+            nombres[0] = "Chiquito de la Calzada";
+            nombres[1] = "Pepelu";
 
-            foreach(string s in names)
+            foreach(string s in nombres)
                 Console.WriteLine(s);
 
             Console.ReadLine();
