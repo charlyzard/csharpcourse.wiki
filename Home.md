@@ -16,6 +16,6 @@ Welcome to the csharpcourse wiki!
 * [Capítulo 11: Arrays](Chapter 11)
 * [Capítulo 12: Clases](Chapter 12)
 * [Capítulo 13: Propiedades](Chapter 13)
-* [Capítulo 14](Chapter 14)
-* [Capítulo 15](Chapter 15)
+* [Capítulo 14: Constructores y destructor](Chapter 14)
+* [Capítulo 15: Visibilidad](Chapter 15)
 * [Capítulo 16](Chapter 16)
