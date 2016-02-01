@@ -2,6 +2,8 @@
 
 == Tipos de datos ==
 
+=== Tipos de datos enteros ===
+
 {| class="wikitable" border="1"
 ! colspan=5 | Tipo de datos de enteros
 |-
@@ -59,3 +61,5 @@
 | 0 a 18.446.744.073.709.551.615
 | Entero largo sin signo
 |}
+
+=== Tipos de datos flotantes ===
