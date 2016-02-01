@@ -16,7 +16,7 @@ string[] nombres = new string[2];
 nombres[0] = "Chiquito de la Calzada";
 ```
 
-iterar un array
+## Iterar un array
 
 ```
 using System;
