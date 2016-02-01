@@ -11,3 +11,37 @@ switch(number)
         break;
 }
 ```
+
+```
+Console.WriteLine("Te mola C# ? (si/no/puede)");
+string input = Console.ReadLine();
+switch(input.ToLower())
+{
+    case "si":
+    case "puede":
+        Console.WriteLine("Mooooola!");
+        break;
+    case "no":
+        Console.WriteLine("Pringao!");
+        break;
+}
+```
+
+
+```
+Console.WriteLine("Te mola C# ? (si/no/puede)");
+string input = Console.ReadLine();
+switch(input.ToLower())
+{
+    case "si":
+    case "puede":
+        Console.WriteLine("Mooooola!");
+        break;
+    case "no":
+        Console.WriteLine("Pringao!");
+        break;
+    default:
+        Console.WriteLine("Lo siento, no entender");
+        break;
+}
+```
