@@ -2,11 +2,10 @@
 
 Hello World!
 
-<code>
+```
 using System;
 using System.Collections.Generic;
 using System.Text;
-
 namespace ConsoleApplication1
 {
     class Program
@@ -18,4 +17,4 @@ namespace ConsoleApplication1
         }
     }
 }
-</code>
+```
