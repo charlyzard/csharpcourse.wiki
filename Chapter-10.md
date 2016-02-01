@@ -33,3 +33,7 @@ public int SumaDosNumeros(int numero1, int numero2)
     return 0;
 }
 ```
+## Parámetros especiales
+### ref
+### out
+### params
