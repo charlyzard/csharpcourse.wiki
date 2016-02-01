@@ -1,4 +1,8 @@
 # Clases
+* clase
+* método
+* atributo
+* objeto
 ```
 using System;
 
