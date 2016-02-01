@@ -4,6 +4,7 @@
 * atributo
 * objeto
 * instancia
+* constructor
 ```
 using System;
 
