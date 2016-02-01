@@ -2,18 +2,20 @@
 
 Hello World!
 
-`using System;`
-`using System.Collections.Generic;`
-`using System.Text;`
+<code>
+using System;
+using System.Collections.Generic;
+using System.Text;
 
-`namespace ConsoleApplication1`
-`{`
-    `class Program`
-    `{`
-        `static void Main(string[] args)`
-        `{`
-            `Console.WriteLine("Hello, world!");`
-            `Console.ReadLine();`
-        `}`
-    `}`
-`}`
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Hello, world!");
+            Console.ReadLine();
+        }
+    }
+}
+</code>
