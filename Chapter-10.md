@@ -101,6 +101,8 @@ static void SaludaPersonas(int unParametroQueNoUso, params string[] nombres)
 }
 ```
 ## Sobrecargar funciones
+```
+Funciones con el mismo nombre pero con parámetros diferentes
 class Matemagicas
 {
     public static int Suma(int numero1, int numero2)
@@ -118,3 +120,4 @@ class Matemagicas
         return numero1 + numero2 + numero3 + numero4;
     }
 }
+```
