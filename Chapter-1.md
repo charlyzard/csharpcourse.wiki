@@ -20,3 +20,10 @@ namespace ConsoleApplication1
 ```
 
 ## Explicación
+
+### Palabras clave: using
+```
+using System;
+using System.Collections.Generic;
+using System.Text;
+```
