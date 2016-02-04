@@ -70,6 +70,8 @@ Console.ReadLine();
 // Imprimir : "n n n n" usando {0}
 char letra = 'n'
 Console.WriteLine("{0} {0} {0} {0}", letra);
+
+Console.WriteLine("Hola {0}. Tienes {1} años y tu pelo es {2}", nombre, edad, colordepelo);
 ````
 Ver en detalle [formatos](https://msdn.microsoft.com/es-es/library/0c899ak8%28v=vs.110%29.aspx)
 
