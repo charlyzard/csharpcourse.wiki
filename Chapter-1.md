@@ -46,3 +46,12 @@ static void Main(string[] args)
 * void indica que el método no devuelve ningún valor
 * Main es el nombre del método. Es el punto de entrada a nuestra aplicación y el primer código que se ejecutará.
 * args contendrá los parámetros que se hayan pasado al programa
+
+```
+Console.WriteLine("Hola mundo!");
+```
+Imprime cadenas de texto por la salida estándar 
+```
+Console.ReadLine();
+```
+Lee una línea de la entrada estándar. En este ejemplo sirve para pausar el programa hasta que se pulse Intro
