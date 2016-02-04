@@ -15,6 +15,7 @@ bool esPar = ((numero % 2) == 0) ? true : false;
 es equivalente a:
 ```
 int numero = 345;
+bool esPar;
 if ((numero % 2) == 0)
      esPar = true
 else
