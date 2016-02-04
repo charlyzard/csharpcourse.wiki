@@ -44,3 +44,7 @@ namespace ConsoleApplication1
     }
 }
 ```
+*  Son un tipo valor, no un tipo referencia
+*  No pueden heredar
+*  Pueden implementar interfaces
+*  Pueden tener contructores con parámetros (pero todos ls miembros de la estructura deberán ser asignados antes de salir del constructor)
