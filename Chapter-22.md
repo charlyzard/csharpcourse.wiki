@@ -48,3 +48,4 @@ namespace ConsoleApplication1
 *  No pueden heredar
 *  Pueden implementar interfaces
 *  Pueden tener contructores con parámetros (pero todos ls miembros de la estructura deberán ser asignados antes de salir del constructor)
+*  Suelen usarse para tipos con pocos miembros y del que vayan a crearse muchas instancias
