@@ -21,6 +21,6 @@ Welcome to the csharpcourse wiki!
 * [Capítulo 16: Miembros estáticos](Chapter 16)
 * [Capítulo 17: Herencia](Chapter 17)
 * [Capítulo 18: Clases abstractas](Chapter 18)
-* [Capítulo 19](Chapter 19)
+* [Capítulo 19: Interfaces](Chapter 19)
 * [Capítulo 16](Chapter 16)
 * [Capítulo 16](Chapter 16)
