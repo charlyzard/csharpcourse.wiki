@@ -33,3 +33,5 @@ Las clases abstractas no se pueden instanciar. Código como este producirá un e
 ```
 AnimalDeCuatroPatas unAnimal = new AnimalDeCuatroPatas();
 ```
+
+## Métodos abstractos
