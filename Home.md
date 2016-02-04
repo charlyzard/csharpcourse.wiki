@@ -24,7 +24,7 @@ Welcome to the csharpcourse wiki!
 * [Capítulo 19: Interfaces](Chapter 19)
 * [Capítulo 20: Enumeraciones](Chapter 20)
 * [Capítulo 21: Excepciones](Chapter 21)
-* [Capítulo 22](Chapter 22)
+* [Capítulo 22: Estructuras](Chapter 22)
 * [Capítulo 23](Chapter 23)
 * [Capítulo 24](Chapter 24)
 * [Capítulo 25](Chapter 25)
