@@ -5,7 +5,7 @@
 Ver en la wikipedia: (https://es.wikipedia.org/wiki/C_Sharp#Tipos_de_datos)
 
 === Tipos de datos enteros ===
-{| border="1"
+{| 
 ! colspan=5 | Tipo de datos de enteros
 |-
 ! Tipo
