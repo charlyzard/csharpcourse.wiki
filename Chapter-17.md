@@ -41,4 +41,5 @@ public class Perro : Animal
 
 }
 ```
-El modificador **override** es necesario para ampliar o modificar la implementación abstracta o virtual
+La palabra clave **virtual** se utiliza para indicar que se permite invalidar este elemento en una clase derivada.
+El modificador **override** es necesario para ampliar o modificar la implementación abstracta o virtual.
