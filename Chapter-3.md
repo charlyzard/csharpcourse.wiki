@@ -19,7 +19,7 @@ Se declaran de esta forma:
 
 Ejemplos:
 ```
-int edadDelPavo = 15;
+int puntosdevida = 80;
 float gravedad = 9.8f;
 public bool haceCalor = false;
 private string nombreDelPersonaje = "Shepard";
