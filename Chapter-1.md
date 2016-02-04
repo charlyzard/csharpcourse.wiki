@@ -62,3 +62,13 @@ Imprime cadenas de texto por la salida estándar
 Console.ReadLine();
 ```
 Lee una línea de la entrada estándar. En este ejemplo sirve para pausar el programa hasta que se pulse Intro
+
+## Comentarios
+
+// bla, bla, bla
+
+/* bla, bla, bla
+bla, bla, bla
+bla, bla, bla
+bla, bla, bla
+bla, bla, bla */
