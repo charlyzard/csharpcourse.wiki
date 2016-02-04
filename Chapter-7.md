@@ -38,3 +38,9 @@ if((number <= 10) && (number >= 0))
 else
     Console.WriteLine("Hey! El número debería ser 0 o más y 10 o menos!");
 ```
+
+## Ejercicios
+*  Ejercicio 1: Haz un programa que pregunte al usuario 3 números enteros e imprima por la pantalla el mayor de los 3.
+
+*  Ejercicio 2: Haz un programa que pregunte al usuario por la nota del examen (float entre 0 y 10) e imprima si es un sobresaliente, notable, etc.
+
