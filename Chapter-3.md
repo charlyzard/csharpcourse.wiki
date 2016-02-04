@@ -98,5 +98,5 @@ Write C# code to display the asterisk pattern as shown below:
 
 *  Ejercicio 4: Haz un programa que le pregunte al usuario su nombre y después lo muestre por la pantalla de esta forma:
 ```
-Hola Pepito!
+Hola Pepito! Me encanta tu nombre.
 ```
