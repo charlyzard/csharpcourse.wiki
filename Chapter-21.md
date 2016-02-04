@@ -2,25 +2,15 @@
 
 Una excepción es un error que se produce durante la ejecución de un programa.
 ```
-using System;
-using System.Collections;
 
-namespace ConsoleApplication1
-{
-    class Program
-    {
-        static void Main(string[] args)
-        {
-            int[] numbers = new int[2];
+            int[] numeros = new int[2];
 
-            numbers[0] = 23;
-            numbers[1] = 32;
-            numbers[2] = 42;
+            numeros[0] = 23;
+            numeros[1] = 32;
+            numeros[2] = 42; // Esta línea dará error (estamos accediendo al tercer elemento y sólo hay 2)
 
-            foreach(int i in numbers)
+            foreach(int i in numeros)
                 Console.WriteLine(i);
             Console.ReadLine();
-        }
-    }
-}
+
 ```
