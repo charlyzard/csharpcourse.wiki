@@ -23,3 +23,16 @@ valor de x         valor de y     expresión                resultado
 10                 5              x/=x/y                   x=5
 10                 5              x%=y                     x=0
 ```
+
+*  Ejercicio 3: Escribe código que pregunte al usuario un número entero, lo almacene en una variable llamada a y posteriormente imprima información de este tipo:
+```
+El valor de a es 10.
+El valor de ++a es 11.
+El valor de a es 11.
+El valor de a++ es 11.
+El valor de a es 12.
+El valor de --a es 11.
+El valor de a es 11.
+El valor de a-- es 11.
+El valor de a es 10.
+```
