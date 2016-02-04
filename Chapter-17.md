@@ -45,3 +45,13 @@ public class Perro : Animal
 ```
 La palabra clave **virtual** se utiliza para indicar que se permite invalidar este elemento en una clase derivada.
 El modificador **override** es necesario para ampliar o modificar la implementación abstracta o virtual.
+
+Si se necesita acceder al método del padre se puede hacer usando **base.**
+
+```
+public override void Saludar()
+{
+    base.Saludar(); // Llamamos al método Saludar de la clase Animal
+    Console.WriteLine("Y además soy un perrete!");
+}
+```
