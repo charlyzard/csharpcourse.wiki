@@ -65,12 +65,11 @@ Console.ReadLine();
 
 ## Ejercicios
 
-1. Ejercicio 1: Escribe código en C# que declare una variable que almacene la edad de una persona. Después haz que el programa la muestre por la pantalla de esta forma:
+*  Ejercicio 1: Escribe código en C# que declare una variable que almacene la edad de una persona. Después haz que el programa la muestre por la pantalla de esta forma:
 ```
 Tienes 20 años.
 ```
-
-2. Ejercicio 2: Escribe código en C# que muestre por la pantalla el siguiente patrón de asteriscos:
+*  Ejercicio 2: Escribe código en C# que muestre por la pantalla el siguiente patrón de asteriscos:
 Write C# code to display the asterisk pattern as shown below:
 ```
 *****
@@ -79,3 +78,5 @@ Write C# code to display the asterisk pattern as shown below:
 *****
 *****
 ```
+
+*  Ejercicio 3: 
