@@ -119,3 +119,5 @@ Incorrecto!
 
 Probar de nuevo? pulse s para continuar:
 ```
+*  Ejercicio 2: Escribe un programa que imprima la tabla de caracteres equivalente a los códigos Ascii entre 1 y 122.
+El programa imprimira 10 caracteres por línea. 
