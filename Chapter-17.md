@@ -26,6 +26,7 @@ perro.Saludar();
 ```
 public class Animal
 {
+    // Ojo al virtual
     public virtual void Saludar()
     {
         Console.WriteLine("Hola, soy algún tipo de animal!");
@@ -34,6 +35,7 @@ public class Animal
 
 public class Perro : Animal
 {
+    // Ojo al override
     public override void Saludar()
     {
         Console.WriteLine("Hola, soy un perrete!");
