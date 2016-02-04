@@ -20,6 +20,7 @@ Se declaran de esta forma:
 Ejemplos:
 ```
 int edadDelPavo = 15;
+float gravedad = 9.8f;
 public bool haceCalor = false;
 private string nombreDelPersonaje = "Shepard";
 ```
@@ -79,4 +80,4 @@ Write C# code to display the asterisk pattern as shown below:
 *****
 ```
 
-*  Ejercicio 3: 
+*  Ejercicio 3: Haz un programa que declare dos variables numéricas, una entera (int) y otra flotante (float), además de una cadena de caracteres (string) y que les asigne los valores: 10, 12.5, y "C# programming" respectivamente. Después muestra sus valores por la pantalla.
