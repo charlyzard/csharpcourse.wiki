@@ -64,6 +64,14 @@ Console.WriteLine("La suma de los dos números: " + (numero1 + numero2));
 Console.ReadLine();
 ```
 
+## Imprimir con formato
+
+```
+// Imprimir : "n n n n" usando {0}
+char letra = 'n'
+Console.WriteLine("{0} {0} {0} {0}", letra);
+````
+
 ## Ejercicios
 
 *  Ejercicio 1: Escribe código en C# que declare una variable que almacene la edad de una persona. Después haz que el programa la muestre por la pantalla de esta forma:
