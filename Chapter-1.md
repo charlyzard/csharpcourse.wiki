@@ -64,6 +64,9 @@ Console.ReadLine();
 Lee una línea de la entrada estándar. En este ejemplo sirve para pausar el programa hasta que se pulse Intro
 
 ## Comentarios
+
+Los comentarios nos ayudan a entender mejor el código. No hacen nada de por sí, pero son muy recomendables ya que a veces cueta ver que hace una parte concreta de código, especialmente si ha sido programado por otra persona o incluso por nosotros mismos en el pasado.
+
 ```
 // bla, bla, bla
 ```
