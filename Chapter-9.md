@@ -121,6 +121,8 @@ Probar de nuevo? pulse s para continuar:
 ```
 *  Ejercicio 2: Escribe un programa que imprima la tabla de caracteres equivalente a los códigos Ascii entre 1 y 122.
 El programa imprimira 10 caracteres por línea. 
+
 ## Ejercicios con do-while
+
 *  Ejercicio 1: Reescribe el ejercicio 1 de la sección "while" pero esta vez usando do-while
 *  Ejercicio 2: Reescribe el ejercicio 2 de la sección "while" pero esta vez usando do-while
