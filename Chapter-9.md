@@ -99,3 +99,18 @@ namespace ConsoleApplication1
 ```
 
 ## Ejercicios con while
+*  Ejercicio 1: Escribe un programa que pregunte al usuario por la respuesta correcta entre varias opciones.
+El usuario podrá elegir si quiere continuar contestando o si quiere parar. Ver el ejemplos:
+```
+Cuál es la palabra clave para salir de un bucle en C#?
+a. int
+b. continue
+c. break
+d. exit
+
+Elija una: b
+
+Incorrecto!
+
+Probar de nuevo? pulse s para continuar:
+```
