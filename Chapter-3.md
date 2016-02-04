@@ -71,6 +71,7 @@ Console.ReadLine();
 char letra = 'n'
 Console.WriteLine("{0} {0} {0} {0}", letra);
 ````
+Ver en detalle [formatos](https://msdn.microsoft.com/es-es/library/0c899ak8%28v=vs.110%29.aspx)
 
 ## Ejercicios
 
