@@ -1,4 +1,7 @@
 # Funciones
+
+En la wikipedia [Métodos](https://es.wikipedia.org/wiki/C_Sharp#M.C3.A9todos)
+
 ```
 <visibilidad> <tipo de retorno> <nombre>(<parametros>)
 {
