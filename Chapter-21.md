@@ -40,3 +40,14 @@ catch(Exception ex)
     Console.WriteLine("Se ha producido un error: " + ex.Message);
 }
 ```
+Si queremos filtrar por tipo de excepción:
+```
+catch(IndexOutOfRangeException ex)
+{
+    Console.WriteLine("Un índice está fuera de rango!");
+}
+catch(Exception ex)
+{
+    Console.WriteLine("Se ha producido un error de otro tipo: " + ex.Message);
+}
+```
