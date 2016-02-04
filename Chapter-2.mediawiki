@@ -2,7 +2,7 @@
 
 == Tipos de datos ==
 
-Ver en la wikipedia: [Tipos de datos](https://es.wikipedia.org/wiki/C_Sharp#Tipos_de_datos)
+Ver en la wikipedia: (https://es.wikipedia.org/wiki/C_Sharp#Tipos_de_datos)
 
 === Tipos de datos enteros ===
 {| border="1"
