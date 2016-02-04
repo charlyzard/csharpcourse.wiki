@@ -70,7 +70,7 @@ Los tipos de coma flotante pueden representar números con componentes fracciona
 ! colspan=5 | 
 |-
 ! Tipo
-! Equivalente [[:m:w:en:Base_Class_Library|BCL]]
+! Equivalente BCL
 ! Tamaño
 ! Rango
 ! Significado
@@ -97,10 +97,10 @@ Los tipos de coma flotante pueden representar números con componentes fracciona
 Los caracteres en C# no tienen un tamaño de 8 bits como en muchos otros lenguajes de programación, sino que usan un tamaño de 16 bits. Este tipo de dato se llama <code>char</code> y utiliza la codificación Unicode. No existen conversiones automáticas de tipo entero a <code>char</code>.
 
 {| class="wikitable" border="1"
-! colspan=5 | Tipo de datos de caracteres
+! colspan=5 | 
 |-
 ! Tipo
-! Equivalente [[:m:w:en:Base_Class_Library|BCL]]
+! Equivalente BCL
 ! Tamaño
 ! Rango
 ! Significado
@@ -118,7 +118,7 @@ Para los tipos de datos lógicos no existen conversiones automáticas de tipo en
 ! colspan=5 | 
 |-
 ! Tipo
-! Equivalente [[:m:w:en:Base_Class_Library|BCL]]
+! Equivalente BCL
 ! Tamaño
 ! Rango
 ! Significado
