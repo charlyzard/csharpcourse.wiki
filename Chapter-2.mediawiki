@@ -62,3 +62,5 @@ Ver en la wikipedia: (https://es.wikipedia.org/wiki/C_Sharp#Tipos_de_datos)
 | 0 a 18.446.744.073.709.551.615
 | Entero largo sin signo
 |}
+
+=== Tipo de datos de coma flotante ===
