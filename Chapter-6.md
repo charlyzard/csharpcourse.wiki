@@ -36,3 +36,11 @@ El valor de a es 11.
 El valor de a-- es 11.
 El valor de a es 10.
 ```
+
+*  Ejercicio 4: Escribe código que imprima el resultado de las siguientes operaciones:
+```
+-1 + 3 * 5
+(24+5) % 7
+15 + -4*6 / 11
+2 + 10 / 6 * 1 - 7 % 2 
+```
