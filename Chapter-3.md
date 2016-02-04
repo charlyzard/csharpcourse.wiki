@@ -71,6 +71,9 @@ Console.ReadLine();
 char letra = 'n'
 Console.WriteLine("{0} {0} {0} {0}", letra);
 
+string nombre = "Pepito";
+int edad = 36;
+string colordepelo = "castaño";
 Console.WriteLine("Hola {0}. Tienes {1} años y tu pelo es {2}", nombre, edad, colordepelo);
 ````
 Ver en detalle [formatos](https://msdn.microsoft.com/es-es/library/0c899ak8%28v=vs.110%29.aspx)
