@@ -2,6 +2,25 @@
 
 [Operadores](https://msdn.microsoft.com/en-us/library/6a71f45d%28v=vs.140%29.aspx)
 
+## Operador condicional
+```
+condicion ? primera_expresion : segunda_expresion;
+```
+Este código:
+```
+int numero = 345;
+bool esPar = ((numero % 2) == 0) ? true : false;
+```
+
+es equivalente a:
+```
+int numero = 345;
+if ((numero % 2) == 0)
+     esPar = true
+else
+     esPar = false
+```
+
 ## Ejercicios
 
 *  Ejercicio 1: Escribe un programa que genere la siguiente salida (calculando los valores, evidentemente):
