@@ -7,7 +7,7 @@ Ver en la wikipedia: (https://es.wikipedia.org/wiki/C_Sharp#Tipos_de_datos)
 Tipos para definir números enteros:
 
 {| class="wikitable" border="1"
-! colspan=5 | Tipo de datos de enteros
+! colspan=5 | 
 |-
 ! Tipo
 ! Equivalente BCL
@@ -67,7 +67,7 @@ Tipos para definir números enteros:
 Los tipos de coma flotante pueden representar números con componentes fraccionales (con decimales). Existen dos clases de tipos de coma flotante: '''float''' y '''double'''. El tipo '''double''' es el más utilizado porque muchas funciones matemáticas de la biblioteca de clases de C# usan valores '''double'''. Quizá, el tipo de coma flotante más interesante de C# es '''decimal''', dirigido al uso de cálculos monetarios. La aritmética de coma flotante normal está sujeta a una variedad de errores de redondeo cuando se aplica a valores decimales. El tipo '''decimal''' elimina estos errores y puede representar hasta 28 lugares decimales.
 
 {| class="wikitable" border="1"
-! colspan=5 | Tipo de datos de coma flotante
+! colspan=5 | 
 |-
 ! Tipo
 ! Equivalente [[:m:w:en:Base_Class_Library|BCL]]
