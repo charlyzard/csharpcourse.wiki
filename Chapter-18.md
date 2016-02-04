@@ -39,3 +39,44 @@ Obligan a todas las subclases a implementarlos
 ```
 public abstract string Describe();
 ```
+Su utilidad radica en que es posible llamar al método concreteo de cada subclase sin conocer su tipo concreto.
+```
+namespace ClasesAbstractas
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            System.Collections.ArrayList listaDeAnimales = new System.Collections.ArrayList();
+            listaDeAnimales.Add(new Perro());
+            listaDeAnimales.Add(new Gato());
+            foreach(AnimalDeCuatroPatas animal in listaDeAnimales)
+                Console.WriteLine(animal.Describe());
+            Console.ReadKey();
+        }
+    }
+
+    abstract class AnimalDeCuatroPatas
+    {
+        public abstract string Describe();
+    }
+
+
+    class Perro : AnimalDeCuatroPatas
+    {
+
+        public override string Describe()
+        {
+            return "Soy un perro!";
+        }
+    }
+
+    class Gato : AnimalDeCuatroPatas
+    {
+        public override string Describe()
+        {
+            return "Soy un gato!";
+        }
+    }
+}
+```
