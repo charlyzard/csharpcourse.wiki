@@ -5,6 +5,7 @@
 Ver en la wikipedia: [Variables](https://es.wikipedia.org/wiki/C_Sharp#Variables)
 
 Una variable es simplemente un pedazo de memoria al que le asignamos un nombre. En C# las variables tienen 4 atributos:
+
 1. visibilidad
 2. tipo
 3. nombre
