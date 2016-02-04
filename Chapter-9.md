@@ -86,3 +86,16 @@ namespace ConsoleApplication1
 **
 *
 ```
+
+*  Ejercicio 2: Usando for escribe código que imprima este patrón:
+```
+1******
+12*****
+123****
+1234***
+12345**
+123456*
+1234567
+```
+
+## Ejercicios con while
