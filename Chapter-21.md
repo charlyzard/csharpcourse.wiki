@@ -33,3 +33,10 @@ catch
 }
 Console.ReadLine();
 ```
+Para ver qué tipo de excepción es:
+```
+catch(Exception ex)
+{
+    Console.WriteLine("Se ha producido un error: " + ex.Message);
+}
+```
