@@ -41,3 +41,4 @@ public class Perro : Animal
 
 }
 ```
+El modificador **override** es necesario para ampliar o modificar la implementación abstracta o virtual
