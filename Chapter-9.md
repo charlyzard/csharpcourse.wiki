@@ -75,6 +75,11 @@ namespace ConsoleApplication1
     }
 }
 ```
+## break - continue
+
+*  break sale totalmente del bucle
+*  continue salta a la siguiente iteración
+
 ## Ejercicios con for
 *  Ejercicio 1: Usando for escribe código que imprima este patrón de asteriscos:
 ```
