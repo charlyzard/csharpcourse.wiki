@@ -17,6 +17,13 @@ Se declaran de esta forma:
 [<visibilidad>] <tipo de datos> <nombre> [= <valor>]; 
 ```
 
+Ejemplos:
+```
+int edadDelPavo = 15;
+public bool haceCalor = false;
+private string nombreDelPersonaje = "Shepard";
+```
+
 ```
 using System;
 
