@@ -1,3 +1,15 @@
 # Operadores
 
 [Operadores](https://msdn.microsoft.com/en-us/library/6a71f45d%28v=vs.140%29.aspx)
+
+## Ejercicios
+
+*  Ejercicio 1: Escribe un programa que genere la siguiente salida (calculando los valores, evidentemente):
+```
+valor de x         valor de y     expresión                resultado
+10                 5              x=y+3                    x=8
+10                 5              x=y-2                    x=3
+10                 5              x=y*5                    x=25
+10                 5              x=x/y                    x=2
+10                 5              x=x%y                    x=0
+```
