@@ -11,13 +11,13 @@ namespace Interfaces
     {
         static void Main(string[] args)
         {
-            List<Dog> dogs = new List<Dog>();
-            dogs.Add(new Dog("Fido"));
-            dogs.Add(new Dog("Bob"));
-            dogs.Add(new Dog("Adam"));
-            dogs.Sort();
-            foreach(Dog dog in dogs)
-                Console.WriteLine(dog.Describe());
+            List<Perro> perros = new List<Perro>();
+            perros.Add(new Perro("Fido"));
+            perros.Add(new Perro("Snoopy"));
+            perros.Add(new Perro("Pluto"));
+            perros.Sort();
+            foreach(Perro perro in perros)
+                Console.WriteLine(perro.Describe());
             Console.ReadKey();
         }
     }
@@ -26,38 +26,38 @@ namespace Interfaces
     {
         string Describe();
 
-        string Name
+        string Nombre
         {
             get;
             set;
         }
     }
 
-    class Dog : IAnimal, IComparable
+    class Perro : IAnimal, IComparable
     {
-        private string name;
+        private string nombre;
 
-        public Dog(string name)
+        public Dog(string nombre)
         {
-            this.Name = name;
+            this.Nombre = nombre;
         }
 
         public string Describe()
         {
-            return "Hello, I'm a dog and my name is " + this.Name;
+            return "Hola, soy un perro y me llamo " + this.Nombre;
         }
 
         public int CompareTo(object obj)
         {
             if(obj is IAnimal)
-                return this.Name.CompareTo((obj as IAnimal).Name);
+                return this.Nombre.CompareTo((obj as IAnimal).Nombre);
             return 0;
         }
 
-        public string Name
+        public string Nombre
         {
-            get { return name; }
-            set { name = value; }
+            get { return nombre; }
+            set { nombre = value; }
         }
     }
 }
