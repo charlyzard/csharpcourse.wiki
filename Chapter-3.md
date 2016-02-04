@@ -11,9 +11,10 @@ Una variable es simplemente un pedazo de memoria al que le asignamos un nombre. 
 3. nombre
 4. valor
 
+Se declaran de esta forma:
 
 ```
-<visibilidad> <tipo de datos> <nombre> = <valor>; 
+[<visibilidad>] <tipo de datos> <nombre> [= <valor>]; 
 ```
 
 ```
