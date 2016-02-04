@@ -46,3 +46,5 @@ Console.WriteLine("La suma de los dos números: " + (numero1 + numero2));
 
 Console.ReadLine();
 ```
+
+## Ejercicios
