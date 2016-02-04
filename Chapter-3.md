@@ -64,3 +64,9 @@ Console.ReadLine();
 ```
 
 ## Ejercicios
+
+1. Ejercicio 1: Escribe código en C# que declare una variable que almacene la edad de una persona. Después haz que el programa la muestre por la pantalla de esta forma:
+```
+Tienes 20 años.
+```
+
