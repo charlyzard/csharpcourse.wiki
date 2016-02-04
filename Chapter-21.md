@@ -14,6 +14,7 @@ foreach(int i in numeros)
 Console.ReadLine();
 
 ```
+## try-catch
 Se pueden atrapar de esta forma:
 ```
 try
@@ -51,3 +52,4 @@ catch(Exception ex)
     Console.WriteLine("Se ha producido un error de otro tipo: " + ex.Message);
 }
 ```
+## finally
