@@ -14,3 +14,22 @@ foreach(int i in numeros)
 Console.ReadLine();
 
 ```
+Se pueden atrapar de esta forma:
+```
+try
+{
+    int[] numeros = new int[2];
+
+    numeros[0] = 23;
+    numeros[1] = 32;
+    numeros[2] = 42; // Esta línea dará error (estamos accediendo al tercer elemento y sólo hay 2)
+
+    foreach(int i in numeros)
+        Console.WriteLine(i);
+}
+catch
+{
+    Console.WriteLine("Se ha producido un error!");
+}
+Console.ReadLine();
+```
