@@ -70,3 +70,12 @@ Console.ReadLine();
 Tienes 20 años.
 ```
 
+2. Ejercicio 2: Escribe código en C# que muestre por la pantalla el siguiente patrón de asteriscos:
+Write C# code to display the asterisk pattern as shown below:
+```
+*****
+*****
+*****
+*****
+*****
+```
