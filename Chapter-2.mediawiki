@@ -9,7 +9,7 @@ Ver en la wikipedia: (https://es.wikipedia.org/wiki/C_Sharp#Tipos_de_datos)
 ! colspan=5 | Tipo de datos de enteros
 |-
 ! Tipo
-! Equivalente [[:m:w:en:Base_Class_Library|BCL]]
+! Equivalente BCL
 ! Tamaño
 ! Rango
 ! Significado
@@ -64,3 +64,30 @@ Ver en la wikipedia: (https://es.wikipedia.org/wiki/C_Sharp#Tipos_de_datos)
 |}
 
 === Tipo de datos de coma flotante ===
+{| border="1"
+! colspan=5 | Tipo de datos de coma flotante
+|-
+! Tipo
+! Equivalente BCL
+! Tamaño
+! Rango
+! Significado
+|-
+| <code>float</code>
+| <code>System.Single</code>
+| 32-bit (4-byte)
+| ±1.401298E−45 a ±3.402823E+38
+| Coma flotante corto
+|-
+| <code>double</code>
+| <code>System.Double</code>
+| 64-bit (8-byte)
+| ±4.94065645841246E−324 a<br />±1.79769313486232E+308
+| Coma flotante largo
+|-
+| <code>decimal</code>
+| <code>System.Decimal</code>
+| 128-bit (16-byte)
+| −7.9228162514264337593543950335 a<br />+7.9228162514264337593543950335
+| Coma flotante monetario
+|}
