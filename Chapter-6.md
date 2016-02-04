@@ -13,3 +13,13 @@ valor de x         valor de y     expresión                resultado
 10                 5              x=x/y                    x=2
 10                 5              x=x%y                    x=0
 ```
+
+*  Ejercicio 2: Escribe un programa que genere la siguiente salida (calculando los valores, evidentemente):
+```
+valor de x         valor de y     expresión                resultado
+10                 5              x+=y                     x=15
+10                 5              x-=y-2                   x=7
+10                 5              x*=y*5                   x=250        
+10                 5              x/=x/y                   x=5
+10                 5              x%=y                     x=0
+```
