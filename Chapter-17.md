@@ -21,3 +21,23 @@ animal.Saludar();
 Perro perro = new Perro();
 perro.Saludar();
 ```
+
+## override
+```
+public class Animal
+{
+    public virtual void Saludar()
+    {
+        Console.WriteLine("Hola, soy algún tipo de animal!");
+    }
+}
+
+public class Perro : Animal
+{
+    public override void Saludar()
+    {
+        Console.WriteLine("Hola, soy un perrete!");
+    }
+
+}
+```
