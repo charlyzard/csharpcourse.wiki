@@ -64,8 +64,7 @@ Ver en la wikipedia: (https://es.wikipedia.org/wiki/C_Sharp#Tipos_de_datos)
 |}
 
 === Tipo de datos de coma flotante ===
-{| border="1"
-! colspan=5 | Tipo de datos de coma flotante
+{| colspan=5 | Tipo de datos de coma flotante
 |-
 ! Tipo
 ! Equivalente BCL
