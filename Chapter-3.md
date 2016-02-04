@@ -81,3 +81,8 @@ Write C# code to display the asterisk pattern as shown below:
 ```
 
 *  Ejercicio 3: Haz un programa que declare dos variables numéricas, una entera (int) y otra flotante (float), además de una cadena de caracteres (string) y que les asigne los valores: 10, 12.5, y "C# programming" respectivamente. Después muestra sus valores por la pantalla.
+
+*  Ejercicio 4: Haz un programa que le pregunte al usuario su nombre y después lo muestre por la pantalla de esta forma:
+```
+Hola Pepito!
+```
