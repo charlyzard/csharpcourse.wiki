@@ -5,10 +5,11 @@
 Ver en la wikipedia: (https://es.wikipedia.org/wiki/C_Sharp#Tipos_de_datos)
 
 === Tipos de datos enteros ===
-{ 
+{| class="wikitable" border="1"
+! colspan=5 | Tipo de datos de enteros
 |-
 ! Tipo
-! Equivalente BCL
+! Equivalente [[:m:w:en:Base_Class_Library|BCL]]
 ! Tamaño
 ! Rango
 ! Significado
@@ -63,10 +64,11 @@ Ver en la wikipedia: (https://es.wikipedia.org/wiki/C_Sharp#Tipos_de_datos)
 |}
 
 === Tipo de datos de coma flotante ===
-{ 
+{| class="wikitable" border="1"
+! colspan=5 | Tipo de datos de coma flotante
 |-
 ! Tipo
-! Equivalente BCL
+! Equivalente [[:m:w:en:Base_Class_Library|BCL]]
 ! Tamaño
 ! Rango
 ! Significado
