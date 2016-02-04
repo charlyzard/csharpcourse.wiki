@@ -12,6 +12,9 @@ namespace ConsoleApplication1
     {
         static void Main(string[] args)
         {
+
+            // Este programa muestra por la pantalla "Hola mundo!"
+
             Console.WriteLine("Hola mundo!");
             Console.ReadLine();
         }
