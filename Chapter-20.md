@@ -15,3 +15,7 @@ Si queremos que el primer valor sea 1, podemos hacerlo así:
 ```
 public enum Dias { Lunes = 1, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo }
 ```
+Se pueden asignar con números:
+```
+Dias dia = (Dias)5;
+```
