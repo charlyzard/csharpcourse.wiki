@@ -5,15 +5,14 @@
 Ver en la wikipedia: (https://es.wikipedia.org/wiki/C_Sharp#Tipos_de_datos)
 
 == Tipos de datos ==
-C# contiene veinte categorías generales de tipos de datos integrados: '''tipos de valor''' y '''tipos de referencia'''. El término '''tipo de valor''' indica que esos tipos contienen directamente sus valores.
 
-Tipos para definir [[Unidades de información#Números enteros|números enteros]]:
+Tipos para definir úmeros enteros:
 
 {| class="wikitable" border="1"
 ! colspan=5 | Tipo de datos de enteros
 |-
 ! Tipo
-! Equivalente [[:m:w:en:Base_Class_Library|BCL]]
+! Equivalente BCL
 ! Tamaño
 ! Rango
 ! Significado
