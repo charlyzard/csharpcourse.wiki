@@ -75,3 +75,14 @@ namespace ConsoleApplication1
     }
 }
 ```
+## Ejercicios con for
+*  Ejercicio 1: Usando for escribe código que imprima este patrón de asteriscos:
+```
+*******
+******
+*****
+****
+***
+**
+*
+```
