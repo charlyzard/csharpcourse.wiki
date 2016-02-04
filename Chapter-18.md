@@ -29,3 +29,7 @@ namespace ClasesAbstractas
     }
 }
 ```
+Las clases abstractas no se pueden instanciar. Código como este producirá un error:
+```
+AnimalDeCuatroPatas unAnimal = new AnimalDeCuatroPatas();
+```
