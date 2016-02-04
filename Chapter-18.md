@@ -35,3 +35,7 @@ AnimalDeCuatroPatas unAnimal = new AnimalDeCuatroPatas();
 ```
 
 ## Métodos abstractos
+Obligan a todas las subclases a implementarlos
+```
+public abstract string Describe();
+```
