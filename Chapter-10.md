@@ -127,6 +127,18 @@ class Matemagicas
 ## Recursividad
 
 Los métodos pueden llamarse a sí mismos. Si dentro de un método existe la llamada a sí mismo decimos que el método es recursivo.
+```
+        int Factorial(int fact)
+        {
+            if (fact > 0)
+            {
+                int valor = fact * Factorial(fact - 1);
+                return valor;
+            }
+            else
+                return 1;
+        }
+```
 
 ## Ejercicios
 *  Ejercicio 10.1. Crea un programa con la siguiente estructura y crea las funciones que faltan:
