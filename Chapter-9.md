@@ -124,5 +124,5 @@ El programa imprimira 10 caracteres por línea.
 
 ## Ejercicios con do-while
 
-*  Ejercicio 9.5: Reescribe el ejercicio 1 de la sección "while" pero esta vez usando do-while
-*  Ejercicio 9.6: Reescribe el ejercicio 2 de la sección "while" pero esta vez usando do-while
+*  Ejercicio 9.5: Reescribe el ejercicio 9.3 de la sección "while" pero esta vez usando do-while
+*  Ejercicio 9.6: Reescribe el ejercicio 9.4 de la sección "while" pero esta vez usando do-while
