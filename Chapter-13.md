@@ -1,5 +1,5 @@
 # Propiedades
-Permiten controlar el acceso a las variables de la clase. Permiten a la clase mostrar una forma pública de obtener y cambiar valores, a la vez que permiten esconder la implementación.
+Permiten controlar el acceso a las variables de la clase. Permiten a la clase mostrar una forma pública de obtener y cambiar valores, a la vez que esconden la implementación y la comprobación de errores.
 ```
 private string color;
 
