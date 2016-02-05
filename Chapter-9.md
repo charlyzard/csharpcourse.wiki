@@ -81,7 +81,7 @@ namespace ConsoleApplication1
 *  continue salta a la siguiente iteración
 
 ## Ejercicios con for
-*  Ejercicio 1: Usando for escribe código que imprima este patrón de asteriscos:
+*  Ejercicio 9.1: Usando for escribe código que imprima este patrón de asteriscos:
 ```
 *******
 ******
@@ -92,7 +92,7 @@ namespace ConsoleApplication1
 *
 ```
 
-*  Ejercicio 2: Usando for escribe código que imprima este patrón:
+*  Ejercicio 9.2: Usando for escribe código que imprima este patrón:
 ```
 1******
 12*****
@@ -104,7 +104,7 @@ namespace ConsoleApplication1
 ```
 
 ## Ejercicios con while
-*  Ejercicio 1: Escribe un programa que pregunte al usuario por la respuesta correcta entre varias opciones.
+*  Ejercicio 9.3: Escribe un programa que pregunte al usuario por la respuesta correcta entre varias opciones.
 El usuario podrá elegir si quiere continuar contestando o si quiere parar. Ver el ejemplos:
 ```
 Cuál es la palabra clave para salir de un bucle en C#?
@@ -119,10 +119,10 @@ Incorrecto!
 
 Probar de nuevo? pulse s para continuar:
 ```
-*  Ejercicio 2: Escribe un programa que imprima la tabla de caracteres equivalente a los códigos Ascii entre 1 y 122.
+*  Ejercicio 9.4: Escribe un programa que imprima la tabla de caracteres equivalente a los códigos Ascii entre 1 y 122.
 El programa imprimira 10 caracteres por línea. 
 
 ## Ejercicios con do-while
 
-*  Ejercicio 1: Reescribe el ejercicio 1 de la sección "while" pero esta vez usando do-while
-*  Ejercicio 2: Reescribe el ejercicio 2 de la sección "while" pero esta vez usando do-while
+*  Ejercicio 9.5: Reescribe el ejercicio 1 de la sección "while" pero esta vez usando do-while
+*  Ejercicio 9.6: Reescribe el ejercicio 2 de la sección "while" pero esta vez usando do-while
