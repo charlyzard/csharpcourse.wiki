@@ -24,7 +24,7 @@ else
 
 ## Ejercicios
 
-*  Ejercicio 1: Escribe un programa que genere la siguiente salida (calculando los valores, evidentemente):
+*  Ejercicio 6.1: Escribe un programa que genere la siguiente salida (calculando los valores, evidentemente):
 ```
 valor de x         valor de y     expresión                resultado
 10                 5              x=y+3                    x=8
@@ -34,7 +34,7 @@ valor de x         valor de y     expresión                resultado
 10                 5              x=x%y                    x=0
 ```
 
-*  Ejercicio 2: Escribe un programa que genere la siguiente salida (calculando los valores, evidentemente):
+*  Ejercicio 6.2: Escribe un programa que genere la siguiente salida (calculando los valores, evidentemente):
 ```
 valor de x         valor de y     expresión                resultado
 10                 5              x+=y                     x=15
@@ -44,7 +44,7 @@ valor de x         valor de y     expresión                resultado
 10                 5              x%=y                     x=0
 ```
 
-*  Ejercicio 3: Escribe código que pregunte al usuario un número entero, lo almacene en una variable llamada a y posteriormente imprima información de este tipo:
+*  Ejercicio 6.3: Escribe código que pregunte al usuario un número entero, lo almacene en una variable llamada a y posteriormente imprima información de este tipo:
 ```
 El valor de a es 10.
 El valor de ++a es 11.
@@ -57,7 +57,7 @@ El valor de a-- es 11.
 El valor de a es 10.
 ```
 
-*  Ejercicio 4: Escribe código que imprima el resultado de las siguientes operaciones:
+*  Ejercicio 6.4: Escribe código que imprima el resultado de las siguientes operaciones:
 ```
 -1 + 3 * 5
 (24+5) % 7
