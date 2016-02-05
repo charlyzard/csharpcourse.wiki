@@ -47,9 +47,9 @@ switch(input.ToLower())
 ```
 
 ## Ejercicios
-*  Ejercicio 1: Escribe un programa que detecte pulsaciones de teclado (con Console.Read()). Si el usuario ha pulsado un número, lo mostraremos por la pantalla. Para cualquier otra tecla imprimiremos 'Tecla no permitida'.
+*  Ejercicio 8.1: Escribe un programa que detecte pulsaciones de teclado (con Console.Read()). Si el usuario ha pulsado un número, lo mostraremos por la pantalla. Para cualquier otra tecla imprimiremos 'Tecla no permitida'.
 
-*  Ejercicio 2: Escribe un programa que permita al usuario elegir la respuesta correcta a una pregunta. Por ejemplo:
+*  Ejercicio 8.2: Escribe un programa que permita al usuario elegir la respuesta correcta a una pregunta. Por ejemplo:
 ```
 ¿Cuál es la forma correcta de declarar una variable que almacene un entero en C#?
 
