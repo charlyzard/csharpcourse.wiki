@@ -4,7 +4,7 @@
 
 Ver en la wikipedia: [Variables](https://es.wikipedia.org/wiki/C_Sharp#Variables)
 
-Una variable es simplemente un pedazo de memoria al que le asignamos un nombre. En C# las variables tienen 4 atributos:
+Una variable es simplemente un pedazo de memoria al que le asignamos un nombre. Una variable representa un valor numérico o de cadena o un objeto de una clase. El valor que la variable almacena puede cambiar, pero el nombre sigue siendo el mismo. En C# las variables tienen 4 atributos:
 
 1. visibilidad
 2. tipo
