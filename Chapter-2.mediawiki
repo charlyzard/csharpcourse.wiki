@@ -2,6 +2,8 @@
 
 == Tipos de datos ==
 
+C# es un lenguaje fuertemente tipado. No se permiten violaciones de los tipos de datos, es decir, dado el valor de una variable de un tipo concreto, no se puede usar como si fuera de otro tipo distinto a menos que se haga una conversión.
+
 Ver en la wikipedia: (https://es.wikipedia.org/wiki/C_Sharp#Tipos_de_datos)
 
 Tipos para definir números enteros:
