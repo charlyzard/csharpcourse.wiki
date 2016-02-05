@@ -77,6 +77,11 @@ namespace ConsoleApplication1
     }
 }
 ```
+## Arrays multidimensionales
+```
+int[,] colorDelPixel = new int[1920, 1080];
+colorDelPixel[24, 457] = 0;
+```
 ## Ejercicios
 *  Ejercicio 11.1 Crea un programa que pregunte al usuario 5 números, los almacene en un array y los muestre en orden inverso (el primero será el último introducido, etc.)
 *  Ejercicio 11.2 Escribe un programa que almacene los números del 1 al 25 en un array bidimensional de 5x5 y luego los imprima con el siguiente formato:
