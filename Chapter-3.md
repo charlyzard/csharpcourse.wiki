@@ -80,11 +80,11 @@ Ver en detalle [formatos](https://msdn.microsoft.com/es-es/library/0c899ak8%28v=
 
 ## Ejercicios
 
-*  Ejercicio 1: Escribe código en C# que declare una variable que almacene la edad de una persona. Después haz que el programa la muestre por la pantalla de esta forma:
+*  Ejercicio 3.1: Escribe código en C# que declare una variable que almacene la edad de una persona. Después haz que el programa la muestre por la pantalla de esta forma:
 ```
 Tienes 20 años.
 ```
-*  Ejercicio 2: Escribe código en C# que muestre por la pantalla el siguiente patrón de asteriscos:
+*  Ejercicio 3.2: Escribe código en C# que muestre por la pantalla el siguiente patrón de asteriscos:
 Write C# code to display the asterisk pattern as shown below:
 ```
 *****
@@ -94,9 +94,9 @@ Write C# code to display the asterisk pattern as shown below:
 *****
 ```
 
-*  Ejercicio 3: Haz un programa que declare dos variables numéricas, una entera (int) y otra flotante (float), además de una cadena de caracteres (string) y que les asigne los valores: 10, 12.5, y "C# programming" respectivamente. Después muestra sus valores por la pantalla.
+*  Ejercicio 3.3: Haz un programa que declare dos variables numéricas, una entera (int) y otra flotante (float), además de una cadena de caracteres (string) y que les asigne los valores: 10, 12.5, y "Programación en C#" respectivamente. Después muestra sus valores por la pantalla.
 
-*  Ejercicio 4: Haz un programa que le pregunte al usuario su nombre y después lo muestre por la pantalla de esta forma:
+*  Ejercicio 3.4: Haz un programa que le pregunte al usuario su nombre y después lo muestre por la pantalla de esta forma:
 ```
 Hola Pepito! Me encanta tu nombre.
 ```
