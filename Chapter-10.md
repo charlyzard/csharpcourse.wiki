@@ -133,3 +133,12 @@ public static void Main()
     DecirAdios();
 } 
 ```
+
+*  Ejercicio 10.2. Crea un programa con la siguiente estructura y crea la función que cuenta espacios en blanco:
+```
+public static void Main()
+{
+    Console.WriteLine("La frase \"Hola, ¿cómo estás?\" contiene {0} espacios en blanco",
+    CuentaEspacios("Hola, ¿cómo estás?") );
+} 
+```
