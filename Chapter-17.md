@@ -1,5 +1,7 @@
 # Herencia
 La herencia permite crear nuevas clases que reutilizan, extienden y modifican los comportamientos definidos en otras clases
+* clase base
+* clase derivada
 ```
 public class Animal
 {
