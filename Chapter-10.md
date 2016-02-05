@@ -125,3 +125,11 @@ class Matemagicas
 }
 ```
 ## Ejercicios
+*  Ejercicio 10.1. Crea un programa con la siguiente estructura y crea las funciones que faltan:
+```
+public static void Main()
+{
+    DecirHola("Pedro");
+    DecirAdios();
+} 
+```
