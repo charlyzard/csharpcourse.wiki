@@ -1,5 +1,5 @@
 # Propiedades
-Permiten controlar el acceso a las variables de la clase
+Permiten controlar el acceso a las variables de la clase. Permiten a la clase mostrar una forma pública de obtener y cambiar valores, a la vez que permiten esconder la implementación.
 ```
 private string color;
 
@@ -7,6 +7,13 @@ public string Color
 {
     get { return color; }
     set { color = value; }
+}
+```
+```
+public string Color
+{
+    get;
+    set;
 }
 ```
 
