@@ -9,6 +9,9 @@ public string Color
     set { color = value; }
 }
 ```
+
+***
+
 ```
 public string Color
 {
@@ -16,6 +19,8 @@ public string Color
     set;
 }
 ```
+
+***
 
 ```
 public string Color
