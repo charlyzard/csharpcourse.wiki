@@ -78,6 +78,7 @@ namespace ConsoleApplication1
 }
 ```
 ## Arrays multidimensionales
+Pueden crearse arrays con más de una dimensión:
 ```
 int[,] colorDelPixel = new int[1920, 1080];
 colorDelPixel[24, 457] = 0;
