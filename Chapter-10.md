@@ -138,7 +138,6 @@ public static void Main()
 ```
 public static void Main()
 {
-    Console.WriteLine("La frase \"Hola, ¿cómo estás?\" contiene {0} espacios en blanco",
-    CuentaEspacios("Hola, ¿cómo estás?") );
+    Console.WriteLine("La frase \"Hola, ¿cómo estás?\" contiene {0} espacios en blanco", CuentaEspacios("Hola, ¿cómo estás?") );
 } 
 ```
