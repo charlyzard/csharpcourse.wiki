@@ -141,3 +141,4 @@ public static void Main()
     Console.WriteLine("La frase \"Hola, ¿cómo estás?\" contiene {0} espacios en blanco", CuentaEspacios("Hola, ¿cómo estás?") );
 } 
 ```
+*  Ejercicio 10.3. Crea una función llamada "Doblar" que calcule y devuelva el doble de un número entero que se le pasa como parámetro. Por ejemplo, Doblar(7) deberiá devolver 14.
