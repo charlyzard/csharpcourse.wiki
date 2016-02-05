@@ -124,3 +124,4 @@ class Matemagicas
     }
 }
 ```
+## Ejercicios
