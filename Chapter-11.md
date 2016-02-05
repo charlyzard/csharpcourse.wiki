@@ -79,4 +79,11 @@ namespace ConsoleApplication1
 ```
 ## Ejercicios
 *  Ejercicio 11.1 Crea un programa que pregunte al usuario 5 números, los almacene en un array y los muestre en orden inverso (el primero será el último introducido, etc.)
-*  Ejercicio 11.2 Escribe un programa que pregunte al usuario por las notas de 20 alumnos (2 clases de 10 alunos, usando un array bidimensional), y que muestre la media de cada grupo. 
+*  Ejercicio 11.2 Escribe un programa que almacene los números del 1 al 25 en un array bidimensional de 5x5 y luego los imprima con el siguiente formato:
+```
+1	2 	3	4 	5	 
+6	7 	8	9 	10
+11	12 	13	14 	15
+16	17 	18	19 	20
+21	22 	23	24 	25
+```
