@@ -1,6 +1,31 @@
 # If - else
 
 ```
+// sentencia if-then sencilla
+if (condicion)
+{
+    // esta parte se ejecuta si la concidion es cierta
+}
+```
+
+***
+
+```
+// if-then-else sentencia
+if (condicion)
+{
+    // esta parte se ejecuta si la concidion es cierta
+}
+else
+{
+    // esta parte se ejecuta si la concidion es falsa
+}
+// Sólo se ejecuta una de las dos partes
+```
+
+***
+
+```
 using System;
 
 namespace ConsoleApplication1
