@@ -45,3 +45,7 @@ El byte más significativo primero (el gordo)
 ### Little endian
 El byte menos significativo primero (el pequeñín)
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Little-Endian.svg/2000px-Little-Endian.svg.png)
+
+
+***
+[Siguiente - Capítulo 1: Hola mundo](Chapter 1)
