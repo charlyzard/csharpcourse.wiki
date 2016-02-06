@@ -1,7 +1,7 @@
 # Clases
-* clase
-* métodos - funciones
-* atributos - campos
+* clase : Una clase permite crear tipos de datos personalizados, agrupando variables de otros tipos, métodos y eventos. Una clase es como un molde a partir del cual podemos crear objetos. Define los datos y el comportamiento.
+* métodos - funciones : Un método es un bloque de código que contiene un conjunto de sentencias
+* atributos - campos : Un campo es una variable de cualquier tipo declarada directamente dentro de una clase o estructura. Se dice que los campos son miembros del tipo que los contiene
 * objeto
 * instancia
 * constructor
