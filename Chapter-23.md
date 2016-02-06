@@ -1,5 +1,6 @@
 # Genéricos
 Los genéricos permiten retrasar la especificación del tipo de datos de los elementos en una clase o método, hasta que sean usador en el programa. En otras palabras, los genéricos nos permiten escribir clases o métodos que pueden funcionar con cualquier tipo de datos.
+## Clase genérica
 ```
    public class MiArrayHacendado<T>
    {
@@ -56,4 +57,15 @@ Ejemplo de uso:
          Console.WriteLine();
          
          Console.ReadKey();
+```
+## Método genérico
+
+```
+      static void Intercambiar<T>(ref T elemento1, ref T elemento2)
+      {
+         T temp;
+         temp = elemento1;
+         elemento1 = elemento2;
+         elemento2 = temp;
+      }
 ```
