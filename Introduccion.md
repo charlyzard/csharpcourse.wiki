@@ -11,3 +11,9 @@
 ## Números binarios y hexadecimales
 
 ![](https://hsgeometryadventure.wikispaces.com/file/view/binary_number_chart.jpg/255907160/216x451/binary_number_chart.jpg)
+
+### De binario a decimal
+![](http://ceibal.edu.uy/contenidos/areas_conocimiento/mat/091111_binario/cambio_decimal.gif)
+
+### De decimal a binario
+![](http://recursostic.educacion.es/secundaria/edad/4esotecnologia/quincena5/imagenes5/pasar_decimal_binario.gif)
