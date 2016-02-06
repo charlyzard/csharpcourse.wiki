@@ -38,4 +38,7 @@ public class Rectangulo
     }
 }
 ```
+
+***
+
 [Siguiente - Capítulo 17: Herencia](Chapter 17)
