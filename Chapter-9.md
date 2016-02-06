@@ -14,6 +14,7 @@ namespace ConsoleApplication1
 
             while(numero < 5)
             {
+                // Este bloque se ejecutará mientras el número sea menor que 5
                 Console.WriteLine(numero);
                 numero = numero + 1;
             }
