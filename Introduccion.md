@@ -4,6 +4,8 @@
 
 ![](https://upload.wikimedia.org/wikipedia/commons/5/50/Arquitecturaneumann.jpg)
 
+Ejecuta sus instrucciones de forma secuencial y almacena su programa en la misma memoria que los datos
+
 ## Memoria
 
 ![Memoria](http://image.slidesharecdn.com/lec17-mem-150829110649-lva1-app6891/95/lec17-intro-to-computer-engineering-by-hsienhsin-sean-lee-georgia-tech-memory-17-638.jpg?cb=1440846494)
