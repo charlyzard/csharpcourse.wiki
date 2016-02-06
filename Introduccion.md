@@ -23,3 +23,6 @@
 
 Ejemplo de suma:
 ![](http://html.rincondelvago.com/000359902.png)
+
+Ejemplo de multiplicación:
+![](http://1.bp.blogspot.com/-nAaJJiTJDdA/VN6us2XWHXI/AAAAAAAAALU/NaFVnI4uH4A/s1600/binario%2Bpara%2Bfreddy.gif)
