@@ -12,6 +12,7 @@ static int Cuadrado (int x) {
 Ejemplo de invocación:
 ```
 Operacion t = Cuadrado;
+
 // ahora podemos usarlo así:
 int resultado = t(3); // resultado sería igual a 9
 ```
