@@ -132,3 +132,6 @@ Para los tipos de datos lógicos no existen conversiones automáticas de tipo en
 | Verdadero o falso
 |}
 
+== Cadenas de carácteres ==
+
+Ver en la wikipedia: (https://es.wikipedia.org/wiki/C_Sharp#Cadenas_de_caracteres)
