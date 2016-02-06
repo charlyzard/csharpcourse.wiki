@@ -44,3 +44,6 @@ else
 
 *  Ejercicio 7.2: Haz un programa que pregunte al usuario por la nota del examen (float entre 0 y 10) e imprima si es un sobresaliente, notable, etc.
 
+
+***
+[Siguiente - Capítulo 8: Switch](Chapter 8)
