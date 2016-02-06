@@ -66,3 +66,6 @@ El valor de a es 10.
 15 + -4*6 / 11
 2 + 10 / 6 * 1 - 7 % 2 
 ```
+
+***
+[Siguiente - Capítulo 7: If-else](Chapter 7)
