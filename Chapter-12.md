@@ -3,7 +3,7 @@
 * **Método - función** : Un método es un bloque de código que contiene un conjunto de sentencias
 * **Campo - atributo** : Un campo es una variable de cualquier tipo declarada directamente dentro de una clase o estructura. Se dice que los campos son miembros del tipo que los contiene
 * **Objeto - instancia** : es una variable, un trozo de memoria creado a partir del molde que es la clase
-* **Constructor** : es el método encargado de crear una clase
+* **Constructor** : es un método llamado al crear un objeto y que permite inicializarlo
 ```
 using System;
 
