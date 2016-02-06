@@ -77,3 +77,6 @@ bla, bla, bla
 bla, bla, bla
 bla, bla, bla */
 ```
+
+***
+[Siguiente - Capítulo 2: Tipos de datos](Chapter 2)
