@@ -33,3 +33,6 @@ Ejemplo de multiplicación:
 
 ## Bits y bytes
 ![](http://www.autistici.org/loa/web/iniziative/corsi/reversing/0001/docs/lucidi/01.jpg)
+
+### Big endian
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Big-Endian.svg/2000px-Big-Endian.svg.png)
