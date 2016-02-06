@@ -46,3 +46,6 @@ Es llamado por el recolector de basura.
     Console.WriteLine("Me derrito...");
 }
 ```
+
+***
+[Siguiente - Capítulo 15: Visibilidad](Chapter 15)
