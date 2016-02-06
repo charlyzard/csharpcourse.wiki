@@ -30,3 +30,6 @@ Ejemplo de suma:
 Ejemplo de multiplicación:
 
 ![](http://1.bp.blogspot.com/-nAaJJiTJDdA/VN6us2XWHXI/AAAAAAAAALU/NaFVnI4uH4A/s1600/binario%2Bpara%2Bfreddy.gif)
+
+## Bits y bytes
+![](http://www.autistici.org/loa/web/iniziative/corsi/reversing/0001/docs/lucidi/01.jpg)
