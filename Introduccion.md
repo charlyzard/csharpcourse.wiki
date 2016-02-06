@@ -17,3 +17,6 @@
 
 ### De decimal a binario
 ![](http://recursostic.educacion.es/secundaria/edad/4esotecnologia/quincena5/imagenes5/pasar_decimal_binario.gif)
+
+### Suma binaria
+![](http://ncalculators.com/images/formulas/binary-addition-logic.jpg)
