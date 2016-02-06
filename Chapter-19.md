@@ -62,3 +62,7 @@ namespace Interfaces
     }
 }
 ```
+
+***
+
+[Siguiente - Capítulo 20: Enumeraciones](Chapter 20)
