@@ -159,3 +159,6 @@ public static void Main()
 ```
 *  Ejercicio 10.3. Crea una función llamada "Doblar" que calcule y devuelva el doble de un número entero que se le pasa como parámetro. Por ejemplo, Doblar(7) deberiá devolver 14.
 *  Ejercicio 10.4. Modifica la función "Doblar" del ejercicio 10.3, para que devuelva void y modifique directamente el entero que se le pasa como parámetro.
+
+***
+[Siguiente - Capítulo 11: Arrays](Chapter 11)
