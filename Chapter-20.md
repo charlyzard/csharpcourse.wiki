@@ -19,3 +19,4 @@ Se pueden asignar con números:
 ```
 Dias dia = (Dias)5;
 ```
+[Siguiente - Capítulo 21: Excepciones](Chapter 21)
