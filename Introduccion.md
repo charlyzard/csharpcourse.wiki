@@ -10,4 +10,4 @@
 
 ## Números binarios y hexadecimales
 
-![](http://www.serve.net/buz/Notes.1st.year/HTML/C1/bits..tbl.020.gif)
+![](https://hsgeometryadventure.wikispaces.com/file/view/binary_number_chart.jpg/255907160/216x451/binary_number_chart.jpg)
