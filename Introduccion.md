@@ -34,5 +34,11 @@ Ejemplo de multiplicación:
 ## Bits y bytes
 ![](http://www.autistici.org/loa/web/iniziative/corsi/reversing/0001/docs/lucidi/01.jpg)
 
+
 ### Big endian
+El byte más significativo primero (el gordo)
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Big-Endian.svg/2000px-Big-Endian.svg.png)
+
+### Little endian
+El byte menos significativo primero (el pequeñín)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Little-Endian.svg/2000px-Little-Endian.svg.png)
