@@ -20,3 +20,6 @@
 
 ### Suma binaria
 ![](http://ncalculators.com/images/formulas/binary-addition-logic.jpg)
+
+Ejemplo de suma:
+![](http://html.rincondelvago.com/000359902.png)
