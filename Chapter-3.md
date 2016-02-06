@@ -85,7 +85,6 @@ Ver en detalle [formatos](https://msdn.microsoft.com/es-es/library/0c899ak8%28v=
 Tienes 20 años.
 ```
 *  Ejercicio 3.2: Escribe código en C# que muestre por la pantalla el siguiente patrón de asteriscos:
-Write C# code to display the asterisk pattern as shown below:
 ```
 *****
 *****
