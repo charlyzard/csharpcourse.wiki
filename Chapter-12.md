@@ -1,7 +1,7 @@
 # Clases
 * clase
-* método
-* atributo
+* métodos - funciones
+* atributos - campos
 * objeto
 * instancia
 * constructor
