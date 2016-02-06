@@ -131,3 +131,4 @@ Para los tipos de datos lógicos no existen conversiones automáticas de tipo en
 | <code>true</code> o <code>false</code>
 | Verdadero o falso
 |}
+
