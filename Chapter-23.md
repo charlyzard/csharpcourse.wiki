@@ -1,4 +1,5 @@
 # Genéricos
+Los genéricos permiten retrasar la especificación del tipo de datos de los elementos en una clase o método, hasta que sean usador en el programa. En otras palabras, los genéricos nos permiten escribir clases o métodos que pueden funcionar con cualquier tipo de datos.
 ```
    public class MiArrayHacendado<T>
    {
@@ -19,7 +20,7 @@
       }
    }
 ```
-
+Ejemplo de uso:
 ```
          //declaramos un array de int
          MiArrayHacendado<int> intArray = new MiArrayHacendado<int>(5);
