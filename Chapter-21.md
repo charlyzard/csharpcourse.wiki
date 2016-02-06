@@ -80,3 +80,7 @@ finally
 Console.ReadLine();
 ```
 la parte finally se ejecutará siempre. Sirve para hacer limpieza, cerrar archivos, etc., incluso cuando se haya producido algún imprevisto
+
+
+***
+[Siguiente - Capítulo 22: Estructuras](Chapter 22)
