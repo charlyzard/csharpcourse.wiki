@@ -34,6 +34,16 @@ do
 ```
 ## for
 ```
+for (inicializacion; condicion; iterador)
+    cuerpo
+
+/* El bucle for hace estos pasos:
+   1. Ejecuta la inicializacion
+   2. Si la condición es verdadera ejecuta el cuerpo
+   3. Ejecuta el iterador
+   4. Vuelve al paso 2 */
+```
+```
 using System;
 
 namespace ConsoleApplication1
