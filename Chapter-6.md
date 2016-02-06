@@ -1,6 +1,8 @@
 # Operadores
 
-[Operadores](https://msdn.microsoft.com/en-us/library/6a71f45d%28v=vs.140%29.aspx)
+[Operadores en la wikipedia](https://es.wikipedia.org/wiki/C_Sharp#Constantes)
+
+[Operadores en detalle y precedencia](https://msdn.microsoft.com/en-us/library/6a71f45d%28v=vs.140%29.aspx)
 
 ## Operador condicional
 ```
