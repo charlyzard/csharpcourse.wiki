@@ -58,3 +58,6 @@ public override void Saludar()
     Console.WriteLine("Y además soy un perrete!");
 }
 ```
+
+***
+[Siguiente - Capítulo 18: Clases abstractas](Chapter 18)
