@@ -24,3 +24,4 @@ public static void Transformar (int[] valores, Operacion t)
     valores[i] = t (valores[i]);
 }
 ```
+## Delegados multicast
