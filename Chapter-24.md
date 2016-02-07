@@ -16,3 +16,11 @@ Operacion t = Cuadrado;
 // ahora podemos usarlo así:
 int resultado = t(3); // resultado sería igual a 9
 ```
+Podemos crear métodos que acepten un delegado como parámetro:
+```
+public static void Transformar (int[] valores, Operacion t)
+{
+    for (int i = 0; i < valores.Length; i++)
+    valores[i] = t (valores[i]);
+}
+```
