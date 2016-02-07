@@ -36,3 +36,28 @@ d += MetodoCualquiera3;
 // Al llamar al delegado, primero se llamara a MetodoCualquiera1,  después a MetodoCualquiera2 y por último a MetodoCualquiera3
 d();
 ```
+## Eventos
+Son un tipo especial de delegados que expone sólamente un subconjunto de la funcionalidad necesaria para un modelo de emisor -> suscriptores:
+* emisor - es un tipo que contiene un campo delegado. El emisor elige cuando emitir llamando al delegado
+* suscriptor - son los receptores del mensaje del emisor. Deciden cuando empezar o dejar de escuchar usando += o -= sobre el delegado del emisor
+```
+        public class AccionBursatil
+        {
+            string empresa;
+            decimal precio;
+            public AccionBursatil(string empresa) { this.empresa = empresa; }
+            public event GestorDePrecioCambiado PrecioHaCambiado;
+            public decimal Precio
+            {
+                get { return precio; }
+                set
+                {
+                    if (precio == value) return; // Si el precio no ha cambiado, salimos
+                    decimal precioAntiguo = precio;
+                    precio = value;
+                    if (PrecioHaCambiado != null) // Si hay alguien a la escucha
+                        PrecioHaCambiado(precioAntiguo, precio); // disparamos el evento.
+                }
+            }
+        }
+```
