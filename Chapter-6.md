@@ -87,11 +87,21 @@ bool y = !false;
 // y valdrá true
 ```
 
-*  ~x – complemento de bit.
+*  ~x – complemento de bit. Invierte todos los bits de un número
 
 *  ++x – preincremento. Devuelve el valor de x después de incrementarlo
+```
+int x = 10;
+int y = ++x;
+// tanto y como x valdrán 11
+```
 
 *  --x – predecremento. Devuelve el valor de x después de decrementarlo
+```
+int x = 10;
+int y = --x;
+// tanto y como x valdrán 9
+```
 
 *  (T)x – conversión de tipos.
 
