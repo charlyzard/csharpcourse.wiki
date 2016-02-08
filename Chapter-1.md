@@ -37,6 +37,7 @@ Un espacio de nombres es una colección de clases. Nos permiten usar funcionalid
 namespace ConsoleApplication1
 ```
 
+
 ### Todo son clases
 ```
 class Program
