@@ -2,7 +2,7 @@
 La herencia permite crear nuevas clases que reutilizan, extienden y modifican los comportamientos definidos en otras clases. Una clase sólo puede heredar de una única clase, pero sí que puede tener multiples herederos
 * clase base
 * clase derivada
-```
+```csharp
 public class Animal
 {
     public void Saludar()
@@ -18,7 +18,7 @@ public class Perro : Animal
 ```
 
 Creamos una variable de tipo Perro y nos permite usar los métodos y campos de la clase padre (Saludar) siguiendo los criterios de visibilidad
-```
+```csharp
 Animal animal = new Animal();
 animal.Saludar();
 Perro perro = new Perro();
@@ -26,7 +26,7 @@ perro.Saludar();
 ```
 
 ## override
-```
+```csharp
 public class Animal
 {
     // Ojo al virtual
@@ -51,7 +51,7 @@ El modificador **override** es necesario para ampliar o modificar la implementac
 
 Si se necesita acceder al método del padre se puede hacer usando **base.**
 
-```
+```csharp
 public override void Saludar()
 {
     base.Saludar(); // Llamamos al método Saludar de la clase Animal
