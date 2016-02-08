@@ -245,6 +245,35 @@ else
      esPar = false
 ```
 
+
+## Operadores de asignación y Lambda
+
+Tienen menos prioridad que los de la sección anterior y más que los de la siguiente
+
+*  x = y – asignación. Asigna a x el valor de y.
+
+*  x += y – suma y asignación. Suma los valores de x e y, después almacena el resultado en x, y devuelve el nuevo valor. Si x es un evento, y debe ser una función apropiada que C# añade como gestor de eventos.
+
+*  x -= y – resta y asignación. Resta los valores de x e y, después almacena el resultado en x, y devuelve el nuevo valor. Si x es un evento, y debe ser una función apropiada que C# quita de la lista de gestores de eventos.
+
+*  x *= y – multiplicación y asignación. Multiplica los valores de x e y, después almacena el resultado en x, y devuelve el nuevo valor.
+
+*  x /= y – división y asignación. Divide los valores de x e y, después almacena el resultado en x, y devuelve el nuevo valor.
+
+*  x %= y – modulo y asignación. Obtiene el resto de la división entre x e y, después almacena el resultado en x, y devuelve el nuevo valor.
+
+*  x &= y – AND y asignación. Hace un AND entre los valores de x e y, después almacena el resultado en x, y devuelve el nuevo valor.
+
+*  x |= y – OR y asignación. Hace un OR entre los valores de x e y, después almacena el resultado en x, y devuelve el nuevo valor.
+
+*  x ^= y – XOR y asignación. Hace un XOR entre los valores de x e y, después almacena el resultado en x, y devuelve el nuevo valor.
+
+*  x <<= y – desplazamiento a la izquierda y asignación. Desplaza los bits de x hacia la izquierda y posiciones, almacena el resultado en x, y devuelve el nuevo valor.
+
+*  x >>= y – desplazamiento a la derecha y asignación. Desplaza los bits de x hacia la derecha y posiciones, almacena el resultado en x, y devuelve el nuevo valor.
+
+*  => – declaración lambda.
+
 ## Ejercicios
 
 *  Ejercicio 6.1: Escribe un programa que genere la siguiente salida (calculando los valores, evidentemente):
