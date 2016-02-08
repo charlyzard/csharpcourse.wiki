@@ -139,3 +139,9 @@ Ver en la wikipedia: (https://es.wikipedia.org/wiki/C_Sharp#Cadenas_de_caractere
 == Tipos de datos personalizados ==
 
 Veremos cómo crear nuestros propios tipos de datos en los capítulos sobre enumeraciones, clases y estructuras.
+
+## Tipos-valor
+Los tipos-valor son la mayoría de los tipos incorporados en el lenguaje (todos los tipos numéricos, char y bool), también los struct y los enum.
+
+## Tipos-referencia
+Los tipos-referencia incluyen string, class, array, delegate, e interface. 
