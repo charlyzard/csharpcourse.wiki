@@ -64,6 +64,29 @@ int tamanyoDeUnInt = sizeof(int);
 ```
 *  -> – dereferencia de puntero combinada con acceso a miembro.
 
+## Operadores unarios
+
+Tienen menos prioridad que la sección anterior y más que la siguiente.
+
+*  +x – devuelve el valor de x.
+
+*  -x – negación numérica.
+
+*  !x – negación lógica.
+
+*  ~x – complemento de bit.
+
+*  ++x – preincremento. Devuelve el valor de x después de incrementarlo
+
+*  --x – predecremento. Devuelve el valor de x después de decrementarlo
+
+*  (T)x – conversión de tipos.
+
+*  Await – espera a una Task.
+
+*  &x – dirección de.
+
+*  *x – derreferencia.
 
 ## Operador condicional
 ```
