@@ -97,6 +97,7 @@ bla, bla, bla */
 ## Compilación
 El compilador de C# convierte el código fuente que especificamos en nuestros ficheros .cs en un ensamblado. 
 Hay dos tipos de ensamblados:
+
 1. Aplicación - Contiene un método Main y es ejecutable. En Windows tendrá la extensión .exe
 2. Librería (biblioteca) - Es similar a una aplicación pero sin método de entrada Main. Sirve para crear paquetes de código que puedan ser reutilizados en nuestra aplicación o en otras. En Windows tendrá la extensión .dll
 
