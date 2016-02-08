@@ -8,7 +8,12 @@
 
 Son los operadores con la prioridad más alta.
 
-x.y – acceso a miembro.
+*  x.y – acceso a miembro.
+```
+// Usamos el . para acceder a la clase Console del espacio de nombres System
+// Después usamos el . para acceder al método WriteLine de la clase Console
+System.Console.WriteLine("Hola");
+```
 
 x?.y – acceso a miembro condicional con null. Devuelve null si x es null.
 
