@@ -1,24 +1,24 @@
 # Arrays
-```
+```csharp
 string[] nombres;
 ```
 
 Antes de usarlo hay que instanciarlo.
 
-```
+```csharp
 string[] nombres = new string[2];
 ```
 
 
 
 
-```
+```csharp
 nombres[0] = "Chiquito de la Calzada";
 ```
 
 ## Iterar un array
 
-```
+```csharp
 using System;
 using System.Collections;
 
@@ -42,20 +42,20 @@ namespace ConsoleApplication1
 }
 ```
 también se puede iterar con cualquiera de los bucles vistos anteriormente
-```
+```csharp
 for(int i = 0; i < nombres.Length; i++)
     Console.WriteLine("Elemento número " + i + ": " + nombres[i]);
 ```
 ## Poblar un array
-```
+```csharp
 int[] numeros = new int[5] { 4, 3, 8, 0, 5 };
 ```
 más corto aún:
-```
+```csharp
 int[] numeros = { 4, 3, 8, 0, 5 };
 ```
 ## Ordenar un array
-```
+```csharp
 using System;
 using System.Collections;
 
@@ -79,7 +79,7 @@ namespace ConsoleApplication1
 ```
 ## Arrays multidimensionales
 Pueden crearse arrays con más de una dimensión:
-```
+```csharp
 int[,] colorDelPixel = new int[1920, 1080];
 colorDelPixel[24, 457] = 0;
 ```
