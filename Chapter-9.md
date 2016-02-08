@@ -89,7 +89,27 @@ namespace ConsoleApplication1
 ## break - continue
 
 *  break sale totalmente del bucle
+```csharp
+// Este fragmento imprime 1 2
+for (int i = 1; i <= 5; i++)
+{
+    if (i == 3)
+        break;
+
+    Console.Write(i + " ");
+}
+```
 *  continue salta a la siguiente iteración
+```csharp
+// Este fragmento imprime 1 2 4 5
+for (int i = 1; i <= 5; i++)
+{
+    if (i == 3)
+        continue;
+
+    Console.Write(i + " ");
+}
+```
 
 ## Ejercicios con for
 *  Ejercicio 9.1: Usando for escribe código que imprima este patrón de asteriscos:
