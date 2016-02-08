@@ -1,6 +1,7 @@
 # If - else
 
 ## if
+Permite que una parte del código sólo se ejecute cuando se cumpla cierta condición
 ```csharp
 // sentencia if-then sencilla
 if (condicion)
