@@ -1,5 +1,5 @@
 # Switch
-```
+```csharp
 int number = 1;
 switch(number)
 {
@@ -12,7 +12,7 @@ switch(number)
 }
 ```
 
-```
+```csharp
 Console.WriteLine("Te mola C# ? (si/no/puede)");
 string input = Console.ReadLine();
 switch(input.ToLower())
@@ -28,7 +28,7 @@ switch(input.ToLower())
 ```
 
 
-```
+```csharp
 Console.WriteLine("Te mola C# ? (si/no/puede)");
 string input = Console.ReadLine();
 switch(input.ToLower())
