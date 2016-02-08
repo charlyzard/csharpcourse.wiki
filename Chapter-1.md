@@ -63,6 +63,16 @@ Console.ReadLine();
 ```
 Lee una línea de la entrada estándar. En este ejemplo sirve para pausar el programa hasta que se pulse Intro
 
+## Bloques de sentencias
+Es un bloque de sentencias simples, delimitadas por { }
+```
+        // Esto es un bloque de sentencias que contiene dos sentencias simples
+        {
+            Console.WriteLine("Hola mundo!");
+            Console.ReadLine();
+        }
+```
+
 ## Comentarios
 
 Los comentarios nos ayudan a entender mejor el código. No hacen nada de por sí, pero son muy recomendables ya que a veces cuesta ver que hace una parte concreta de código, especialmente si ha sido programado por otra persona o incluso por nosotros mismos en el pasado.
