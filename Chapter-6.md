@@ -78,11 +78,11 @@ El valor de a es 10.
 
 *  Ejercicio 6.7: Escribe un programa que pregunte al usuario un dígito e imprima con ese número un dibujo como este:
 ```
-333
-3 3
-3 3
-3 3
-333 
+33333
+3   3
+3   3
+3   3
+33333
 ```
 
 ***
