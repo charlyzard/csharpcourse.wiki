@@ -4,7 +4,7 @@ Una interfaz es un contrato. Las clases que implementan una interface están obl
 
 La diferencia principal es que una clase puede implementar muchas interfaces, pero sólo puede heredar de una clase.
 
-```
+```csharp
 namespace Interfaces
 {
     class Program
