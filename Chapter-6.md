@@ -159,6 +159,14 @@ Tienen menos prioridad que los de la sección anterior y más que los de la sigu
 *  x As y – conversión de tipos. Devuelve x convertido en el tipo que se indica en y, pero devuelve null dónde (y)x devolvería una excepción.
 
 
+## Operadores de igualdad
+
+Tienen menos prioridad que los de la sección anterior y más que los de la siguiente
+
+*  x == y – igualdad. Por defecto, para tipos de referencia distintos a string string, devuelve si las referencias son iguales (test de identidad). Sin embargo, los tipos pueden sobrecargar ==, así que si quieres hacer un test de identidad, es mejor usar el método ReferenceEquals del objeto.
+
+*  x != y – distintos. Ver la explicación de ==. Si un tipo sobrecarga el operador ==, entonces está obligado a sobrecargar también !=.
+
 ## Operador condicional
 ```
 condicion ? primera_expresion : segunda_expresion;
