@@ -26,14 +26,14 @@ namespace ConsoleApplication1
 
 ### Palabras clave: using
 **using** es una palabra clave que importa un espacio de nombres. Las palabras clave son propias de cada lenguaje y no pueden usarse para nombrar a nuestras creaciones.
-```
+```csharp
 using System;
 using System.Collections.Generic;
 using System.Text;
 ```
 ### Espacios de nombres
 Un espacio de nombres es una colección de clases. Nos permiten usar funcionalidad creada por otras personas.
-```
+```csharp
 namespace ConsoleApplication1
 ```
 suelen tener esta forma:
@@ -49,13 +49,13 @@ Microsoft.Media.Design
 
 ### Todo son clases
 Todo nuestro código debe pertenecer a una clase. En este caso el entorno nos ha creado automáticamente una clase que se llama Program
-```
+```csharp
 class Program
 ```
 Las clases se verán en el [Capítulo 12: Clases](Chapter 12) y sucesivos.
 
 ### El código en sí
-```
+```csharp
 static void Main(string[] args)
 ```
 * static indica que no hace falta instanciar la clase para usar el método. Lo veremos en el [Capítulo 16: Miembros estáticos](Chapter 16)
@@ -65,20 +65,20 @@ static void Main(string[] args)
 
 ## Sentencias
 Un programa en C# está formado por 'sentencias' que se ejecutan una tras otra. Las sentencias terminan con el signo ;
-```
+```csharp
 Console.WriteLine("Hola mundo!");
 ```
 La sentencia anterior imprime cadenas de texto por la salida estándar. Esta sentencia llama al método WriteLine de la clase estática Console, pasándole una cadena de texto como parámetro.
 
 ***
-```
+```csharp
 Console.ReadLine();
 ```
 Lee una línea de la entrada estándar. En este ejemplo sirve para pausar el programa hasta que se pulse Intro
 
 ## Bloque de sentencias
 Es un bloque de sentencias simples, delimitadas por { }
-```
+```csharp
 // Esto es un bloque de sentencias que contiene dos sentencias simples y otro bloque de sentencias interno
 {
     Console.WriteLine("Hola mundo!");
@@ -96,10 +96,10 @@ Es un bloque de sentencias simples, delimitadas por { }
 
 Los comentarios nos ayudan a entender mejor el código. No hacen nada de por sí, pero son muy recomendables ya que a veces cuesta ver que hace una parte concreta de código, especialmente si ha sido programado por otra persona o incluso por nosotros mismos en el pasado.
 
-```
+```csharp
 // bla, bla, bla
 ```
-```
+```csharp
 /* bla, bla, bla
 bla, bla, bla
 bla, bla, bla
