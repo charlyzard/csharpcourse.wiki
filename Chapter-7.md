@@ -1,7 +1,7 @@
 # If - else
 
 ## if
-```
+```csharp
 // sentencia if-then sencilla
 if (condicion)
 {
@@ -11,7 +11,7 @@ if (condicion)
 
 ## if - else
 
-```
+```csharp
 // if-then-else sentencia
 if (condicion)
 {
@@ -26,7 +26,7 @@ else
 
 ***
 
-```
+```csharp
 using System;
 
 namespace ConsoleApplication1
@@ -58,7 +58,7 @@ explicar bloques y ámbitos
 
 En la wikipedia: [Instrucciones de control](https://es.wikipedia.org/wiki/C_Sharp#Instrucciones_de_control)
 
-```
+```csharp
 if((number <= 10) && (number >= 0))
     Console.WriteLine("Todo es fabuloso!");
 else
