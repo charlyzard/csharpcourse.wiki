@@ -99,7 +99,7 @@ El compilador de C# convierte el código fuente que especificamos en nuestros fi
 Hay dos tipos de ensamblados:
 
 1. Aplicación - Contiene un método Main y es ejecutable. En Windows tendrá la extensión .exe
-2. Librería (biblioteca) - Es similar a una aplicación pero sin método de entrada Main. Sirve para crear paquetes de código que puedan ser reutilizados en nuestra aplicación o en otras. En Windows tendrá la extensión .dll
+2. Librería (biblioteca) - Es similar a una aplicación pero sin método de entrada Main. Sirve para crear paquetes de código que puedan ser referenciados en nuestra aplicación o en otras. En Windows tendrá la extensión .dll
 
 ***
 [Siguiente - Capítulo 2: Tipos de datos](Chapter 2)
