@@ -1,7 +1,7 @@
 # Excepciones
 
 Una excepción es un error que se produce durante la ejecución de un programa.
-```
+```csharp
 
 int[] numeros = new int[2];
 
@@ -16,7 +16,7 @@ Console.ReadLine();
 ```
 ## try-catch
 Se pueden atrapar de esta forma:
-```
+```csharp
 try
 {
     int[] numeros = new int[2];
@@ -35,14 +35,14 @@ catch
 Console.ReadLine();
 ```
 Para ver qué tipo de excepción es:
-```
+```csharp
 catch(Exception ex)
 {
     Console.WriteLine("Se ha producido un error: " + ex.Message);
 }
 ```
 Si queremos filtrar por tipo de excepción:
-```
+```csharp
 catch(IndexOutOfRangeException ex)
 {
     Console.WriteLine("Un índice está fuera de rango!");
@@ -53,7 +53,7 @@ catch(Exception ex)
 }
 ```
 ## finally
-```
+```csharp
 try
 {
     int[] numeros = new int[2];
