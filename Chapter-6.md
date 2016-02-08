@@ -43,6 +43,9 @@ int f = i--;
 // Tras estas sentencias f = 10, i = 9
 ```
 *  new – instanciar un tipo.
+```
+Animal xarro = new Animal();
+```
 
 *  typeof – devuelve un objeto System.Type que representa al operando.
 
@@ -55,7 +58,10 @@ int f = i--;
 *  delegate – declara y devuelve una instancia de delegado.
 
 *  sizeof – devuelve el tamaño en bytes del tipo del operando.
-
+```
+int tamanyoDeUnInt = sizeof(int);
+// Valdrá 4, ya que un int ocupa 4 bytes
+```
 *  -> – dereferencia de puntero combinada con acceso a miembro.
 
 
