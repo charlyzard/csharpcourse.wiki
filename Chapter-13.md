@@ -1,6 +1,6 @@
 # Propiedades
 Permiten controlar el acceso a las variables de la clase. Permiten a la clase mostrar una forma pública de obtener y cambiar valores, a la vez que esconden la implementación y la comprobación de errores.
-```
+```csharp
 private string color;
 
 public string Color
@@ -12,7 +12,7 @@ public string Color
 
 ***
 
-```
+```csharp
 public string Color
 {
     get;
@@ -22,7 +22,7 @@ public string Color
 
 ***
 
-```
+```csharp
 public string Color
 {
     get 
