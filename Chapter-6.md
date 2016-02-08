@@ -31,9 +31,17 @@ nombres[0] = "Chiquito de la Calzada";
 *  a?[x] – indexar condicional con null. Devuelve null si a es null.
 
 *  x++ – postincremento. Devuelve el valor de x y después incrementa el valor de x.
-
+```
+int i = 10;
+int f = i++;
+// Tras estas sentencias f = 10, i = 11
+```
 *  x-- – postdecremento. Devuelve el valor de x y después decrementa el valor de x.
-
+```
+int i = 10;
+int f = i--;
+// Tras estas sentencias f = 10, i = 9
+```
 *  new – instanciar un tipo.
 
 *  typeof – devuelve un objeto System.Type que representa al operando.
