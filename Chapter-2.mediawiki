@@ -166,6 +166,7 @@ static void Main()
 Los tipos-referencia incluyen string, class, array, delegate, e interface. Cuando se asigna una variable referencia a otra, se copia la referencia al objeto pero no el objeto en sí.
 
 ```
+// Este ejemplo es idéntico al anterior, el único cambio es que definimos Punto como class, en vez de como struct
 public class Punto { public int X, Y; }
 
 static void Main()
