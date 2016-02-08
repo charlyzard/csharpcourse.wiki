@@ -108,5 +108,10 @@ csc HolaMundo.cs
 ```
 este comando compilaría nuestro fichero HolaMundo.cs en un ejecutable llamado HolaMundo.exe
 
+Si quisieramos crear una librería (dll) en vez de un ejecutable:
+```
+csc /target:library HolaMundo.cs
+```
+
 ***
 [Siguiente - Capítulo 2: Tipos de datos](Chapter 2)
