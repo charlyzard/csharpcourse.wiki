@@ -144,6 +144,21 @@ Veremos cómo crear nuestros propios tipos de datos en los capítulos sobre enum
 
 Los tipos-valor son la mayoría de los tipos incorporados en el lenguaje (todos los tipos numéricos, char y bool), también los struct y los enum.
 
+```
+public struct Punto { public int X, Y; }
+
+static void Main()
+{
+    Punto p1 = new Punto();
+    p1.X = 7;
+    Punto p2 = p1; // Al asignar se hace una copia completa
+    Console.WriteLine (p1.X); // 7
+    Console.WriteLine (p2.X); // 7
+    p1.X = 9; // El cambio en p1.X no afecta a p2.X
+    Console.WriteLine (p1.X); // 9
+    Console.WriteLine (p2.X); // 7
+}
+```
 == Tipos-referencia ==
 
 Los tipos-referencia incluyen string, class, array, delegate, e interface. 
