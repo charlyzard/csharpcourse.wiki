@@ -52,6 +52,8 @@ Todo nuestro código debe pertenecer a una clase. En este caso el entorno nos ha
 ```
 class Program
 ```
+Las clases se verán en el [Capítulo 12: Clases](Chapter 12) y sucesivos.
+
 ### El código en sí
 ```
 static void Main(string[] args)
