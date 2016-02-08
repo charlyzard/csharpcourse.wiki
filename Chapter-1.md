@@ -48,6 +48,7 @@ Microsoft.Media.Design
 ```
 
 ### Todo son clases
+Todo nuestro código debe pertenecer a una clase. En este caso el entorno nos ha creado automáticamente una clase que se llama Program
 ```
 class Program
 ```
