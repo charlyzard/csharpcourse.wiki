@@ -69,3 +69,7 @@ Ejemplo de uso:
          elemento2 = temp;
       }
 ```
+
+
+***
+[Siguiente - Capítulo 24: Delegados](Chapter 24)
