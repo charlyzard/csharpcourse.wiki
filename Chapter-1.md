@@ -101,5 +101,12 @@ Hay dos tipos de ensamblados:
 1. Aplicación - Contiene un método Main y es ejecutable. En Windows tendrá la extensión .exe
 2. Librería (biblioteca) - Es similar a una aplicación pero sin método de entrada Main. Sirve para crear paquetes de código que puedan ser referenciados en nuestra aplicación o en otras. En Windows tendrá la extensión .dll
 
+### Compilar desde la línea de comandos
+Tras instalar el entorno de desarrollo tendremos disponible el programa csc.exe (C Sharp Compiler). Este programa nos permite compilar nuestros archivos .cs de esta forma:
+```
+csc HolaMundo.cs
+```
+este comando compilaría nuestro fichero HolaMundo.cs en un ejecutable llamado HolaMundo.exe
+
 ***
 [Siguiente - Capítulo 2: Tipos de datos](Chapter 2)
