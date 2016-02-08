@@ -63,6 +63,7 @@ namespace ConsoleApplication1
 }
 ```
 ## foreach
+La instrucción foreach repite un grupo de instrucciones para cada elemento de un array o colección de objetos que implementa la interfaz IEnumerable
 ```csharp
         int[] fiboarray = new int[] { 0, 1, 1, 2, 3, 5, 8, 13 };
         foreach (int elemento in fiboarray)
