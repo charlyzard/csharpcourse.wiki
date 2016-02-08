@@ -135,3 +135,7 @@ Para los tipos de datos lógicos no existen conversiones automáticas de tipo en
 == Cadenas de carácteres ==
 
 Ver en la wikipedia: (https://es.wikipedia.org/wiki/C_Sharp#Cadenas_de_caracteres)
+
+== Tipos de datos personalizados ==
+
+Veremos cómo crear nuestros propios tipos de datos en los capítulos sobre enumeraciones, clases y estructuras.
