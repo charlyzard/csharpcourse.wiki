@@ -18,14 +18,14 @@ Se declaran de esta forma:
 ```
 
 Ejemplos:
-```
+```csharp
 int puntosdevida = 80;
 float gravedad = 9.8f;
 public bool haceCalor = false;
 private string nombreDelPersonaje = "Shepard";
 ```
 
-```
+```csharp
 using System;
 
 namespace ConsoleApplication1
@@ -50,7 +50,7 @@ namespace ConsoleApplication1
 }
 ```
 
-```
+```csharp
 int numero1, numero2;
 
 Console.WriteLine("Por favor, introduzca un número:");
@@ -66,7 +66,7 @@ Console.ReadLine();
 
 ## Imprimir con formato
 
-```
+```csharp
 // Imprimir : "n n n n" usando {0}
 char letra = 'n'
 Console.WriteLine("{0} {0} {0} {0}", letra);
