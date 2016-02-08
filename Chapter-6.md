@@ -167,6 +167,31 @@ Tienen menos prioridad que los de la sección anterior y más que los de la sigu
 
 *  x != y – distintos. Ver la explicación de ==. Si un tipo sobrecarga el operador ==, entonces está obligado a sobrecargar también !=.
 
+## Operador AND lógico
+
+Tienen menos prioridad que los de la sección anterior y más que los de la siguiente
+
+*  x & y – AND lógico a nivel de bits. Suele usarse con tipos enteros y enums.
+
+
+
+## Operador XOR lógico
+
+Tienen menos prioridad que los de la sección anterior y más que los de la siguiente
+
+*  x ^ y – XOR lógico a nivel de bits. Suele usarse con tipos enteros y enums.
+
+
+
+
+## Operador OR lógico
+
+Tienen menos prioridad que los de la sección anterior y más que los de la siguiente
+
+*  x | y – OR lógico a nivel de bits. Suele usarse con tipos enteros y enums.
+
+
+
 ## Operador condicional
 ```
 condicion ? primera_expresion : segunda_expresion;
