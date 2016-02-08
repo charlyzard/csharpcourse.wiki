@@ -144,6 +144,8 @@ Veremos cómo crear nuestros propios tipos de datos en los capítulos sobre enum
 
 Los tipos-valor son la mayoría de los tipos incorporados en el lenguaje (todos los tipos numéricos, char y bool), también los struct y los enum.
 
+La asignación de una variable de tipo de valor a otra copia el valor completo del objeto. Esto es diferente de la asignación de variables de tipo de referencia, que copia una referencia en el objeto pero no el propio objeto.
+
 ```
 public struct Punto { public int X, Y; }
 
