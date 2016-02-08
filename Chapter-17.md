@@ -1,5 +1,5 @@
 # Herencia
-La herencia permite crear nuevas clases que reutilizan, extienden y modifican los comportamientos definidos en otras clases
+La herencia permite crear nuevas clases que reutilizan, extienden y modifican los comportamientos definidos en otras clases. Una clase sólo puede heredar de una única clase, pero puede tener multiples herederos
 * clase base
 * clase derivada
 ```
