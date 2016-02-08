@@ -63,13 +63,19 @@ Console.ReadLine();
 ```
 Lee una línea de la entrada estándar. En este ejemplo sirve para pausar el programa hasta que se pulse Intro
 
-## Bloques de sentencias
+## Bloque de sentencias
 Es un bloque de sentencias simples, delimitadas por { }
 ```
-        // Esto es un bloque de sentencias que contiene dos sentencias simples
+        // Esto es un bloque de sentencias que contiene dos sentencias simples y otro bloque de sentencias interno
         {
             Console.WriteLine("Hola mundo!");
             Console.ReadLine();
+
+            // Esto es un bloque de sentencias anidado dentro de otro
+            {
+                Console.WriteLine("Hola mundo desde el bloque interno!");
+                Console.ReadLine();
+            }
         }
 ```
 
