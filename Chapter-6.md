@@ -76,5 +76,14 @@ El valor de a es 10.
 ```
 *  Ejercicio 6.6: Escribe un programa que pregunte al usuario cuatro números y luego imprima la media (la suma de los 4 números dividida por 4)
 
+*  Ejercicio 6.7: Escribe un programa que pregunte al usuario un dígito e imprima con ese número un dibujo como este:
+```
+333
+3 3
+3 3
+3 3
+333 
+```
+
 ***
 [Siguiente - Capítulo 7: If-else](Chapter 7)
