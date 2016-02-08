@@ -51,11 +51,11 @@ static void Main(string[] args)
 * args contendrá los parámetros que se hayan pasado al programa
 
 ***
-
+Un programa en C# está formado por 'sentencias' que se ejecutan una tras otra. Las sentencias terminan con el signo ;
 ```
 Console.WriteLine("Hola mundo!");
 ```
-Imprime cadenas de texto por la salida estándar 
+La sentencia anterior imprime cadenas de texto por la salida estándar. Esta sentencia llama al método WriteLine de la clase estática Console, pasándole una cadena de texto como parámetro.
 
 ***
 ```
