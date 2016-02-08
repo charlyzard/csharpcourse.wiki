@@ -84,7 +84,7 @@ El valor de a es 10.
 3   3
 33333
 ```
-*  Ejercicio 6.8: Escribe un programa que le pregunte al usuario 3 letras, las almacene en variables 'char' y luego las imprima por la pantalla en orden inverso a como se introdujeron
+*  Ejercicio 6.8: Escribe un programa que le pregunte al usuario 3 letras, las almacene en variables 'char' y luego las imprima por la pantalla en orden inverso a como se introdujeron. Para convertir a 'char' el string que devuelve ReadLine, podemos usar el método 'char.Parse' (igual que usábamos int.Parse en otros ejemplos) o el método 'Convert.ToChar' (también hay un método 'Convert.ToInt32').
 
 ***
 [Siguiente - Capítulo 7: If-else](Chapter 7)
