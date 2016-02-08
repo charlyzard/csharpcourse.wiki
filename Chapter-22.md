@@ -49,3 +49,7 @@ namespace ConsoleApplication1
 *  Pueden implementar interfaces
 *  Pueden tener contructores con parámetros (pero todos ls miembros de la estructura deberán ser asignados antes de salir del constructor)
 *  Suelen usarse para tipos con pocos miembros y del que vayan a crearse muchas instancias
+
+
+***
+[Siguiente - Capítulo 23: Genéricos](Chapter 23)
