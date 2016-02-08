@@ -16,7 +16,13 @@ System.Console.WriteLine("Hola");
 ```
 
 *  x?.y – acceso a miembro condicional con null. Devuelve null si x es null.
-
+```csharp
+int? count = clientes?[0]?.Pedidos?.Cantidad();
+// es equivalente a:
+int? cantidad = null;
+if (clientes != null && clientes?[0] != null && clientes?[0]?.Pedidos != null)
+    cantidad = clientes?[0]?.Pedidos?.Cantidad();
+```
 *  f(x) – llamada a función.
 ```csharp
 // Usamos los ( ) para llamar al método WriteLine y pasarle los parámetros
