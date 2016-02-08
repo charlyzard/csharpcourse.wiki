@@ -12,7 +12,7 @@ public static class Rectangulo
 ```
 Habría que llamarla directamente sobre la clase:
 ```csharp
-Console.WriteLine("The area is: " + Rectangulo.CalculaArea(5, 4));
+Console.WriteLine("El área es: " + Rectangulo.CalculaArea(5, 4));
 ```
 ## Mezclar miembros estáticos y no estáticos
 Es posible mezclar los dos tipos de miembros
@@ -29,7 +29,7 @@ public class Rectangulo
 
     public void ImprimeArea()
     {
-        Console.WriteLine("Área : " + Rectangle.CalculateArea(this.ancho, this.alto));
+        Console.WriteLine("Área : " + Rectangulo.CalculaArea(this.ancho, this.alto));
     }
 
     public static int CalculaArea(int ancho, int alto)
