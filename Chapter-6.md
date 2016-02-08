@@ -55,7 +55,9 @@ Animal xarro = new Animal();
 ```
 
 *  typeof – devuelve un objeto System.Type que representa al operando.
-
+```csharp
+System.Type tipo = typeof(int);
+```
 *  checked – habilita la comprobación de overflow para operaciones con enteros.
 
 *  unchecked – deshabilita la comprobación de overflow para operaciones con enteros. Es la configuración por defecto del compilador
