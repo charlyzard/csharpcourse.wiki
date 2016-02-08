@@ -30,25 +30,25 @@ nombres[0] = "Chiquito de la Calzada";
 ```
 *  a?[x] – indexar condicional con null. Devuelve null si a es null.
 
-x++ – postincremento. Devuelve el valor de x y después incrementa el valor de x.
+*  x++ – postincremento. Devuelve el valor de x y después incrementa el valor de x.
 
-x-- – postdecremento. Devuelve el valor de x y después decrementa el valor de x.
+*  x-- – postdecremento. Devuelve el valor de x y después decrementa el valor de x.
 
-new – instanciar un tipo.
+*  new – instanciar un tipo.
 
-typeof – devuelve un objeto System.Type que representa al operando.
+*  typeof – devuelve un objeto System.Type que representa al operando.
 
-checked – habilita la comprobación de overflow para operaciones con enteros.
+*  checked – habilita la comprobación de overflow para operaciones con enteros.
 
-unchecked – deshabilita la comprobación de overflow para operaciones con enteros. Es la configuración por defecto del compilador
+*  unchecked – deshabilita la comprobación de overflow para operaciones con enteros. Es la configuración por defecto del compilador
 
-default(T) – devuelve el valor por defecto de T, null para tipos por referencia, cero para tipos numéricos, y miembros llenos de cero/null en los miembros de las estructuras.
+*  default(T) – devuelve el valor por defecto de T, null para tipos por referencia, cero para tipos numéricos, y miembros llenos de cero/null en los miembros de las estructuras.
 
-delegate – declara y devuelve una instancia de delegado.
+*  delegate – declara y devuelve una instancia de delegado.
 
-sizeof – devuelve el tamaño en bytes del tipo del operando.
+*  sizeof – devuelve el tamaño en bytes del tipo del operando.
 
--> – dereferencia de puntero combinada con acceso a miembro.
+*  -> – dereferencia de puntero combinada con acceso a miembro.
 
 
 ## Operador condicional
