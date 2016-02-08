@@ -8,24 +8,24 @@ En la wikipedia [Métodos](https://es.wikipedia.org/wiki/C_Sharp#M.C3.A9todos)
 	<código de la función>
 }
 ```
-```
+```csharp
 public void HazAlgo()
 {
     Console.WriteLine("Estamos trabajando en ello...");
 }
 ```
-```
+```csharp
 public int SumaDosNumeros(int numero1, int numero2)
 {
     int resultado = numero1 + numero2;
     return resultado;
 }
 ```
-```
+```csharp
 int resultado = SumaDosNumeros(10, 5);
 Console.WriteLine(resultado);
 ```
-```
+```csharp
 public int SumaDosNumeros(int numero1, int numero2)
 {
     int resultado = numero1 + numero2;
@@ -38,7 +38,7 @@ public int SumaDosNumeros(int numero1, int numero2)
 ```
 ## Parámetros especiales
 ### ref
-```
+```csharp
 static void Main(string[] args)
 {
     int numero = 20;
@@ -52,7 +52,7 @@ static void SumaCinco(int numero)
     numero = numero + 5;
 }
 ```
-```
+```csharp
 static void Main(string[] args)
 {
     int numero = 20;
@@ -68,7 +68,7 @@ static void SumaCinco(ref int numero)
 ```
 ### out
 out permite que el parámetro no esté inicializado antes de pasarlo a la función. También nos obliga a asignarle algún valor antes de dejar la función.
-```
+```csharp
 static void Main(string[] args)
 {
     int numero = 20;
@@ -83,13 +83,13 @@ static void SumaCinco(out int numero)
 }
 ```
 ### params
-```
+```csharp
 static void SaludaPersonas(string[] nombres) { }
 // Se llamaría así:
 SaludaPersonas(new string[] { "Paco", "Pepe", "Toni" });
 ```
 permite pasar cero parámetros
-```
+```csharp
 static void Main(string[] args)
 {
     SaludaPersonas(0);
@@ -104,8 +104,9 @@ static void SaludaPersonas(int unParametroQueNoUso, params string[] nombres)
 }
 ```
 ## Sobrecargar funciones
-```
+
 Funciones con el mismo nombre pero con parámetros diferentes
+```csharp
 class Matemagicas
 {
     public static int Suma(int numero1, int numero2)
@@ -127,7 +128,7 @@ class Matemagicas
 ## Recursividad
 
 Los métodos pueden llamarse a sí mismos. Si dentro de un método existe la llamada a sí mismo decimos que el método es recursivo.
-```
+```csharp
         int Factorial(int fact)
         {
             if (fact > 0)
@@ -142,7 +143,7 @@ Los métodos pueden llamarse a sí mismos. Si dentro de un método existe la lla
 
 ## Ejercicios
 *  Ejercicio 10.1. Crea un programa con la siguiente estructura y crea las funciones que faltan:
-```
+```csharp
 public static void Main()
 {
     DecirHola("Pedro");
@@ -151,7 +152,7 @@ public static void Main()
 ```
 
 *  Ejercicio 10.2. Crea un programa con la siguiente estructura y crea la función que cuenta espacios en blanco:
-```
+```csharp
 public static void Main()
 {
     Console.WriteLine("La frase \"Hola, ¿cómo estás?\" contiene {0} espacios en blanco", CuentaEspacios("Hola, ¿cómo estás?") );
