@@ -69,9 +69,17 @@ int tamanyoDeUnInt = sizeof(int);
 Tienen menos prioridad que la sección anterior y más que la siguiente.
 
 *  +x – devuelve el valor de x.
+```
+int x = 10;
+int y = +x;
+// y valdrá 10 (lo mismo que x)
+```
 
 *  -x – negación numérica.
-
+int x = 10;
+int y = -x;
+// y valdrá -10
+```
 *  !x – negación lógica.
 
 *  ~x – complemento de bit.
