@@ -163,4 +163,20 @@ static void Main()
 ```
 == Tipos-referencia ==
 
-Los tipos-referencia incluyen string, class, array, delegate, e interface. 
+Los tipos-referencia incluyen string, class, array, delegate, e interface. Cuando se asigna una variable referencia a otra, se copia la referencia al objeto pero no el objeto en sí.
+
+```
+public class Punto { public int X, Y; }
+
+static void Main()
+{
+    Punto p1 = new Punto();
+    p1.X = 7;
+    Punto p2 = p1; // Al asignar sólo se copia la referencia. Tanto p1 como p2 apuntan al mismo contenido
+    Console.WriteLine (p1.X); // 7
+    Console.WriteLine (p2.X); // 7
+    p1.X = 9; // El cambio en p1.X SÍ que afecta a p2.X, ya que p1 y p2 son referencias
+    Console.WriteLine (p1.X); // 9
+    Console.WriteLine (p2.X); // 9
+}
+```
