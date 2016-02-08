@@ -192,7 +192,40 @@ Tienen menos prioridad que los de la sección anterior y más que los de la sigu
 
 
 
+## Operador AND condicional
+
+Tienen menos prioridad que los de la sección anterior y más que los de la siguiente
+
+*  x && y – AND lógico. Si el primer operando es false, C# no evaluará el segundo operando.
+
+
+
+
+
+## Conditional OR Operator
+
+Tienen menos prioridad que los de la sección anterior y más que los de la siguiente
+
+*  x || y – OR lógico. Si el primer operando es true, C# no evaluará el segundo operando.
+
+
+
+## Operador de fusión con null
+
+Tienen menos prioridad que los de la sección anterior y más que los de la siguiente
+
+*  x ?? y – devuelve x si es distinto de null; si x es null, entonces devuelve y.
+
+
+
+
 ## Operador condicional
+
+Tienen menos prioridad que los de la sección anterior y más que los de la siguiente
+
+*  t ? x : y – si la condición t es true, entonces evalúa y devuelve x; si t es false, evalúa y devuelve y.
+
+
 ```
 condicion ? primera_expresion : segunda_expresion;
 ```
