@@ -1,5 +1,6 @@
 # If - else
 
+## if
 ```
 // sentencia if-then sencilla
 if (condicion)
@@ -8,7 +9,7 @@ if (condicion)
 }
 ```
 
-***
+## if - else
 
 ```
 // if-then-else sentencia
