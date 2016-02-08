@@ -75,5 +75,6 @@ El valor de a es 10.
 5 x 10 = 50 
 ```
 *  Ejercicio 6.6: Escribe un programa que pregunte al usuario cuatro números y luego imprima la media (la suma de los 4 números dividida por 4)
+
 ***
 [Siguiente - Capítulo 7: If-else](Chapter 7)
