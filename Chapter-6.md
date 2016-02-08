@@ -84,6 +84,7 @@ El valor de a es 10.
 3   3
 33333
 ```
+*  Ejercicio 6.8: Escribe un programa que le pregunte al usuario 3 letras, las almacene en variables 'char' y luego las imprima por la pantalla en orden inverso a como se introdujeron
 
 ***
 [Siguiente - Capítulo 7: If-else](Chapter 7)
