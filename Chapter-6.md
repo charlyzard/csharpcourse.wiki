@@ -118,13 +118,21 @@ a = (int)x; // Convertimos el double en int (perdiendo los decimales por el cami
 
 ## Operadores multiplicativos
 
-Tienen menos prioridad que los de la sección anterior y más que los de la siguiente
+Tienen menos prioridad que los de la sección anterior y más que los de la siguiente.
 
 *  x * y – multiplicación
 
 *  x / y – división. Si los operandos son enteros, el resultado se trunca hacia 0
 
 *  x % y – módulo. Es el resto de la división entera
+
+## Operatores aditivos
+
+Tienen menos prioridad que los de la sección anterior y más que los de la siguiente.
+
+*  x + y – suma
+
+*  x – y – resta
 
 ## Operador condicional
 ```
