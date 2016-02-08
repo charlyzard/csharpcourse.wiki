@@ -36,7 +36,16 @@ Un espacio de nombres es una colección de clases. Nos permiten usar funcionalid
 ```
 namespace ConsoleApplication1
 ```
+suelen tener esta forma:
+```
+<Empresa>.(<Producto>|<Tecnologia>)[.<Caracteristica>]
+Ejemplos:
+Fabrikam.Math
+Litware.Security
+Microsoft.Media
+Microsoft.Media.Design
 
+```
 
 ### Todo son clases
 ```
