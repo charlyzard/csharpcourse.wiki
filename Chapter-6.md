@@ -4,6 +4,41 @@
 
 [Operadores en detalle y precedencia](https://msdn.microsoft.com/en-us/library/6a71f45d%28v=vs.140%29.aspx)
 
+## Operadores Primarios
+
+Son los operadores con la prioridad más alta.
+
+x.y – acceso a miembro.
+
+x?.y – acceso a miembro condicional con null. Devuelve null si x es null.
+
+f(x) – llamada a función.
+
+a[x] – indexar objeto agregado.
+
+a?[x] – indexar condicional con null. Devuelve null si a es null.
+
+x++ – postincremento. Devuelve el valor de x y después incrementa el valor de x.
+
+x-- – postdecremento. Devuelve el valor de x y después decrementa el valor de x.
+
+new – instanciar un tipo.
+
+typeof – devuelve un objeto System.Type que representa al operando.
+
+checked – habilita la comprobación de overflow para operaciones con enteros.
+
+unchecked – deshabilita la comprobación de overflow para operaciones con enteros. Es la configuración por defecto del compilador
+
+default(T) – devuelve el valor por defecto de T, null para tipos por referencia, cero para tipos numéricos, y miembros llenos de cero/null en los miembros de las estructuras.
+
+delegate – declara y devuelve una instancia de delegado.
+
+sizeof – devuelve el tamaño en bytes del tipo del operando.
+
+-> – dereferencia de puntero combinada con acceso a miembro.
+
+
 ## Operador condicional
 ```
 condicion ? primera_expresion : segunda_expresion;
