@@ -134,6 +134,16 @@ Tienen menos prioridad que los de la sección anterior y más que los de la sigu
 
 *  x – y – resta
 
+## Operadores de desplazamiento
+
+Tienen menos prioridad que los de la sección anterior y más que los de la siguiente.
+
+*  x << y – desplaza los bits de x, y posiciones hacia la izquierda, rellenando con ceros la parte derecha.
+
+*  x >> y – desplaza los bits de x, y posiciones hacia la derecha. Si x es int o long, los bits de la izquierda se rellenan con el bit de signo. Si x es uint o ulong, los bits de la izquierda se rellenan con ceros.
+
+
+
 ## Operador condicional
 ```
 condicion ? primera_expresion : segunda_expresion;
