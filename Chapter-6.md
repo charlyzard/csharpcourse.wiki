@@ -66,6 +66,13 @@ El valor de a es 10.
 15 + -4*6 / 11
 2 + 10 / 6 * 1 - 7 % 2 
 ```
-
+*  Ejercicio 6.5: Escribe un programa que pregunte un número al usuario e imprima la tabla de multiplicar de ese número:
+```
+5 x 1 = 5
+5 x 2 = 10
+5 x 3 = 15
+...
+5 x 10 = 50 
+```
 ***
 [Siguiente - Capítulo 7: If-else](Chapter 7)
