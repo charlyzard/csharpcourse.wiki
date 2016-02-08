@@ -76,11 +76,16 @@ int y = +x;
 ```
 
 *  -x – negación numérica.
+```
 int x = 10;
 int y = -x;
 // y valdrá -10
 ```
 *  !x – negación lógica.
+```
+bool y = !false;
+// y valdrá true
+```
 
 *  ~x – complemento de bit.
 
