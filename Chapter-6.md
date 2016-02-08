@@ -116,6 +116,16 @@ a = (int)x; // Convertimos el double en int (perdiendo los decimales por el cami
 
 *  *x – derreferencia.
 
+## Operadores multiplicativos
+
+Tienen menos prioridad que los de la sección anterior y más que los de la siguiente
+
+*  x * y – multiplicación
+
+*  x / y – división. Si los operandos son enteros, el resultado se trunca hacia 0
+
+*  x % y – módulo. Es el resto de la división entera
+
 ## Operador condicional
 ```
 condicion ? primera_expresion : segunda_expresion;
