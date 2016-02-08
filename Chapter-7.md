@@ -3,10 +3,13 @@
 ## if
 Permite que una parte del código sólo se ejecute cuando se cumpla cierta condición
 ```csharp
-// sentencia if-then sencilla
+if (condicion)
+    sentencia;    // esta sentencia sólo se ejecuta si condicion es true
+
+
 if (condicion)
 {
-    // esta parte se ejecuta si la concidion es cierta
+    // este bloque sólo se ejecuta si condicion es true
 }
 ```
 
