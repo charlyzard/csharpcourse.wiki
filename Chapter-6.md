@@ -73,7 +73,9 @@ int i2 = checked (2147483647 + ten);
 *  unchecked – deshabilita la comprobación de overflow para operaciones con enteros. Es la configuración por defecto del compilador
 
 *  default(T) – devuelve el valor por defecto de T, null para tipos por referencia, cero para tipos numéricos, y miembros llenos de cero/null en los miembros de las estructuras.
-
+```csharp
+int numero = default(int);  // numero valdrá 0
+```
 *  delegate – declara y devuelve una instancia de delegado.
 
 *  sizeof – devuelve el tamaño en bytes del tipo del operando.
