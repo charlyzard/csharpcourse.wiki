@@ -9,7 +9,7 @@
 Son los operadores con la prioridad más alta.
 
 *  x.y – acceso a miembro.
-```
+```csharp
 // Usamos el . para acceder a la clase Console del espacio de nombres System
 // Después usamos el . para acceder al método WriteLine de la clase Console
 System.Console.WriteLine("Hola");
@@ -18,13 +18,13 @@ System.Console.WriteLine("Hola");
 *  x?.y – acceso a miembro condicional con null. Devuelve null si x es null.
 
 *  f(x) – llamada a función.
-```
+```csharp
 // Usamos los ( ) para llamar al método WriteLine y pasarle los parámetros
 System.Console.WriteLine("Hola");
 ```
 
 *  a[x] – indexar objeto agregado.
-```
+```csharp
 string[] nombres = new string[2];
 // Usamos el [ ] para acceder al elemento en la posición 0 del array 'nombres'
 nombres[0] = "Chiquito de la Calzada";
@@ -32,19 +32,19 @@ nombres[0] = "Chiquito de la Calzada";
 *  a?[x] – indexar condicional con null. Devuelve null si a es null.
 
 *  x++ – postincremento. Devuelve el valor de x y después incrementa el valor de x.
-```
+```csharp
 int i = 10;
 int f = i++;
 // Tras estas sentencias f = 10, i = 11
 ```
 *  x-- – postdecremento. Devuelve el valor de x y después decrementa el valor de x.
-```
+```csharp
 int i = 10;
 int f = i--;
 // Tras estas sentencias f = 10, i = 9
 ```
 *  new – instanciar un tipo.
-```
+```csharp
 Animal xarro = new Animal();
 ```
 
@@ -59,7 +59,7 @@ Animal xarro = new Animal();
 *  delegate – declara y devuelve una instancia de delegado.
 
 *  sizeof – devuelve el tamaño en bytes del tipo del operando.
-```
+```csharp
 int tamanyoDeUnInt = sizeof(int);
 // Valdrá 4, ya que un int ocupa 4 bytes
 ```
@@ -70,20 +70,20 @@ int tamanyoDeUnInt = sizeof(int);
 Tienen menos prioridad que la sección anterior y más que la siguiente.
 
 *  +x – devuelve el valor de x.
-```
+```csharp
 int x = 10;
 int y = +x;
 // y valdrá 10 (lo mismo que x)
 ```
 
 *  -x – negación numérica.
-```
+```csharp
 int x = 10;
 int y = -x;
 // y valdrá -10
 ```
 *  !x – negación lógica.
-```
+```csharp
 bool y = !false;
 // y valdrá true
 ```
@@ -91,21 +91,21 @@ bool y = !false;
 *  ~x – complemento de bit. Invierte todos los bits de un número
 
 *  ++x – preincremento. Devuelve el valor de x después de incrementarlo
-```
+```csharp
 int x = 10;
 int y = ++x;
 // tanto y como x valdrán 11
 ```
 
 *  --x – predecremento. Devuelve el valor de x después de decrementarlo
-```
+```csharp
 int x = 10;
 int y = --x;
 // tanto y como x valdrán 9
 ```
 
 *  (T)x – conversión de tipos.
-```
+```csharp
 double x = 1234.7;
 int a;
 a = (int)x; // Convertimos el double en int (perdiendo los decimales por el camino)
@@ -230,13 +230,13 @@ Tienen menos prioridad que los de la sección anterior y más que los de la sigu
 condicion ? primera_expresion : segunda_expresion;
 ```
 Este código:
-```
+```csharp
 int numero = 345;
 bool esPar = ((numero % 2) == 0) ? true : false;
 ```
 
 es equivalente a:
-```
+```csharp
 int numero = 345;
 bool esPar;
 if ((numero % 2) == 0)
