@@ -58,8 +58,8 @@ Las clases se verán en el [Capítulo 12: Clases](Chapter 12) y sucesivos.
 ```
 static void Main(string[] args)
 ```
-* static indica que no hace falta instanciar la clase para usar el método
-* void indica que el método no devuelve ningún valor
+* static indica que no hace falta instanciar la clase para usar el método. Lo veremos en el [Capítulo 16: Miembros estáticos](Chapter 16)
+* void indica que el método no devuelve ningún valor. Lo veremos en el [Capítulo 10: Métodos](Chapter 10)
 * Main es el nombre del método. Es el punto de entrada a nuestra aplicación y el primer código que se ejecutará.
 * args contendrá los parámetros que se hayan pasado al programa
 
