@@ -2,7 +2,7 @@
 
 Se marcan con la palabra clave **abstract** al definirla. Suelen usarse para definir conceptos abstractos más que cosas concretas. Puede que ni llegues a usarlas nunca.
 
-```
+```csharp
 namespace ClasesAbstractas
 {
     class Program
@@ -30,17 +30,17 @@ namespace ClasesAbstractas
 }
 ```
 Las clases abstractas no se pueden instanciar. Código como este producirá un error:
-```
+```csharp
 AnimalDeCuatroPatas unAnimal = new AnimalDeCuatroPatas();
 ```
 
 ## Métodos abstractos
 Obligan a todas las subclases a implementarlos
-```
+```csharp
 public abstract string Describe();
 ```
 Su utilidad radica en que es posible llamar al método concreteo de cada subclase sin conocer su tipo concreto.
-```
+```csharp
 namespace ClasesAbstractas
 {
     class Program
