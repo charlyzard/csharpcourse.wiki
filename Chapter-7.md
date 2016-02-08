@@ -11,7 +11,7 @@ if (condicion)
 ```
 
 ## if - else
-
+Permite que se ejecute una parte u otra del código dependiendo de si cierta condición es verdadera o falsa
 ```csharp
 // if-then-else sentencia
 if (condicion)
