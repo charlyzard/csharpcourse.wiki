@@ -1,6 +1,6 @@
 # Constructores
 Son métodos especiales que permiten instanciar la clase. No tiene valor de retorno. Pueden ser sobrecargados.
-```
+```csharp
 public Coche()
 {
 
@@ -12,7 +12,7 @@ public Coche(string color)
 }
 ```
 ## Llamar a otros constructores
-```
+```csharp
 public Coche()
 {
     Console.WriteLine("Llamando al constructor sin parámetros!");
@@ -25,7 +25,7 @@ public Coche(string color) : this()
 }
 ```
 también se pueden pasar parámetros:
-```
+```csharp
 public Coche(string color) : this()
 {
     this.color = color;
@@ -40,7 +40,7 @@ public Coche(string param1, string param2) : this(param1)
 
 # Destructor
 Es llamado por el recolector de basura.
-```
+```csharp
 ~Coche() 
 {
     Console.WriteLine("Me derrito...");
