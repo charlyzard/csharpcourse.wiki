@@ -1,7 +1,7 @@
 # Bucles
 
 ## while
-```
+```csharp
 using System;
 
 namespace ConsoleApplication1
@@ -25,7 +25,7 @@ namespace ConsoleApplication1
 }
 ```
 ## do-while
-```
+```csharp
 do
 {
     Console.WriteLine(numero);
@@ -33,7 +33,7 @@ do
 } while(number < 5);
 ```
 ## for
-```
+```csharp
 for (inicializacion; condicion; iterador)
     cuerpo
 
@@ -43,7 +43,7 @@ for (inicializacion; condicion; iterador)
    3. Ejecuta el iterador
    4. Vuelve al paso 2 */
 ```
-```
+```csharp
 using System;
 
 namespace ConsoleApplication1
@@ -63,7 +63,7 @@ namespace ConsoleApplication1
 }
 ```
 ## foreach
-```
+```csharp
 using System;
 using System.Collections;
 
