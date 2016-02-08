@@ -142,6 +142,21 @@ Tienen menos prioridad que los de la sección anterior y más que los de la sigu
 
 *  x >> y – desplaza los bits de x, y posiciones hacia la derecha. Si x es int o long, los bits de la izquierda se rellenan con el bit de signo. Si x es uint o ulong, los bits de la izquierda se rellenan con ceros.
 
+## Operadores relacionales y de comprobación de tipos
+
+Tienen menos prioridad que los de la sección anterior y más que los de la siguiente
+
+*  x < y – menor que (true si x es menor que y).
+
+*  x > y – mayor que (true si x es mayor que y).
+
+*  x <= y – menor o igual que.
+
+*  x >= y – mayor o igual que.
+
+*  x Is y – compatibilidad de tipos. Devuelve true si x puede ser convertido en el tipo de la derecha.
+
+*  x As y – conversión de tipos. Devuelve x convertido en el tipo que se indica en y, pero devuelve null dónde (y)x devolvería una excepción.
 
 
 ## Operador condicional
