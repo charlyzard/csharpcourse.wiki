@@ -18,15 +18,16 @@ System.Console.WriteLine("Hola");
 *  x?.y – acceso a miembro condicional con null. Devuelve null si x es null.
 
 *  f(x) – llamada a función.
+```
 // Usamos los ( ) para llamar al método WriteLine y pasarle los parámetros
 System.Console.WriteLine("Hola");
+```
 
 *  a[x] – indexar objeto agregado.
 ```
 string[] nombres = new string[2];
 // Usamos el [ ] para acceder al elemento en la posición 0 del array 'nombres'
 nombres[0] = "Chiquito de la Calzada";
-
 ```
 *  a?[x] – indexar condicional con null. Devuelve null si a es null.
 
