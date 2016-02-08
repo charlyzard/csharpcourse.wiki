@@ -1,6 +1,6 @@
 # Estructuras
 Son una alternativa ligera a las clases. 
-```
+```csharp
 using System;
 
 namespace ConsoleApplication1
