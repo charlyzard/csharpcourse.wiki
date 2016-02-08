@@ -104,7 +104,11 @@ int y = --x;
 ```
 
 *  (T)x – conversión de tipos.
-
+```
+double x = 1234.7;
+int a;
+a = (int)x; // Convertimos el double en int (perdiendo los decimales por el camino)
+```
 *  Await – espera a una Task.
 
 *  &x – dirección de.
