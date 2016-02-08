@@ -17,7 +17,7 @@ public class Perro : Animal
 }
 ```
 
-Creamos una variable de tipo Perro y nos permite usar los métodos de la clase padre (Saludar)
+Creamos una variable de tipo Perro y nos permite usar los métodos y campos de la clase padre (Saludar) siguiendo los criterios de visibilidad
 ```
 Animal animal = new Animal();
 animal.Saludar();
