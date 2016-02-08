@@ -86,5 +86,10 @@ El valor de a es 10.
 ```
 *  Ejercicio 6.8: Escribe un programa que le pregunte al usuario 3 letras, las almacene en variables 'char' y luego las imprima por la pantalla en orden inverso a como se introdujeron. Para convertir a 'char' el string que devuelve ReadLine, podemos usar el método 'char.Parse' (igual que usábamos 'int.Parse' en otros ejemplos) o el método 'Convert.ToChar' (también hay un método 'Convert.ToInt32' que hace prácticamente lo mismo que 'int.Parse').
 
+*  Ejercicio 6.9: Escribe un programa que pregunte al usuario por la altura y la anchura de un rectángulo. Almacenar estos dos números en variables de tipo 'double'. Para convertir un string en double podemos usar 'double.Parse' o 'Convert.ToDouble'. Una vez con estos datos tendremos que imprimir por pantalla:
+1. El área del rectángulo (altura x anchura)
+2. El perímetro del rectángulo (la suma de los cuatro lados)
+3. La diagonal (es la raiz cuadrada de la suma de los catetos (anchura y altura) al cuadrado). La raíz cuadrada de un número x se puede calcular con el método 'Math.Sqrt(x)'
+
 ***
 [Siguiente - Capítulo 7: If-else](Chapter 7)
