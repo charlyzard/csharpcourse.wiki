@@ -35,15 +35,17 @@ decimal | System.Decimal | 128-bit (16-byte) | −7.9228162514264337593543950335
 
 Los caracteres en C# no tienen un tamaño de 8 bits como en muchos otros lenguajes de programación, sino que usan un tamaño de 16 bits. Este tipo de dato se llama <code>char</code> y utiliza la codificación Unicode. No existen conversiones automáticas de tipo entero a <code>char</code>.
 
-Tipo 	Equivalente BCL 	Tamaño 	Rango 	Significado
-char 	System.Char 	16-bit (2-byte) 	'\u0000' a '\uFFFF' 	Carácter unicode
+Tipo | Equivalente BCL | Tamaño | Rango | Significado
+--- | --- | --- | --- | ---
+char | System.Char | 16-bit (2-byte) | '\u0000' a '\uFFFF' | Carácter unicode
 
 ### Tipo de datos lógico
 
 Para los tipos de datos lógicos no existen conversiones automáticas de tipo entero a <code>bool</code>.
 
-Tipo 	Equivalente BCL 	Tamaño 	Rango 	Significado
-bool 	System.Boolean 	8-bit (1-byte) 	true o false 	Verdadero o falso 
+Tipo | Equivalente BCL | Tamaño | Rango | Significado
+--- | --- | --- | --- | ---
+bool | System.Boolean | 8-bit (1-byte) | true o false | Verdadero o falso 
 
 ### Cadenas de carácteres
 
