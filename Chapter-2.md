@@ -12,12 +12,12 @@ Tipo | Equivalente BCL | Tamaño | Rango | Significado
 --- | --- | --- | --- | ---
 byte | System.Byte | 8-bit (1-byte) | 0 a 255 | Entero sin signo
 sbyte | System.SByte | 8-bit (1-byte) | -128 a 127 | Entero con signo
-short 	System.Int16 	16-bit (2-byte) 	-32.768 a 32.767 	Entero corto con signo
-ushort 	System.UInt16 	16-bit (2-byte) 	0 a 65.535 	Entero corto sin signo
-int 	System.Int32 	32-bit (4-byte) 	-2.147.483.648 a 2.147.483.647 	Entero medio con signo
-uint 	System.UInt32 	32-bit (4-byte) 	0 a 4.294.967.295 	Entero medio sin signo
-long 	System.Int64 	64-bit (8-byte) 	-9.223.372.036.854.775.808 a 9.223.372.036.854.775.807 	Entero largo con signo
-ulong 	System.UInt64 	64-bit (8-byte) 	0 a 18.446.744.073.709.551.615 	Entero largo sin signo 
+short | System.Int16 | 16-bit (2-byte) | -32.768 a 32.767 | Entero corto con signo
+ushort | System.UInt16 | 16-bit (2-byte) | 0 a 65.535 | Entero corto sin signo
+int | System.Int32 | 32-bit (4-byte) | -2.147.483.648 a 2.147.483.647 | Entero medio con signo
+uint | System.UInt32 | 32-bit (4-byte) | 0 a 4.294.967.295 | Entero medio sin signo
+long | System.Int64 | 64-bit (8-byte) | -9.223.372.036.854.775.808 a 9.223.372.036.854.775.807 | Entero largo con signo
+ulong | System.UInt64 | 64-bit (8-byte) | 0 a 18.446.744.073.709.551.615 | Entero largo sin signo 
 
 
 
