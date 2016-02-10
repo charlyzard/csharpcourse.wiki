@@ -119,7 +119,7 @@ Console.WriteLine("Nombre: {0} {1} {2}", nombre, primerApellido, segundoApellido
 Console.WriteLine($"Nombre: {nombre} {primerApellido} {segundoApellido}");
 ```
 
-***
+### Ejemplos
 
 ```csharp
 using System;
@@ -145,6 +145,8 @@ namespace ConsoleApplication1
     }
 }
 ```
+
+***
 
 ```csharp
 int numero1, numero2;
