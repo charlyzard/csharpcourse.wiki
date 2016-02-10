@@ -8,7 +8,8 @@ Ver en la wikipedia: (https://es.wikipedia.org/wiki/C_Sharp#Tipos_de_datos)
 
 Tipos para definir números enteros:
 
-Tipo 	Equivalente BCL 	Tamaño 	Rango 	Significado
+Tipo | Equivalente BCL | Tamaño | Rango | Significado
+--- | --- | --- | --- | ---
 byte 	System.Byte 	8-bit (1-byte) 	0 a 255 	Entero sin signo
 sbyte 	System.SByte 	8-bit (1-byte) 	-128 a 127 	Entero con signo
 short 	System.Int16 	16-bit (2-byte) 	-32.768 a 32.767 	Entero corto con signo
