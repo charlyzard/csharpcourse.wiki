@@ -50,6 +50,6 @@ namespace ConsoleApplication1
 ```
 
 ## Ejercicios
-*  Ejercicio 12.1 - Crea una clase Jugador con los siguientes campos enteros: vida actual, vida maxima, puntos de experiencia y nivel
+*  Ejercicio 12.1 - Crea una clase Jugador (haciendo click derecho en el proyecto - Añadir - Nuevo elemento - Clase) con los siguientes campos enteros: vida actual, vida maxima, puntos de experiencia y nivel
 
 [Siguiente - Capítulo 13: Propiedades](Chapter 13)
