@@ -48,7 +48,7 @@ Console.WriteLine("Dime tu nombre: ");
 // Nos devuelve un string que podemos almacenar en una variable
 string nombre = Console.ReadLine();
 ```
-## Convertir a cadena de texto (string)
+## Convertir otros tipos a cadena de texto (string)
 En C# todos los objetos tienen un método llamado ToString(), que devuelve una representación en cadena de texto del valor del objeto
 ```csharp
 // Creamos una variable int llamada numero y le asignamos el valor numérico 100
@@ -74,6 +74,17 @@ Console.WriteLine("El número de la bestia es : " + numero);
 // Lo que el compilador está haciendo es esto:
 Console.WriteLine("El número de la bestia es : " + numero.ToString());
 ```
+## Convertir desde cadena de texto (string) a otros tipos
+A veces necesitamos hacer la operación contraria, convertir un texto en otro tipo de variable
+```csharp
+// Creamos una variable string llamada texto y le asignamos el valor "100" (es un texto, no un valor numérico)
+string texto = "100";
+
+// Esta línea nos da error, ya que numero es de tipo int y texto es un string
+// No podemos asignarlo directamente
+int numero = texto;
+```
+
 ***
 
 ```csharp
