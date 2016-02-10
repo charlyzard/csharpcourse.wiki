@@ -40,6 +40,13 @@ int municion;
 
 // y más tarde podemos asignarle un valor
 municion = 20;  
+
+// El método Console.WriteLine() imprime cadenas de texto por la salida estándar
+Console.WriteLine("Dime tu nombre: ");
+
+// El método Console.ReadLine() lee cadenas de texto de la entrada estándar
+// Nos devuelve un string que podemos almacenar en una variable
+string nombre = Console.ReadLine();
 ```
 
 ```csharp
