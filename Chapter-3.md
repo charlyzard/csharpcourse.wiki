@@ -66,8 +66,12 @@ string texto = numero.ToString();
 ***
 
 ```csharp
+// En ocasiones el compilador llama al método ToString() automáticamente para facilitarnos la vida
+// Por ejemplo, en estas líneas:
 int numero = 666;
 Console.WriteLine("El número de la bestia es : " + numero);
+
+// Lo que el compilador está haciendo es esto:
 Console.WriteLine("El número de la bestia es : " + numero.ToString());
 ```
 ***
