@@ -84,8 +84,17 @@ string texto = "100";
 // No podemos asignarlo directamente
 int numero = texto; // ERROR
 ```
-Existen varias formas de hacer la conversión:
+Existen varias formas de hacer la conversión. A continuación veremos dos de ellas:
+
 ### Usando el método Parse
+Los tipos básicos tienen un metodo llamado Parse que acepta un string como parámetro y lo convierte al tipo desde el que se hace la llamada
+```csharp
+int miNumero = int.Parse("239453");
+
+float miDecimal = float.Parse("32123,343");
+
+bool miVerdaderoOFalso = bool.Parse("false");
+```
 
 ### Usando la clase Convert
 
