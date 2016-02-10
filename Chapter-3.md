@@ -106,6 +106,19 @@ float miDecimal = Convert.ToSingle("32123,343");
 bool miVerdaderoOFalso = Convert.ToBoolean("false");
 ```
 
+## Tres formas de imprimir variables
+```csharp
+string nombre = "Antonio";
+string primerApellido = "García";
+string segundoApellido = "López";
+
+Console.WriteLine("Nombre: " + nombre + " " + primerApellido + " " + segundoApellido);
+
+Console.WriteLine("Nombre: {0} {1} {2}", nombre, primerApellido, segundoApellido);
+
+Console.WriteLine($"Nombre: {nombre} {primerApellido} {segundoApellido}");
+```
+
 ***
 
 ```csharp
