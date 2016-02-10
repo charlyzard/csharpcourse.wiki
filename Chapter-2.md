@@ -24,12 +24,12 @@ ulong | System.UInt64 | 64-bit (8-byte) | 0 a 18.446.744.073.709.551.615 | Enter
 
 Los tipos de coma flotante pueden representar números con componentes fraccionales (con decimales). Existen dos clases de tipos de coma flotante: '''float''' y '''double'''. El tipo '''double''' es el más utilizado porque muchas funciones matemáticas de la biblioteca de clases de C# usan valores '''double'''. Quizá, el tipo de coma flotante más interesante de C# es '''decimal''', dirigido al uso de cálculos monetarios. La aritmética de coma flotante normal está sujeta a una variedad de errores de redondeo cuando se aplica a valores decimales. El tipo '''decimal''' elimina estos errores y puede representar hasta 28 lugares decimales.
 
-Tipo 	Equivalente BCL 	Tamaño 	Rango 	Significado
-float 	System.Single 	32-bit (4-byte) 	±1.401298E−45 a ±3.402823E+38 	Coma flotante corto
-double 	System.Double 	64-bit (8-byte) 	±4.94065645841246E−324 a
-±1.79769313486232E+308 	Coma flotante largo
-decimal 	System.Decimal 	128-bit (16-byte) 	−7.9228162514264337593543950335 a
-+7.9228162514264337593543950335 	Coma flotante monetario 
+
+Tipo | Equivalente BCL | Tamaño | Rango | Significado
+--- | --- | --- | --- | ---
+float | System.Single | 32-bit (4-byte) | ±1.401298E−45 a ±3.402823E+38 | Coma flotante corto
+double | System.Double | 64-bit (8-byte) | ±4.94065645841246E−324 a ±1.79769313486232E+308 | Coma flotante largo
+decimal | System.Decimal | 128-bit (16-byte) | −7.9228162514264337593543950335 a +7.9228162514264337593543950335 | Coma flotante monetario 
 
 
 Los caracteres en C# no tienen un tamaño de 8 bits como en muchos otros lenguajes de programación, sino que usan un tamaño de 16 bits. Este tipo de dato se llama <code>char</code> y utiliza la codificación Unicode. No existen conversiones automáticas de tipo entero a <code>char</code>.
