@@ -19,22 +19,26 @@ Se declaran de esta forma:
 
 Ejemplos:
 ```csharp
-// Reserva un hueco de 4 bytes en la memoria en el que podremos almacenar números enteros. A este hueco le llamaremos puntosdevida. Además guarda el valor 80 en dicho hueco
+// Reserva un hueco de 4 bytes en la memoria en el que podremos almacenar números enteros.
+// A este hueco le llamaremos puntosdevida. Además guarda el valor 80 en dicho hueco
 int puntosdevida = 80;  
 
-// Reserva un hueco de 4 bytes en la memoria en el que podremos almacenar números decimales. A este hueco le llamaremos gravedad. Además guarda el valor 9.8 en dicho hueco
+// Reserva un hueco de 4 bytes en la memoria en el que podremos almacenar números decimales.
+// A este hueco le llamaremos gravedad. Además guarda el valor 9.8 en dicho hueco
 float gravedad = 9.8f;  
 
-// Reserva un hueco en la memoria en el que podremos almacenar un valor booleano (verdadero o falso). A este hueco le llamaremos haceCalor. Además guarda el valor false en dicho hueco
+// Reserva un hueco en la memoria en el que podremos almacenar un valor booleano (verdadero o falso).
+// A este hueco le llamaremos haceCalor. Además guarda el valor false en dicho hueco
 public bool haceCalor = false;  
 
-// Reserva un hueco en la memoria en el que podremos almacenar una cadena de texto. A este hueco le llamaremos nombreDelPersonaje. Además guarda el valor "Shepard" en dicho hueco
+// Reserva un hueco en la memoria en el que podremos almacenar una cadena de texto.
+// A este hueco le llamaremos nombreDelPersonaje. Además guarda el valor "Shepard" en dicho hueco
 private string nombreDelPersonaje = "Shepard";  
 
 // Podemos declarar variables sin asignarles un valor inicial
 int municion;  
 
-// Más tarde podemos asignarle un valor
+// y más tarde podemos asignarle un valor
 municion = 20;  
 ```
 
