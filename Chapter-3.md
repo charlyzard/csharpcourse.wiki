@@ -56,7 +56,7 @@ int numero = 100;
 
 // Esta línea nos da error, ya que numero es de tipo int y texto es un string
 // No podemos asignarlo directamente
-string texto = numero;
+string texto = numero; // ERROR
 
 // Para convertir a texto usamos el método ToString()
 // En este caso el valor numero.ToString() devuelve el valor "100" (que es un string y si que podemos asignarlo a texto)
@@ -82,8 +82,12 @@ string texto = "100";
 
 // Esta línea nos da error, ya que numero es de tipo int y texto es un string
 // No podemos asignarlo directamente
-int numero = texto;
+int numero = texto; // ERROR
 ```
+Existen varias formas de hacer la conversión:
+### Usando el método Parse
+
+### Usando la clase Convert
 
 ***
 
