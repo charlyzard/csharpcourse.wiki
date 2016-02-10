@@ -97,6 +97,14 @@ bool miVerdaderoOFalso = bool.Parse("false");
 ```
 
 ### Usando la clase Convert
+La clase estática Convert nos ofrece la misma funcionalidad. Tiene distintos métodos que permiten convertir strings a diferentes tipos básicos.
+```csharp
+int miNumero = Convert.ToInt32("239453");
+
+float miDecimal = Convert.ToSingle("32123,343");
+
+bool miVerdaderoOFalso = Convert.ToBoolean("false");
+```
 
 ***
 
