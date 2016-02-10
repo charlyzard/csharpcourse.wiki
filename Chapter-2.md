@@ -10,8 +10,8 @@ Tipos para definir números enteros:
 
 Tipo | Equivalente BCL | Tamaño | Rango | Significado
 --- | --- | --- | --- | ---
-byte 	System.Byte 	8-bit (1-byte) 	0 a 255 	Entero sin signo
-sbyte 	System.SByte 	8-bit (1-byte) 	-128 a 127 	Entero con signo
+byte | System.Byte | 8-bit (1-byte) | 0 a 255 | Entero sin signo
+sbyte | System.SByte | 8-bit (1-byte) | -128 a 127 | Entero con signo
 short 	System.Int16 	16-bit (2-byte) 	-32.768 a 32.767 	Entero corto con signo
 ushort 	System.UInt16 	16-bit (2-byte) 	0 a 65.535 	Entero corto sin signo
 int 	System.Int32 	32-bit (4-byte) 	-2.147.483.648 a 2.147.483.647 	Entero medio con signo
