@@ -1,6 +1,6 @@
-= Capítulo 2 =
+# Capítulo 2
 
-== Tipos de datos ==
+## Tipos de datos
 
 C# es un lenguaje fuertemente tipado. No se permiten violaciones de los tipos de datos, es decir, dado el valor de una variable de un tipo concreto, no se puede usar como si fuera de otro tipo distinto a menos que se haga una conversión.
 
@@ -8,129 +8,39 @@ Ver en la wikipedia: (https://es.wikipedia.org/wiki/C_Sharp#Tipos_de_datos)
 
 Tipos para definir números enteros:
 
-{| class="wikitable" border="1"
-! colspan=5 | 
-|-
-! Tipo
-! Equivalente BCL
-! Tamaño
-! Rango
-! Significado
-|-
-| <code>byte</code>
-| <code>System.Byte</code>
-| 8-bit (1-byte)
-| 0 a 255
-| Entero sin signo
-|-
-| <code>sbyte</code>
-| <code>System.SByte</code>
-| 8-bit (1-byte)
-| -128 a 127
-| Entero con signo
-|-
-| <code>short</code>
-| <code>System.Int16</code>
-| 16-bit (2-byte)
-| -32.768 a 32.767
-| Entero corto con signo
-|-
-| <code>ushort</code>
-| <code>System.UInt16</code>
-| 16-bit (2-byte)
-| 0 a 65.535
-| Entero corto sin signo
-|-
-| <code>int</code>
-| <code>System.Int32</code>
-| 32-bit (4-byte)
-| -2.147.483.648 a 2.147.483.647
-| Entero medio con signo
-|-
-| <code>uint</code>
-| <code>System.UInt32</code>
-| 32-bit (4-byte)
-| 0 a 4.294.967.295
-| Entero medio sin signo
-|-
-| <code>long</code>
-| <code>System.Int64</code>
-| 64-bit (8-byte)
-| -9.223.372.036.854.775.808 a 9.223.372.036.854.775.807
-| Entero largo con signo
-|-
-| <code>ulong</code>
-| <code>System.UInt64</code>
-| 64-bit (8-byte)
-| 0 a 18.446.744.073.709.551.615
-| Entero largo sin signo
-|}
+Tipo 	Equivalente BCL 	Tamaño 	Rango 	Significado
+byte 	System.Byte 	8-bit (1-byte) 	0 a 255 	Entero sin signo
+sbyte 	System.SByte 	8-bit (1-byte) 	-128 a 127 	Entero con signo
+short 	System.Int16 	16-bit (2-byte) 	-32.768 a 32.767 	Entero corto con signo
+ushort 	System.UInt16 	16-bit (2-byte) 	0 a 65.535 	Entero corto sin signo
+int 	System.Int32 	32-bit (4-byte) 	-2.147.483.648 a 2.147.483.647 	Entero medio con signo
+uint 	System.UInt32 	32-bit (4-byte) 	0 a 4.294.967.295 	Entero medio sin signo
+long 	System.Int64 	64-bit (8-byte) 	-9.223.372.036.854.775.808 a 9.223.372.036.854.775.807 	Entero largo con signo
+ulong 	System.UInt64 	64-bit (8-byte) 	0 a 18.446.744.073.709.551.615 	Entero largo sin signo 
+
+
+
 
 Los tipos de coma flotante pueden representar números con componentes fraccionales (con decimales). Existen dos clases de tipos de coma flotante: '''float''' y '''double'''. El tipo '''double''' es el más utilizado porque muchas funciones matemáticas de la biblioteca de clases de C# usan valores '''double'''. Quizá, el tipo de coma flotante más interesante de C# es '''decimal''', dirigido al uso de cálculos monetarios. La aritmética de coma flotante normal está sujeta a una variedad de errores de redondeo cuando se aplica a valores decimales. El tipo '''decimal''' elimina estos errores y puede representar hasta 28 lugares decimales.
 
-{| class="wikitable" border="1"
-! colspan=5 | 
-|-
-! Tipo
-! Equivalente BCL
-! Tamaño
-! Rango
-! Significado
-|-
-| <code>float</code>
-| <code>System.Single</code>
-| 32-bit (4-byte)
-| ±1.401298E−45 a ±3.402823E+38
-| Coma flotante corto
-|-
-| <code>double</code>
-| <code>System.Double</code>
-| 64-bit (8-byte)
-| ±4.94065645841246E−324 a<br />±1.79769313486232E+308
-| Coma flotante largo
-|-
-| <code>decimal</code>
-| <code>System.Decimal</code>
-| 128-bit (16-byte)
-| −7.9228162514264337593543950335 a<br />+7.9228162514264337593543950335
-| Coma flotante monetario
-|}
+Tipo 	Equivalente BCL 	Tamaño 	Rango 	Significado
+float 	System.Single 	32-bit (4-byte) 	±1.401298E−45 a ±3.402823E+38 	Coma flotante corto
+double 	System.Double 	64-bit (8-byte) 	±4.94065645841246E−324 a
+±1.79769313486232E+308 	Coma flotante largo
+decimal 	System.Decimal 	128-bit (16-byte) 	−7.9228162514264337593543950335 a
++7.9228162514264337593543950335 	Coma flotante monetario 
+
 
 Los caracteres en C# no tienen un tamaño de 8 bits como en muchos otros lenguajes de programación, sino que usan un tamaño de 16 bits. Este tipo de dato se llama <code>char</code> y utiliza la codificación Unicode. No existen conversiones automáticas de tipo entero a <code>char</code>.
 
-{| class="wikitable" border="1"
-! colspan=5 | 
-|-
-! Tipo
-! Equivalente BCL
-! Tamaño
-! Rango
-! Significado
-|-
-| <code>char</code>
-| <code>System.Char</code>
-| 16-bit (2-byte)
-| <code>'\u0000'</code> a <code>'\uFFFF'</code>
-| Carácter unicode
-|}
+Tipo 	Equivalente BCL 	Tamaño 	Rango 	Significado
+char 	System.Char 	16-bit (2-byte) 	'\u0000' a '\uFFFF' 	Carácter unicode
+
 
 Para los tipos de datos lógicos no existen conversiones automáticas de tipo entero a <code>bool</code>.
 
-{| class="wikitable" border="1"
-! colspan=5 | 
-|-
-! Tipo
-! Equivalente BCL
-! Tamaño
-! Rango
-! Significado
-|-
-| <code>bool</code>
-| <code>System.Boolean</code>
-| 8-bit (1-byte)
-| <code>true</code> o <code>false</code>
-| Verdadero o falso
-|}
+Tipo 	Equivalente BCL 	Tamaño 	Rango 	Significado
+bool 	System.Boolean 	8-bit (1-byte) 	true o false 	Verdadero o falso 
 
 == Cadenas de carácteres ==
 
