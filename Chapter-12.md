@@ -50,6 +50,6 @@ namespace ConsoleApplication1
 ```
 
 ## Ejercicios
-*  Ejercicio 12.1 - Crea una clase Jugador (haciendo click derecho en el proyecto - Añadir - Nuevo elemento - Clase) con los siguientes campos enteros: vida actual, vida maxima, puntos de experiencia y nivel
+*  Ejercicio 12.1 - Crea una clase Jugador (haciendo click derecho en el proyecto - Añadir - Nuevo elemento - Clase) con los siguientes campos enteros: vida actual, vida maxima y puntos de experiencia. Después, en el método Main del programa, crea una instancia de la clase Jugador y asignale estos valores (v. actual 95, v. máxima 100, experiencia 1000). Nota: para poder asignar los campos desde otra clase, estos deberán ser declarados como públicos (public).
 
 [Siguiente - Capítulo 13: Propiedades](Chapter 13)
