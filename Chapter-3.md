@@ -63,6 +63,15 @@ string texto = numero;
 string texto = numero.ToString();
 ```
 
+***
+
+```csharp
+int numero = 666;
+Console.WriteLine("El número de la bestia es : " + numero);
+Console.WriteLine("El número de la bestia es : " + numero.ToString());
+```
+***
+
 ```csharp
 using System;
 
