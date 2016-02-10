@@ -96,3 +96,4 @@ static void Main()
     Console.WriteLine (p2.X); // 9
 }
 ```
+[Siguiente - Capítulo 3: Variables](Chapter 3)
