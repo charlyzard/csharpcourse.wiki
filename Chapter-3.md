@@ -48,6 +48,20 @@ Console.WriteLine("Dime tu nombre: ");
 // Nos devuelve un string que podemos almacenar en una variable
 string nombre = Console.ReadLine();
 ```
+## Convertir a cadena de texto (string)
+En C# todos los objetos tienen un método llamado ToString(), que devuelve una representación en cadena de texto del valor del objeto
+```csharp
+// Creamos una variable int llamada numero y le asignamos el valor numérico 100
+int numero = 100;
+
+// Esta línea nos da error, ya que numero es de tipo int y texto es un string
+// No podemos asignarlo directamente
+string texto = numero;
+
+// Para convertir a texto usamos el método ToString()
+// En este caso el valor numero.ToString() devuelve el valor "100" (que es un string y si que podemos asignarlo a texto)
+string texto = numero.ToString();
+```
 
 ```csharp
 using System;
