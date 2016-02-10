@@ -41,7 +41,7 @@ public string Color
 
 ## Ejercicios
 
-*  Ejercicio 13.1 - Crea una clase Persona, con los campos nombre, apellido1 y apellido2. Crea una propiedad NombreCompleto de sólo lectura y que devuelva el nombre completo a partir de los campos nombre, apellido1 y apellido2.
+*  Ejercicio 13.1 - Crea una clase Persona, con las propiedades Nombre, PrimerApellido y SegundoApellido. Crea una propiedad NombreCompleto de sólo lectura y que devuelva el nombre completo a partir de los campos nombre, apellido1 y apellido2.
 Crea otra propiedad de sólo lectura llamada Longitud, que devuelva la longitud del nombre completo.
 En el método Main del programa crea una instancia de Persona, rellena los datos personales y luego comprueba que las propiedades creadas funcionan correctamente.
 
