@@ -112,10 +112,21 @@ string nombre = "Antonio";
 string primerApellido = "García";
 string segundoApellido = "López";
 
+// Las tres sentencias siguientes imprimen el mismo resultado:
+
+// Esta usa la suma (+) de strings. La suma de dos strings devuelve un string que es la concatenación de los operandos
+// Por ejemplo:  "hola" + "que ase"         ->  da como resultado el string "holaque ase"
 Console.WriteLine("Nombre: " + nombre + " " + primerApellido + " " + segundoApellido);
 
+// En este ejemplo:
+// {0} hace referencia al primer parámetro detrás de la cadena de texto (en este caso nombre)
+//     El valor de nombre será convertido en string y colocado en la posición que indica el {0}
+// {1} hace referencia al segundo parámetro detrás de la cadena de texto (en este caso primerApellido)
+// {2} hace referencia al tercer parámetro detrás de la cadena de texto (en este caso segundoApellido)
 Console.WriteLine("Nombre: {0} {1} {2}", nombre, primerApellido, segundoApellido);
 
+// Esta forma es nueva en C# versión 6
+// Fijarse en el signo $ antes de la cadena
 Console.WriteLine($"Nombre: {nombre} {primerApellido} {segundoApellido}");
 ```
 
