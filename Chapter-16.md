@@ -1,6 +1,6 @@
 # Miembros estáticos
 ## Clase estática
-Sólo puede tener miembros estáticos y no se puede instanciar
+Sólo puede tener miembros estáticos y no se puede instanciar (es decir, no se puede usar el operador new con ella). Pueden usarse como un contenedor para conjuntos de métodos que sólo operan sobre los parámetros de entrada y no tienen que usar campos internos.
 ```csharp
 public static class Rectangulo
 {
