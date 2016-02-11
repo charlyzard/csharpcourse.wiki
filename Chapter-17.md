@@ -59,5 +59,33 @@ public override void Saludar()
 }
 ```
 
+También se puede llamar al constructor de la clase base:
+
+```csharp
+    public class Objeto
+    {
+        public int ID { get; set; }
+        public string Nombre { get; set; }
+
+        public Objeto(int id, string nombre)
+        {
+            ID = id;
+            Nombre = nombre;
+        }
+    }
+
+
+
+    public class PocionDeCuracion : Objeto
+    {
+        public int SaludQueCura { get; set; }
+
+        public PocionDeCuracion(int id, string nombre, int saludQueCura) : base(id, nombre)
+        {
+            SaludQueCura = saludQueCura;
+        }
+    }
+```
+
 ***
 [Siguiente - Capítulo 18: Clases abstractas](Chapter 18)
