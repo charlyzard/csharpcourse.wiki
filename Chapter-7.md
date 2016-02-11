@@ -28,7 +28,7 @@ else
 // Sólo se ejecuta una de las dos partes
 ```
 
-***
+## Ejemplos
 
 ```csharp
 using System;
