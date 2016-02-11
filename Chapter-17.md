@@ -81,7 +81,7 @@ También se puede llamar al constructor de la clase base:
     public class PocionDeCuracion : Objeto
     {
         public int SaludQueCura { get; set; }
-
+                                                                           // Aqui llamamos al constructor del padre
         public PocionDeCuracion(int id, string nombre, int saludQueCura) : base(id, nombre)
         {
             SaludQueCura = saludQueCura;
