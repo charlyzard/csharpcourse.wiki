@@ -1,5 +1,7 @@
 # Miembros estáticos
 
+Los miembros estáticos se pueden usar sin crear una instancia de la clase
+
 ```csharp
 
 
