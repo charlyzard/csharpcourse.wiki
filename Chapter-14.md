@@ -47,5 +47,9 @@ Es llamado por el recolector de basura.
 }
 ```
 
+## Ejercicios
+
+*  Ejercicio 14.1 - Crea una clase Mision, con 4 propiedades: Nombre, Descripcion, RecompensaEnPuntosDeExperiencia y RecompensaEnOro. Añade un constructor que acepte esos 4 parámetros. Desde el Main del programa principal crea una misión usando este constructor de 4 parámetros.
+
 ***
 [Siguiente - Capítulo 15: Visibilidad](Chapter 15)
