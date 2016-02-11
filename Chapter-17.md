@@ -49,6 +49,8 @@ public class Perro : Animal
 La palabra clave **virtual** se utiliza para indicar que se permite invalidar este elemento en una clase derivada.
 El modificador **override** es necesario para ampliar o modificar la implementación abstracta o virtual.
 
+## Acceder a métodos de la clase base
+
 Si se necesita acceder al método del padre se puede hacer usando **base.**
 
 ```csharp
