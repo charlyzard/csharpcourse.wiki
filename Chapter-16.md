@@ -11,9 +11,17 @@ public class Coche
     public static void Conducir() { }
 }
 
+// Esto sería el uso normal de una clase, pero al ser estáticos nos dará error
+Coche miCoche = new Coche();
+miCoche.Conducir();  // ERROR
+int i = miCoche.NumerodeRuedas;   // ERROR
+
 // Habría que usarlos así
 Coche.Conducir();
 int i = Coche.NumeroDeRuedas;
+
+// Cuando usamos Console.WriteLine() estamos usando un método estático 
+
 ```
 
 ## Clase estática
