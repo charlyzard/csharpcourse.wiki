@@ -88,6 +88,8 @@ También se puede llamar al constructor de la clase base:
         }
     }
 ```
+## Ejercicios
+*  Ejercicio 17.1 - Crea una clase SerVivo con las propiedades VidaActual y VidaMaxima. Crea un constructor de 2 parámetros para rellenar dichas propiedades. Después, crea una clase Monstruo que herede de la clase SerVivo. En la clase Monstruo añade las propiedades Nombre, RecompensaEnPuntosDeExperienca y RecompensaEnOro. En la clase Monstruo crea un constructor de 5 parámetros que permita inicializar las 3 propiedades de Monstruo y las 2 de SerVivo. Desde el método Main del programa crea una instancia de Monstruo usando dicho constructor.
 
 ***
 [Siguiente - Capítulo 18: Clases abstractas](Chapter 18)
