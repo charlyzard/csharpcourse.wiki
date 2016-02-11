@@ -1,4 +1,19 @@
 # Miembros estáticos
+
+```csharp
+
+
+public class Coche
+{
+    public static int NumeroDeRuedas = 4;
+    public static void Conducir() { }
+}
+
+// Habría que usarlos así
+Coche.Conducir();
+int i = Coche.NumeroDeRuedas;
+```
+
 ## Clase estática
 Sólo puede tener miembros estáticos y no se puede instanciar (es decir, no se puede usar el operador new con ella). Pueden usarse como un contenedor para conjuntos de métodos que sólo operan sobre los parámetros de entrada y no tienen que usar campos internos.
 ```csharp
