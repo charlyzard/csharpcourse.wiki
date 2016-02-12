@@ -7,7 +7,7 @@ Los genéricos permiten retrasar la especificación del tipo de datos de los ele
       private T[] array;
       public MiArrayHacendado(int tamanyo)
       {
-         array = new T[tamanyo + 1];
+         array = new T[tamanyo];
       }
       
       public T obtenElemento(int indice)
