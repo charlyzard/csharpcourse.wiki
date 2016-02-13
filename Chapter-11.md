@@ -121,6 +121,13 @@ char[,] ahorcado = new char[,]
     { '|', ' ', '/', ' ', '\\' } ,
     { '|', ' ', ' ', ' ', ' ' } 
 };
+
+int[,] matriz = new int[,]
+{
+    {0,1,2},
+    {3,4,5},
+    {6,7,8}
+};
 ```
 ### Longitud de arrays multidimensionales
 Tenemos que usar el método GetLength(dimension), para saber la longitud de cada dimensión del array (la primera es 0)
