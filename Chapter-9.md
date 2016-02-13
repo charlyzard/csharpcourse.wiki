@@ -2,6 +2,12 @@
 
 ## while
 ```csharp
+while(condicion)
+{
+   // Este bloque se ejecutará mientras condicion siga siendo cierta
+}
+```
+```csharp
 using System;
 
 namespace ConsoleApplication1
