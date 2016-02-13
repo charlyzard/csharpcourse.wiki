@@ -86,6 +86,13 @@ La instrucción foreach repite un grupo de instrucciones para cada elemento de u
         }
         System.Console.WriteLine();
 ```
+```csharp
+        const string s = "mi mensaje";
+	foreach (char c in s)
+	{
+	    Console.WriteLine(c);
+	}
+```
 ## break - continue
 
 *  break sale totalmente del bucle
