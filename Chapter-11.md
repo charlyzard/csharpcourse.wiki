@@ -42,6 +42,11 @@ int tamanyo = misNumeros.Length;
 ## Iterar un array
 
 ```csharp
+for (int i = 0; i < vocales.Length; i++)
+    Console.Write (vocales[i]); // aeiou
+```
+
+```csharp
 using System;
 using System.Collections;
 
