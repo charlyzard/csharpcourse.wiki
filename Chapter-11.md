@@ -18,7 +18,7 @@ nombres[0] = "Chiquito de la Calzada";  // El primer elemento siempre tiene el �
 
 ## Longitud de un array
 Podemos usar la propiedad Length para saber la longitud de un array (cuántos elementos tiene)
-```
+```csharp
 // Creamos un array con tamaño para 100 ints
 int[] misNumeros = new int[100];
 
