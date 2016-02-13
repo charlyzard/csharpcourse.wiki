@@ -34,6 +34,13 @@ namespace ConsoleApplication1
 ```csharp
 do
 {
+    // Este código se ejecutará una vez mínimo y luego se ejecutará de nuevo mientras la condición sea cierta
+
+} while (condicion);
+```
+```csharp
+do
+{
     Console.WriteLine(numero);
     numero = numero + 1;
 } while(number < 5);
