@@ -136,9 +136,9 @@ Tenemos que usar el método GetLength(dimension), para saber la longitud de cada
 // Como cada int ocupa 4 bytes, el array ocupará 375000 * 4 = 1500000 bytes (aprox. un mega y medio de ram)
 int[,,] misPuntos3D = new int[100, 50, 75];
 
-Console.WriteLine("Tamaño de la 1ª dimensión del array : {0}", misPuntos3D.GetLength(0));
-Console.WriteLine("Tamaño de la 2ª dimensión del array : {0}", misPuntos3D.GetLength(1));
-Console.WriteLine("Tamaño de la 3ª dimensión del array : {0}", misPuntos3D.GetLength(2));
+Console.WriteLine("Tamaño de la 1ª dimensión del array : {0}", misPuntos3D.GetLength(0)); // 100
+Console.WriteLine("Tamaño de la 2ª dimensión del array : {0}", misPuntos3D.GetLength(1)); //  50
+Console.WriteLine("Tamaño de la 3ª dimensión del array : {0}", misPuntos3D.GetLength(2)); //  75
 ```
 
 ### Iterar un array multidimensional
