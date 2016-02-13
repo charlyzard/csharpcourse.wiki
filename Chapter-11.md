@@ -16,6 +16,19 @@ string[] nombres = new string[2]; // Creamos un array de 2 strings
 nombres[0] = "Chiquito de la Calzada";  // El primer elemento siempre tiene el índice 0
 ```
 
+```csharp
+char[] vocales = new char[5]; // Creamos un array con espacio para 5 chars
+
+//Con los corchetes accedemos al elemento que nos interesa
+vocales[0] = 'a';
+vocales[1] = 'e';
+vocales[2] = 'i';
+vocales[3] = 'o';
+vocales[4] = 'u';
+
+Console.WriteLine (vocales[1]); // Imprimirá e
+```
+
 ## Longitud de un array
 Podemos usar la propiedad Length para saber la longitud de un array (cuántos elementos tiene)
 ```csharp
