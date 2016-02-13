@@ -7,13 +7,10 @@ Antes de usarlo hay que instanciarlo.
 
 ```csharp
 string[] nombres = new string[2]; // Creamos un array de 2 strings
-```
 
-
-
-
-```csharp
 nombres[0] = "Chiquito de la Calzada";  // El primer elemento siempre tiene el índice 0
+nombres[1] = "Marianico el corto"; 
+nombres[2] = "loquesea"; // Esto dará error. Estamos intentando acceder a un elemento que no existe
 ```
 
 ```csharp
