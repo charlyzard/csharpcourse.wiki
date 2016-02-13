@@ -6,14 +6,24 @@ string[] nombres;
 Antes de usarlo hay que instanciarlo.
 
 ```csharp
-string[] nombres = new string[2];
+string[] nombres = new string[2]; // Creamos un array de 2 strings
 ```
 
 
 
 
 ```csharp
-nombres[0] = "Chiquito de la Calzada";
+nombres[0] = "Chiquito de la Calzada";  // El primer elemento siempre tiene el índice 0
+```
+
+## Longitud de un array
+Podemos usar la propiedad Length para saber la longitud de un array (cuántos elementos tiene)
+```
+// Creamos un array con tamaño para 100 ints
+int[] misNumeros = new int[100];
+
+// Tamaño valdrá 100
+int tamanyo = misNumeros.Length;
 ```
 
 ## Iterar un array
