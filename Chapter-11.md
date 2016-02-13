@@ -125,11 +125,23 @@ char[,] ahorcado = new char[,]
 ### Longitud de arrays multidimensionales
 Tenemos que usar el método GetLength(dimension), para saber la longitud de cada dimensión del array (la primera es 0)
 ```csharp
+// Con esta línea creamos un array tridimensional para almacenar 100 * 50 * 75 = 375000 ints
+// Como cada int ocupa 4 bytes, el array ocupará 375000 * 4 = 1500000 bytes (aprox. un mega y medio de ram)
 int[,,] misPuntos3D = new int[100, 50, 75];
 
 Console.WriteLine("Tamaño de la 1ª dimensión del array : {0}", misPuntos3D.GetLength(0));
 Console.WriteLine("Tamaño de la 2ª dimensión del array : {0}", misPuntos3D.GetLength(1));
 Console.WriteLine("Tamaño de la 3ª dimensión del array : {0}", misPuntos3D.GetLength(2));
+```
+
+### Iterar un array multidimensional
+```csharp
+
+for (int i = 0; i < misPuntos3D.GetLength(0); i++)          // recorremos la 1ª dimensión
+    for (int j = 0; j < misPuntos3D.GetLength(1); j++)      // recorremos la 2ª dimensión
+        for (int k = 0; k < misPuntos3D.GetLength(2); k++)  // recorremos la 3ª dimensión
+            misPuntos3D[i, j, k] = i * j * k;     // a cada elemento del array le damos el valor de multiplicar su posición
+                                                  // por ejemplo el elemento misPuntos3D[4, 2, 1] valdrá 8
 ```
 
 
