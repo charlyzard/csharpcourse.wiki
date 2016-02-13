@@ -121,8 +121,18 @@ char[,] ahorcado = new char[,]
     { '|', ' ', '/', ' ', '\\' } ,
     { '|', ' ', ' ', ' ', ' ' } 
 };
-
 ```
+### Longitud de arrays multidimensionales
+Tenemos que usar el método GetLength(dimension), para saber la longitud de cada dimensión del array (la primera es 0)
+```csharp
+int[,,] misPuntos3D = new int[100, 50, 75];
+
+Console.WriteLine("Tamaño de la 1ª dimensión del array : {0}", misPuntos3D.GetLength(0));
+Console.WriteLine("Tamaño de la 2ª dimensión del array : {0}", misPuntos3D.GetLength(1));
+Console.WriteLine("Tamaño de la 3ª dimensión del array : {0}", misPuntos3D.GetLength(3));
+```
+
+
 ## Ejercicios
 *  Ejercicio 11.1 Crea un programa que pregunte al usuario 5 números, los almacene en un array y los muestre en orden inverso (el primero será el último introducido, etc.)
 *  Ejercicio 11.2 Escribe un programa que almacene los números del 1 al 25 en un array bidimensional de 5x5 y luego los imprima con el siguiente formato:
