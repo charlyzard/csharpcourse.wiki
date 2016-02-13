@@ -82,6 +82,18 @@ Pueden crearse arrays con más de una dimensión:
 ```csharp
 int[,] colorDelPixel = new int[1920, 1080];
 colorDelPixel[24, 457] = 0;
+
+char[,] ahorcado = new char[,]
+{
+    { '/', '-', '-', '-', '-' } ,
+    { '|', ' ', ' ', '|', ' ' } ,
+    { '|', ' ', ' ', 'O', ' ' } ,
+    { '|', ' ', '/', '|', '\\' } ,
+    { '|', ' ', ' ', '|', ' ' } ,
+    { '|', ' ', '/', ' ', '\\' } ,
+    { '|', ' ', ' ', ' ', ' ' } 
+};
+
 ```
 ## Ejercicios
 *  Ejercicio 11.1 Crea un programa que pregunte al usuario 5 números, los almacene en un array y los muestre en orden inverso (el primero será el último introducido, etc.)
