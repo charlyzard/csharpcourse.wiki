@@ -129,7 +129,7 @@ int[,,] misPuntos3D = new int[100, 50, 75];
 
 Console.WriteLine("Tamaño de la 1ª dimensión del array : {0}", misPuntos3D.GetLength(0));
 Console.WriteLine("Tamaño de la 2ª dimensión del array : {0}", misPuntos3D.GetLength(1));
-Console.WriteLine("Tamaño de la 3ª dimensión del array : {0}", misPuntos3D.GetLength(3));
+Console.WriteLine("Tamaño de la 3ª dimensión del array : {0}", misPuntos3D.GetLength(2));
 ```
 
 
