@@ -34,7 +34,8 @@ namespace ConsoleApplication1
 ```csharp
 do
 {
-    // Este código se ejecutará una vez mínimo y luego se ejecutará de nuevo mientras la condición sea cierta
+    // Este código se ejecutará una vez mínimo 
+    // Luego se ejecutará contínuamente mientras la condición sea cierta
 
 } while (condicion);
 ```
