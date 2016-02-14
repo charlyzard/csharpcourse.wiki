@@ -20,4 +20,6 @@ listaDeEnteros.Add(numero);
 listaDeLetras.Add('f');
 
 listaDeTextos.Add("Hola");
+string texto = Console.ReadLine();
+listaDeTextos.Add(texto);
 ```
