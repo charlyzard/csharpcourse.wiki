@@ -1,6 +1,6 @@
 # Listas
 
-La clase genérica List<T> representa una lista de objetos del mismo tipo que pueden ser accedidos por un índice. Son muy parecidos a los arrays pero aportan más flexibilidad (su tamaño puede cambiar).
+La clase genérica **List<T>** representa una lista de objetos del mismo tipo que pueden ser accedidos por un índice. Son muy parecidos a los arrays pero aportan más flexibilidad (su tamaño puede cambiar).
 
 ## Crear una lista
 ```csharp
