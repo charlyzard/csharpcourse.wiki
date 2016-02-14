@@ -2,7 +2,9 @@
 
 Podemos usar la clase **Random** para generar números pseudoaleatorios.
 ```csharp
-Random alazar = new Random();
+Random miGenerador = new Random();
+
+int miNumeroAleatorio = miGenerador.Next();
 ```
 
 ## Método Next()
