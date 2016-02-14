@@ -27,3 +27,4 @@ Welcome to the csharpcourse wiki!
 * [Capítulo 22: Estructuras](Chapter 22)
 * [Capítulo 23: Genéricos](Chapter 23)
 * [Capítulo 24: Delegados](Chapter 24)
+* [Capítulo 25: Números aleatorios](Chapter 25)
