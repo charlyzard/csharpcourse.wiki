@@ -10,7 +10,7 @@ Devuelve un número entero no negativo
 ```csharp
 Random alazar = new Random();
 
-// Imprime un número int entre 0 y el valor máximo (MaxInt)
+// Imprime un número int entre 0 y el valor máximo (MaxInt) 2.147.483.647
 Console.WriteLine(alazar.Next());
 ```
 
