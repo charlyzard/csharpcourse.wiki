@@ -1,0 +1,42 @@
+# Números aleatorios
+
+Podemos usar la clase **Random** para generar números pseudoaleatorios.
+```csharp
+Random alazar = new Random();
+```
+
+## Método Next()
+Devuelve un número entero no negativo
+```csharp
+Random alazar = new Random();
+
+// Imprime un número int entre 0 y el valor máximo (MaxInt)
+Console.WriteLine(alazar.Next());
+```
+
+## Método Next(int maximo)
+Devuelve un número entero entre 0 y maximo
+```csharp
+Random alazar = new Random();
+
+// Imprime un número int entre 0 y 9 (el 10 no está incluido)
+Console.WriteLine(alazar.Next(10));
+```
+
+## Método Next(int minimo, int maximo)
+Devuelve un número entero entre minimo y maximo
+```csharp
+Random alazar = new Random();
+
+// Imprime un número int entre 10 y 24 (el 25 no está incluido)
+Console.WriteLine(alazar.Next(10, 25));
+```
+
+## Método NextDouble()
+Devuelve un número  double entre 0.0 y 1.0
+```csharp
+Random alazar = new Random();
+
+// Imprime un número double entre 0.0 y 1.0
+Console.WriteLine(alazar.NextDouble());
+```
