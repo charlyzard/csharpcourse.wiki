@@ -17,7 +17,7 @@ Console.WriteLine(alazar.Next());
 ```
 
 ## Método Next(int maximo)
-Devuelve un número entero entre 0 y maximo
+Devuelve un número entero entre 0 y maximo. Nota: el valor maximo no estará incluido entre los resultados posibles
 ```csharp
 Random alazar = new Random();
 
@@ -26,7 +26,7 @@ Console.WriteLine(alazar.Next(10));
 ```
 
 ## Método Next(int minimo, int maximo)
-Devuelve un número entero entre minimo y maximo
+Devuelve un número entero entre minimo y maximo. Nota: el valor maximo no estará incluido entre los resultados posibles
 ```csharp
 Random alazar = new Random();
 
