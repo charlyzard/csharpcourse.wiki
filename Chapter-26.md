@@ -10,3 +10,13 @@ List<string> listaDeTextos = new List<string>();
 
 List<char> listaDeLetras = new List<char>();
 ```
+
+## Método Add(T)
+Nos permite añadir nuevos elementos a la lista:
+```csharp
+listaDeEnteros.Add(345);
+
+listaDeLetras.Add('f');
+
+listaDeTextos.Add("Hola");
+```
