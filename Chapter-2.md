@@ -49,7 +49,74 @@ bool | System.Boolean | 8-bit (1-byte) | true o false | Verdadero o falso
 
 ### Cadenas de carácteres
 
-Ver en la wikipedia: (https://es.wikipedia.org/wiki/C_Sharp#Cadenas_de_caracteres)
+
+* El tipo de dato para las cadenas de caracteres es string.
+* Realmente la palabra clave string es un alias de la clase System.String de la plataforma .NET.
+* En C# las cadenas son objetos y no una matriz de caracteres; aun así, se puede obtener un carácter arbitrario de una cadena por medio de su índice (pero no modificarlo).
+* Las cadenas son inmutables, una vez creadas no se pueden modificar, solo se pueden copiar total o parcialmente.
+* El operador == determina si dos referencias hacen referencia al mismo objeto, pero al usar dicho operador con dos variables tipo string se prueba la igualdad del contenido de las cadenas y no su referencia. Sin embargo, con el resto de los operadores relacionales, como < y >=, sí se comparan las referencias.
+* Se pueden concatenar (unir) dos cadenas mediante el operador +.
+* Las cadenas se pueden usar en las instrucciones switch.
+
+Declarar una cadena de caracteres (como si fuera una variable de un tipo de dato como int o double):
+```csharp
+string texto = "Cadena de caracteres";
+string texto = new System.String("Cadena de caracteres"); // Equivalente al anterior
+```
+Longitud de una cadena:
+```csharp
+string texto = "Cadena de caracteres";
+int i = texto.Length; // Retornará '20'
+```
+Comparar dos cadenas:
+```csharp
+bool b = "texto" == "texto"; // Retornará 'true', ya que ambas cadenas contienen "texto"
+```
+Concatenar cadenas:
+```csharp
+string texto = "Cadena de" + " caracteres"; // Nótese el espacio antes de "caracteres", si no se pusiera, aparecería junto: "decaracteres"
+```
+La clase System.String, y una instancia de la misma, string, poseen algunos métodos para trabajar con cadenas, como:
+```csharp
+static string Copy(string str): devuelve una copia de str.
+```
+```csharp
+string texto1 = "abc";
+string texto2 = "xyz";
+string texto2 = System.String.Copy(texto1); // 'texto2' ahora contiene "abc"
+```
+int CompareTo(string str): devuelve menor que cero si la cadena que llama es menor que str, mayor que cero si la cadena que llama es mayor que str, y cero si las cadenas son iguales.
+```csharp
+string texto = "abc";
+int i = texto.CompareTo("abc"); // Retornará '0'
+```
+int IndexOf(string str): devuelve el índice de la primera coincidencia de la subcadena especificada en str, o -1 en caso de error.
+```csharp
+string texto = "abcdefabcdef";
+int i = texto.IndexOf("e"); // Retornará '4'
+int j = texto.IndexOf("def"); // Retornará '3', que es donde se encuentra el carácter 'd', seguido de 'e' y 'f'
+```
+int LastIndexOf(string str): devuelve el índice de la última coincidencia de la subcadena especificada en str, o -1 en caso de error.
+```csharp
+string texto = "abcdefabcdef";
+int i = texto.LastIndexOf("e"); // Retornará '10'
+int j = texto.LastIndexOf("def"); // Retornará '9', que es donde se encuentra el último carácter 'd', seguido de 'e' y 'f'
+```
+string ToLower: devuelve una copia de la cadena en minúsculas.
+```csharp
+string texto = "ABC";
+string texto = texto.ToLower(); // Retornará "abc"
+```
+string ToUpper: devuelve una copia de la cadena en mayúsculas.
+```csharp
+string texto = "abc";
+string texto = texto.ToUpper(); // Retornará "ABC"
+```
+string Substring: devuelve una subcadena, indicando la posición de inicio y la longitud que se desea.
+```csharp
+string texto = "Cadena de caracteres";
+string texto = texto.Substring(10, 8); // Retornará "caracter"
+```
 
 ### Tipos de datos personalizados
 
