@@ -77,6 +77,26 @@ interface IMascota
 }
 ```
 crea las clases Perro y Gato que implementen las dos interfaces. El perro imprimirá "Guau!" al Expresarse, mientras que el gato imprimirá "Miau". Para Jugar, el perro imprimirá "Échame la pelota" y el gato "Juego con la madeja".
+
+Una vez creadas, pruébalas con el siguiente código:
+```csharp
+IAnimal[] animales = new IAnimal[2];
+
+            animales[0] = new Perro();
+            animales[0].Nombre = "Scooby";
+
+            animales[1] = new Gato();
+            animales[1].Nombre = "Perla";
+
+            foreach (IAnimal animal in animales)
+            {
+                Console.WriteLine("Soy {0}", animal.Nombre);
+                animal.Expresarse();
+
+
+                (animal as IMascota).Jugar();
+            }
+```
 ***
 
 [Siguiente - Capítulo 20: Enumeraciones](Chapter 20)
