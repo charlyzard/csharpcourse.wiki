@@ -80,7 +80,7 @@ crea las clases Perro y Gato que implementen las dos interfaces. El perro imprim
 
 Una vez creadas, pruébalas con el siguiente código:
 ```csharp
-IAnimal[] animales = new IAnimal[2];
+            IAnimal[] animales = new IAnimal[2];
 
             animales[0] = new Perro();
             animales[0].Nombre = "Scooby";
