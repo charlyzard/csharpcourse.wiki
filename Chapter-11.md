@@ -186,6 +186,65 @@ ImprimeArrayBidimensional(ahorcado);  // Debería mostrar esto por la pantalla:
 
 *  Ejercicio 11.4 - Inspirado en el ejercicio anterior crea el método ImprimeAhorcado(int errores) que imprima el ahorcado según el número de errores que se le pasen:
   *  0 - Imprime sólo la horca
+  *  1 - Imprime la horca, la cabeza y el cuerpo
+  *  2 - Imprime la horca, la cabeza, el cuerpo y el brazo derecho
+  *  3 - Imprime la horca, la cabeza, el cuerpo y los dos brazos
+  *  4 - Imprime la horca, la cabeza, el cuerpo, los dos brazos y la pierna derecha
+  *  5 - Imprime la horca, la cabeza, el cuerpo, los dos brazos y las dos piernas
+```
+0 errores
+/----
+|  |
+|
+|
+|
+|
+|
 
+1 errores
+/----
+|  |
+|  O
+|  |
+|  |
+|
+|
+
+2 errores
+/----
+|  |
+|  O
+|  |\
+|  |
+|
+|
+
+3 errores
+/----
+|  |
+|  O
+| /|\
+|  |
+|
+|
+
+4 errores
+/----
+|  |
+|  O
+| /|\
+|  |
+|   \
+|
+
+5 errores
+/----
+|  |
+|  O
+| /|\
+|  |
+| / \
+|
+```
 ***
 [Siguiente - Capítulo 12: Clases](Chapter 12)
