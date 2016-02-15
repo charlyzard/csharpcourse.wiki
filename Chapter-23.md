@@ -68,6 +68,11 @@ Ejemplo de uso:
          elemento1 = elemento2;
          elemento2 = temp;
       }
+
+      Perro scooby = new Perro();
+      Perro scotty = new Perro();
+
+      Intercambiar<Perro>(ref scooby, ref scotty);
 ```
 
 
