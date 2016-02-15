@@ -65,3 +65,6 @@ Son un tipo especial de delegados que expone sólamente un subconjunto de la fun
             }
         }
 ```
+
+***
+[Siguiente - Capítulo 25: Números aleatorios](Chapter 25)
