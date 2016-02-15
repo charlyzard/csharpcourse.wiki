@@ -4,6 +4,9 @@ La clase genérica **List\<T\>** representa una lista de objetos del mismo tipo 
 
 ## Crear una lista
 ```csharp
+// Hay que importar este espacio de nombres para poder usar las listas
+using System.Collections.Generic;
+
 List<int> listaDeEnteros = new List<int>();
 
 List<string> listaDeTextos = new List<string>();
