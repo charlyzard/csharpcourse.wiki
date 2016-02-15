@@ -22,6 +22,7 @@ listaDeLetras.Add('f');
 listaDeTextos.Add("Hola");
 string texto = Console.ReadLine();
 listaDeTextos.Add(texto);
+```
 
 ## Método AddRange(IEnumerable<T> collection)
 Agrega los elementos de la colección especificada al final de la lista. El ejemplo típico es añadir un array a una lista:
@@ -29,5 +30,4 @@ Agrega los elementos de la colección especificada al final de la lista. El ejem
 List<int> numeros = new List<int>();
 int[] array = new int[] { 1, 2, 3 };
 numeros.AddRange(array);
-```
 ```
