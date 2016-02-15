@@ -41,6 +41,10 @@ Son un tipo especial de delegados que expone sólamente un subconjunto de la fun
 * emisor - es un tipo que contiene un campo delegado. El emisor elige cuando emitir llamando al delegado
 * suscriptor - son los receptores del mensaje del emisor. Deciden cuando empezar o dejar de escuchar usando += o -= sobre el delegado del emisor
 ```csharp
+
+        // Definimos el delegado
+        public delegate void GestorDePrecioCambiado (decimal precioAntiguo, decimal precioNuevo);
+
         public class AccionBursatil
         {
             string empresa;
