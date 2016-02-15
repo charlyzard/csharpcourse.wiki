@@ -68,14 +68,15 @@ namespace Interfaces
 interface IAnimal
 {
     string Nombre { get; set; }
-    string Expresarse();
+    void Expresarse();
 }
 
 interface IMascota
 {
-    string Jugar();
+    void Jugar();
 }
 ```
+crea las clases Perro y Gato que implementen las dos interfaces. El perro imprimirá "Guau!" al Expresarse, mientras que el gato imprimirá "Miau". Para Jugar, el perro imprimirá "Échame la pelota" y el gato "Juego con la madeja".
 ***
 
 [Siguiente - Capítulo 20: Enumeraciones](Chapter 20)
