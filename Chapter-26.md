@@ -58,3 +58,17 @@ frutas.Add("plátano");
 frutas.Remove("plátano"); // esta línea quitaría el primero de los plátanos
 Console.WriteLine(frutas.Count); // devolvería 3
 ```
+
+## Método RemoveAt(int posicion)
+Elimina el elemento situado en la posición que le indiquemos. Recordar que el primero está en la posición 0.
+```csharp
+List<string> frutas = new List<string>();
+// añadimos frutas
+frutas.Add("manzana");
+frutas.Add("plátano");
+frutas.Add("naranja");
+frutas.Add("plátano");
+
+// ahora quitamos la naranja
+frutas.RemoveAt(2); // esta línea quitaría la naranja
+```
