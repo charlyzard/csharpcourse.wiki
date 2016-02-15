@@ -62,7 +62,20 @@ namespace Interfaces
     }
 }
 ```
+## Ejercicios
+*  Ejercicio 19.1 - Dadas las interfaces:
+```csharp
+interface IAnimal
+{
+    string Nombre { get; set; }
+    string Expresarse();
+}
 
+interface IMascota
+{
+    string Jugar();
+}
+```
 ***
 
 [Siguiente - Capítulo 20: Enumeraciones](Chapter 20)
