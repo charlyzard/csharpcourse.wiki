@@ -87,3 +87,6 @@ vegetables.Add("zanahoria");
 comida.AddRange(verduras);  // Añadimos verduras al final de la lista comidas
 Console.WriteLine(comida.Count);  // Ahora tendrá 4 elementos
 ```
+
+## Documentación completa de la clase List\<T\>
+Podemos ver la referencia oficial (https://msdn.microsoft.com/es-es/library/6sh2ey19%28v=vs.110%29.aspx)
