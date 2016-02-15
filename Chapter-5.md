@@ -18,7 +18,7 @@ Ejemplos de literales:
 Ver en la wikipedia: [Literales](https://es.wikipedia.org/wiki/C_Sharp#Literales)
 
 | First Header  |  |
-| ------------- |  |
+| ------------- | - |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
