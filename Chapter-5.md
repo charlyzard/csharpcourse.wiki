@@ -18,7 +18,6 @@ Ejemplos de literales:
 Ver en la wikipedia: [Literales](https://es.wikipedia.org/wiki/C_Sharp#Literales)
 
 | Enteros | |
-| --- | |
 | decimal | 245, [0..9]+ |
 hexadecimal 	0xF5, 0x[0..9, A..F, a..f]+
 entero largo 	12L
