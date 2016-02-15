@@ -96,4 +96,19 @@ static void Main()
     Console.WriteLine (p2.X); // 9
 }
 ```
+
+### El valor null
+La palabra clave **null** es un literal que representa una referencia nula, es decir, que no apunta a ningún objeto.  **null** es el valor predeterminado de variables de tipo referencia.Los tipos de valor normales no pueden ser **null**
+
+```csharp
+Random generador = null;
+int numero = generador.Next(); // Dará error porque generador no apunta a ningún objeto
+
+// Tendríamos que hacer algo como esto antes de poder usarlo
+generador = new Random();
+
+// Tampoco podemos asignar null a un tipo-valor
+int puntosdevida = null;  // ERROR
+```
+
 [Siguiente - Capítulo 3: Variables](Chapter 3)
