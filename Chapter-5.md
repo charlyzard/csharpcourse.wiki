@@ -23,6 +23,19 @@ Ejemplos de literales:
 | float | 23.5F, 23.5f; 1.72E3F, 1.72E3f, 1.72e3F, 1.72e3f |
 | double | 23.5, 23.5D, 23.5d, 1.72E3, 1.72E3D |
 | decimal | 9.95M |
+| char | 'a', 'Z', '\u0231' |
+| string | "Hello, world"; "C:\\Windows\\", @"C:\Windows\" |
+| Alerta (timbre) | \a |
+| Retroceso | \b |
+| Avance de página | \f |
+| Nueva línea | \n |
+| Retorno de carro | \r |
+| Tabulador horizontal | \t |
+| Tabulador vertical | \v |
+| Nulo | \0 |
+| Comilla simple | \' |
+| Comilla doble | \" |
+| Barra inversa | \\ |
 
 Ver en la wikipedia: [Literales](https://es.wikipedia.org/wiki/C_Sharp#Literales)
 
