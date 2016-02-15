@@ -24,6 +24,18 @@ string texto = Console.ReadLine();
 listaDeTextos.Add(texto);
 ```
 
+## Propiedad Count
+Nos indica el número de elementos que hay en la lista
+```csharp
+List<string> frutas = new List<string>();
+// añadimos frutas
+frutas.Add("manzana");
+frutas.Add("plátano");
+frutas.Add("naranja");
+
+Console.WriteLine(frutas.Count); // devolvería 3
+```
+
 ## Método AddRange(IEnumerable\<T\> coleccion)
 Agrega los elementos de la colección especificada al final de la lista. El ejemplo típico es añadir un array a una lista:
 ```csharp
@@ -44,5 +56,5 @@ frutas.Add("plátano");
 
 // ahora quitamos el plátano
 frutas.Remove("plátano"); // esta línea quitaría el primero de los plátanos
-Console.WriteLine(frutas.Count); // devolvería 2
+Console.WriteLine(frutas.Count); // devolvería 3
 ```
