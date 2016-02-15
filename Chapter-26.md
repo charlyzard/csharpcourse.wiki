@@ -24,10 +24,25 @@ string texto = Console.ReadLine();
 listaDeTextos.Add(texto);
 ```
 
-## Método AddRange(IEnumerable<T> collection)
+## Método AddRange(IEnumerable\<T\> coleccion)
 Agrega los elementos de la colección especificada al final de la lista. El ejemplo típico es añadir un array a una lista:
 ```csharp
 List<int> numeros = new List<int>();
 int[] array = new int[] { 1, 2, 3 };
 numeros.AddRange(array);
+```
+
+## Método Remove(T elemento)
+Quita de la lista la primera ocurrencia del objeto específico que se le pasa como parámetro.
+```csharp
+List<string> frutas = new List<string>();
+// añadimos frutas
+frutas.Add("manzana");
+frutas.Add("plátano");
+frutas.Add("naranja");
+frutas.Add("plátano");
+
+// ahora quitamos el plátano
+frutas.Remove("plátano"); // esta línea quitaría el primero de los plátanos
+Console.WriteLine(frutas.Count); // devolvería 2
 ```
