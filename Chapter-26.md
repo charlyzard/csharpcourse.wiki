@@ -89,4 +89,4 @@ Console.WriteLine(comida.Count);  // Ahora tendrá 4 elementos
 ```
 
 ## Documentación completa de la clase List\<T\>
-Podemos ver la referencia oficial [List<t>](https://msdn.microsoft.com/es-es/library/6sh2ey19%28v=vs.110%29.aspx)
+Podemos ver la referencia oficial [List\<T\>](https://msdn.microsoft.com/es-es/library/6sh2ey19%28v=vs.110%29.aspx)
