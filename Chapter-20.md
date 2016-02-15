@@ -19,6 +19,16 @@ Se pueden asignar con números:
 ```csharp
 Dias dia = (Dias)5;
 ```
+## Ejemplos
+```csharp
+enum Tempuratura { Frio, Regular, Calor, };
+
+public enum Colores {
+    rojo,
+    azul,
+    verde,
+    amarillo }
+```
 
 ***
 
