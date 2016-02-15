@@ -72,3 +72,18 @@ frutas.Add("plátano");
 // ahora quitamos la naranja
 frutas.RemoveAt(2); // esta línea quitaría la naranja
 ```
+
+## Método AddRange(IEnumerable\<T\> coleccion)
+Añade la colección indicada al final de la lista. Suele usarse para concatenar dos listas:
+```csharp
+List<string> comida = new List<string>();
+comida.Add("manzana");
+comida.Add("plátano");
+
+List<string> verduras = new List<string>();
+vegetables.Add("lechuga");
+vegetables.Add("zanahoria");
+
+comida.AddRange(verduras);  // Añadimos verduras al final de la lista comidas
+Console.WriteLine(comida.Count);  // Ahora tendrá 4 elementos
+```
