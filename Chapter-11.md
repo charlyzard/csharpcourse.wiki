@@ -159,6 +159,21 @@ for (int i = 0; i < misPuntos3D.GetLength(0); i++)          // recorremos la 1ª
 16	17 	18	19 	20
 21	22 	23	24 	25
 ```
+*  Ejercicio 11.3 Escribe un método que acepte como parámetro un array bidimensional de char y lo imprima por la pantalla. Por ejemplo:
+```csharp
+char[,] ahorcado = new char[,]
+{
+    { '/', '-', '-', '-', '-' } ,
+    { '|', ' ', ' ', '|', ' ' } ,
+    { '|', ' ', ' ', 'O', ' ' } ,
+    { '|', ' ', '/', '|', '\\' } ,
+    { '|', ' ', ' ', '|', ' ' } ,
+    { '|', ' ', '/', ' ', '\\' } ,
+    { '|', ' ', ' ', ' ', ' ' } 
+};
+
+ImprimeArrayBidimensional(ahorcado)  // Debería mostrar esto por la pantalla:
+```
 
 ***
 [Siguiente - Capítulo 12: Clases](Chapter 12)
