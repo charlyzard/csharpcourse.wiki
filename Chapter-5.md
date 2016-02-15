@@ -14,6 +14,8 @@ Ejemplos de literales:
 "Hola" //string
 '\n'   //salto de línea (Intro)
 ```
+| sdfsdf | sdfdsfsdf |
+| ------ | --------- |
 | decimal | 245, [0..9]+ |
 | hexadecimal | 0xF5, 0x[0..9, A..F, a..f]+ |
 | entero largo | 12L |
