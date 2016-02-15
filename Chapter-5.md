@@ -14,6 +14,9 @@ Ejemplos de literales:
 "Hola" //string
 '\n'   //salto de línea (Intro)
 ```
+
+### Literales enteros
+
 | Tipo | Ejemplos |
 | ------ | --------- |
 | decimal | 245, [0..9]+ |
@@ -21,20 +24,24 @@ Ejemplos de literales:
 | entero largo | 12L |
 | entero largo sin signo | 654UL |
 
+### Literales flotantes
 | Tipo | Ejemplos |
 | ------ | --------- |
 | float | 23.5F, 23.5f; 1.72E3F, 1.72E3f, 1.72e3F, 1.72e3f |
 | double | 23.5, 23.5D, 23.5d, 1.72E3, 1.72E3D |
 | decimal | 9.95M |
 
+### Literales carácter
 | Tipo | Ejemplos |
 | ------ | --------- |
 | char | 'a', 'Z', '\u0231' |
 
+### Literales string
 | Tipo | Ejemplos |
 | ------ | --------- |
 | string | "Hello, world"; "C:\\Windows\\", @"C:\Windows\" |
 
+### Secuencias de escape
 | Tipo | Ejemplos |
 | ------ | --------- |
 | Alerta (timbre) | \a |
