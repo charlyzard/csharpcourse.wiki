@@ -172,7 +172,16 @@ char[,] ahorcado = new char[,]
     { '|', ' ', ' ', ' ', ' ' } 
 };
 
-ImprimeArrayBidimensional(ahorcado)  // Debería mostrar esto por la pantalla:
+ImprimeArrayBidimensional(ahorcado);  // Debería mostrar esto por la pantalla:
+```
+```
+/----
+|  |
+|  O
+| /|\
+|  |
+| / \
+|
 ```
 
 ***
