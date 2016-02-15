@@ -42,3 +42,7 @@ Random alazar = new Random();
 // Imprime un número double entre 0.0 y 1.0
 Console.WriteLine(alazar.NextDouble());
 ```
+
+***
+
+[Siguiente - Capítulo 26: Listas](Chapter 26)
