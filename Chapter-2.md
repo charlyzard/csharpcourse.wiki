@@ -163,7 +163,7 @@ static void Main()
     Console.WriteLine (p2.X); // 9
 }
 ```
-Sólo hay un objeto en la memoria con dos referencias que apuntan a el
+Sólo hay un objeto en la memoria con dos referencias que apuntan a él
 ![](https://github.com/charlyzard/csharpcourse/blob/master/images/tiporeferencia.png)
 
 ### El valor null
