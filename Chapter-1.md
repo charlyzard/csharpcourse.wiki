@@ -1,7 +1,14 @@
 # Capítulo 1
 
 ## Crear un nuevo proyecto en Visual Studio
+Pinchamos en Archivo - Nuevo - Proyecto...
 ![](https://github.com/charlyzard/csharpcourse/blob/master/images/1nuevoproyecto.png)
+
+Elegimos "Visual C#" y "Aplicación de consola". También debemos elegir una carpeta pra el proyecto y un nombre:
+![](https://github.com/charlyzard/csharpcourse/blob/master/images/2nuevoproyecto2.png)
+
+Nos aparecerá el fichero Program.cs listo para empezar a meter código:
+![](https://github.com/charlyzard/csharpcourse/blob/master/images/3nuevoproyecto3.png)
 
 ## Hola mundo!
 
