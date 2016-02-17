@@ -1,5 +1,10 @@
 # Capítulo 1
 
+## Descargar Visual Studio Community 2015
+
+Para seguir el curso es necesario Visual Studio Community 2015 o MonoDevelop. La descarga:
+[Descargar Visual Studio Community 2015](https://download.microsoft.com/download/3/3/A/33A5E2EF-2846-4769-AA2D-AF3B23A51F65/vs_community.exe)
+
 ## Crear un nuevo proyecto en Visual Studio
 Pinchamos en Archivo - Nuevo - Proyecto...
 ![](https://github.com/charlyzard/csharpcourse/blob/master/images/1nuevoproyecto.png)
