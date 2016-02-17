@@ -163,6 +163,8 @@ static void Main()
     Console.WriteLine (p2.X); // 9
 }
 ```
+Sólo hay un objeto en la memoria con dos referencias que apuntan a el
+![](https://github.com/charlyzard/csharpcourse/blob/master/images/tiporeferencia.png)
 
 ### El valor null
 La palabra clave **null** es un literal que representa una referencia nula, es decir, que no apunta a ningún objeto.  **null** es el valor predeterminado de variables de tipo referencia.Los tipos de valor normales no pueden ser **null**
