@@ -1,5 +1,8 @@
 # Capítulo 1
 
+## Crear un nuevo proyecto en Visual Studio
+![](https://github.com/charlyzard/csharpcourse/blob/master/images/1nuevoproyecto.png)
+
 ## Hola mundo!
 
 ```csharp
