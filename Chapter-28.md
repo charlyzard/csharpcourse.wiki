@@ -75,3 +75,8 @@ class Program
 Similar a File.WriteAllLines pero, en vez de machacar el contenido del fichero, añade las líneas indicadas al final del mismo.
 ## Método File.AppendAllText(string nombreDelArchivo, string texto);
 Similar a File.WriteAllText pero, en vez de machacar el contenido del fichero, añade el texto indicado al final del mismo.
+
+## Documentación completa de la clase
+[Clase File](https://msdn.microsoft.com/es-es/library/system.io.file%28v=vs.110%29.aspx)
+
+## Uso avanzado de ficheros
