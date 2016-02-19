@@ -49,3 +49,5 @@ El ejemplo anterior crea un hilo secundario que se encrga de imprimir el número
 1
     2
 ```
+## Método Thread.Sleep (Int32)
+Es un método estático que suspende el hilo actual durante el número de milisegundos especificado.
