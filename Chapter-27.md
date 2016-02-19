@@ -86,3 +86,5 @@ namespace EjemploJoin
     }
 }
 ```
+## Documentación completa de la clase Thread
+[Clase Thread](https://msdn.microsoft.com/es-es/library/system.threading.thread%28v=vs.110%29.aspx)
