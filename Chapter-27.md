@@ -36,3 +36,16 @@ namespace EjemploThreads
     }
 }
 ```
+El ejemplo anterior crea un hilo secundario que se encrga de imprimir el número 2. El hilo principal de ejecución continúa imprimiendo 1. Los dos hilos se ejecutan simultáneamente. Debería imprimir por la pantalla algo parecido a esto:
+```
+1
+    2
+1
+    2
+1
+    2
+1
+    2
+1
+    2
+```
