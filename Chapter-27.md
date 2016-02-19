@@ -20,7 +20,7 @@ namespace EjemploThreads
             for (int i = 0; i < 5; i++)
             {
                 Console.WriteLine("1");
-                Thread.Sleep(1000);  // Dormimos durante un segundo
+                Thread.Sleep(1000);  // Dormimos durante un segundo (1000 milisegundos)
             }
 
             Console.ReadLine();
