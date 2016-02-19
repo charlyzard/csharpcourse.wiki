@@ -71,3 +71,7 @@ class Program
     }
 }
 ```
+## Método File.AppendAllLines(string nombreDelArchivo, string[] lineas);
+Similar a File.WriteAllLines pero, en vez de machacar el contenido del fichero, añade las líneas indicadas al final del mismo.
+## Método File.AppendAllText(string nombreDelArchivo, string texto);
+Similar a File.WriteAllText pero, en vez de machacar el contenido del fichero, añade el texto indicado al final del mismo.
