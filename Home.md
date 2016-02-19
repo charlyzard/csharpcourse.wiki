@@ -30,3 +30,4 @@ Welcome to the csharpcourse wiki!
 * [Capítulo 25: Números aleatorios](Chapter 25)
 * [Capítulo 26: Listas](Chapter 26)
 * [Capítulo 27: Hilos](Chapter 27)
+* [Capítulo 28: Ficheros](Chapter 28)
