@@ -54,3 +54,30 @@ Es un método estático que suspende el hilo actual durante el número de milise
 ```csharp
 Thread.Sleep(500); // Suspende el hilo actual durante medio segundo
 ```
+## Método Join ()
+Bloquea el hilo que realiza la llamada hasta que el hilo sobre el que se hace la llamada finaliza.
+```csharp
+using System;
+using System.Threading;
+
+namespace EjemploJoin
+{
+    class Program
+    {
+        static void Main()
+        {
+            Thread h = new Thread(HazAlgo);
+            h.Start();
+
+            h.Join();    // Con esta línea esperamos a que h termine antes de proseguir
+
+            Console.WriteLine("El hilo h ha terminado!");
+        }
+
+        static void HazAlgo() {
+            for (int i = 0; i < 5; i++)
+                Console.WriteLine(i);
+        }
+    }
+}
+```
