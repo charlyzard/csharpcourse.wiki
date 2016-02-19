@@ -4,8 +4,8 @@ Para un uso básico podemos usar la clase estática File que se haya en el espac
 ```csharp
 using System.IO;
 ```
-## Metodo File.ReadAllText (string nombreDelFichero)
-Devuelve un string con el contenido del fichero de texto cuya ruta le pasamos en el parámetro
+## Metodo string File.ReadAllText (string nombreDelFichero)
+Devuelve un string con el contenido del fichero de texto cuya ruta le pasamos en el parámetro.
 ```csharp
 using System;
 using System.IO;
@@ -14,8 +14,25 @@ class Program
 {
     static void Main()
     {
-	string file = File.ReadAllText("C:\\mitexto.txt");
-	Console.WriteLine(file);
+	string contenido = File.ReadAllText("C:\\mitexto.txt");
+	Console.WriteLine(contenido);
+    }
+}
+```
+
+## Metodo string[] File.ReadAllLines (string nombreDelFichero)
+Devuelve un array de strings con el contenido del fichero de texto cuya ruta le pasamos en el parámetro. Cada una de las strings del array será una línea de texto del fichero
+```csharp
+using System;
+using System.IO;
+
+class Program
+{
+    static void Main()
+    {
+	string[] contenido = File.ReadAllLines("C:\\mitexto.txt");
+	foreach (string linea in contenido)
+            Console.WriteLine(linea);
     }
 }
 ```
