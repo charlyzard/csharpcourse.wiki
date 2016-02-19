@@ -83,3 +83,5 @@ La clase File contiene mucha más funcionalidad. La podemos ver aquí: [Clase Fi
 Para un uso más avanzado de ficheros podemos usar las siguientes clases:
 
 * Las clases adaptadoras StreamReader, StreamWriter, BinaryReader, BinaryWriter, XmlReadery y XmlWriter
+* Las clases decoradoras DeflateStream, GZipStream, CryptoStreamy y BufferedStream
+* Las clases de más bajo nivel FileStream, IsolatedStorageStream, MemoryStream y NetworkStream
