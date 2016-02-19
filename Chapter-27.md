@@ -51,3 +51,6 @@ El ejemplo anterior crea un hilo secundario que se encrga de imprimir el número
 ```
 ## Método Thread.Sleep (Int32)
 Es un método estático que suspende el hilo actual durante el número de milisegundos especificado.
+```csharp
+Thread.Sleep(500); // Suspende el hilo actual durante medio segundo
+```
