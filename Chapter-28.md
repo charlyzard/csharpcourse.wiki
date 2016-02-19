@@ -77,9 +77,9 @@ Similar a File.WriteAllLines pero, en vez de machacar el contenido del fichero, 
 Similar a File.WriteAllText pero, en vez de machacar el contenido del fichero, añade el texto indicado al final del mismo.
 
 ## Documentación completa de la clase
-[Clase File](https://msdn.microsoft.com/es-es/library/system.io.file%28v=vs.110%29.aspx)
+La clase File contiene mucha más funcionalidad. La podemos ver aquí: [Clase File](https://msdn.microsoft.com/es-es/library/system.io.file%28v=vs.110%29.aspx)
 
 ## Uso avanzado de ficheros
 Para un uso más avanzado de ficheros podemos usar las siguientes clases:
 
-* Las clases adaptadoras StreamReader, StreamWriter, BinaryReader, BinaryWriter, XmlReadery  XmlWriter
+* Las clases adaptadoras StreamReader, StreamWriter, BinaryReader, BinaryWriter, XmlReadery y XmlWriter
