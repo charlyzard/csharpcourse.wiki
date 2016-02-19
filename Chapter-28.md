@@ -37,7 +37,7 @@ class Program
 }
 ```
 ## Método File.WriteAllLines(string nombreDelArchivo, string[] lineas);
-Escribe en el fichero cuya ruta le indicamos en el primer parámetro todas las líneas de texto que se le pasan en el segundo.
+Escribe en el fichero cuya ruta le indicamos en el primer parámetro todas las líneas de texto que se le pasan en el segundo. Este método machaca cualquier contenido anterior del fichero.
 ```csharp
 using System.IO;
 
@@ -58,7 +58,7 @@ class Program
 ```
 
 ## Método File.WriteAllText(string nombreDelArchivo, string texto);
-Escribe en el fichero cuya ruta le indicamos en el primer parámetro la línea de texto que se le pasa en el segundo.
+Escribe en el fichero cuya ruta le indicamos en el primer parámetro la línea de texto que se le pasa en el segundo. . Este método machaca cualquier contenido anterior del fichero.
 ```csharp
 using System.IO;
 
