@@ -29,3 +29,4 @@ Welcome to the csharpcourse wiki!
 * [Capítulo 24: Delegados](Chapter 24)
 * [Capítulo 25: Números aleatorios](Chapter 25)
 * [Capítulo 26: Listas](Chapter 26)
+* [Capítulo 27: Hilos](Chapter 27)
