@@ -36,3 +36,23 @@ class Program
     }
 }
 ```
+## Método File.WriteAllLines(string nombreDelArchivo, string[] lineas);
+Escribe en el fichero cuya ruta le indicamos en el primer parámetro todas las líneas de texto que se le pasan en el segundo.
+```csharp
+using System.IO;
+
+class Program
+{
+    static void Main()
+    {
+        // Escribimos un array de strings a un archivo
+        string[] stringArray = new string[]
+        {
+        "gato",
+        "perro",
+        "rana"
+        };
+        File.WriteAllLines("miarchivo.txt", stringArray);
+    }
+}
+```
