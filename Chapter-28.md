@@ -80,3 +80,6 @@ Similar a File.WriteAllText pero, en vez de machacar el contenido del fichero, a
 [Clase File](https://msdn.microsoft.com/es-es/library/system.io.file%28v=vs.110%29.aspx)
 
 ## Uso avanzado de ficheros
+Para un uso más avanzado de ficheros podemos usar las siguientes clases:
+
+* Las clases adaptadoras StreamReader, StreamWriter, BinaryReader, BinaryWriter, XmlReadery  XmlWriter
