@@ -56,3 +56,18 @@ class Program
     }
 }
 ```
+
+## Método File.WriteAllText(string nombreDelArchivo, string texto);
+Escribe en el fichero cuya ruta le indicamos en el primer parámetro la línea de texto que se le pasa en el segundo.
+```csharp
+using System.IO;
+
+class Program
+{
+    static void Main()
+    {
+        // Escribimos un string a un archivo
+        File.WriteAllText("C:\\tesoro.txt", "El tesoro está en Isla Tortuga");
+    }
+}
+```
