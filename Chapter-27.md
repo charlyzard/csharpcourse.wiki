@@ -1,7 +1,12 @@
 # Hilos
 
-La clase Thread nos permite crear hilos de ejecución nuevos (también llamados subprocesos)
+La clase Thread nos permite crear hilos de ejecución nuevos (también llamados subprocesos).
 
+Es necesario usar este espacio de nombres para tener acceso a ella:
+```csharp
+using System.Threading;
+```
+Ejemplo de uso:
 ```csharp
 using System;
 using System.Threading;
